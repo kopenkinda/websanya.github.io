@@ -315,6 +315,8 @@ def build_html(lang: str) -> str:
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="google-site-verification" content="3adb2zyZYNtIUCqPmPe_yVdtgQ4dGTIL8eCQJGRgu1c">
+  <meta name="msvalidate.01" content="7539AB6FBFF2CF8A264C9520A8C27C46">
+  <meta name="yandex-verification" content="02b0524043097f63">
   <title>{e(title_clean)}</title>
   <meta name="description" content="{e(desc_clean)}">
   <meta name="color-scheme" content="light dark">
