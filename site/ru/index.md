@@ -20,6 +20,12 @@
 - Репозиторий GitHub: https://github.com/websanya/muos-observer
 - `llms.txt`: https://websanya.github.io/muos-observer/llms.txt
 
+### throne-sentinel
+Fail-closed PF-страж для macOS, контроллер в меню-баре, локальный Battle-Card интерфейс, CLI и апдейтер с проверкой SHA-256 для Throne headless. Написан на Rust без Electron.
+- Сайт и описание: https://websanya.github.io/throne-sentinel/ru/
+- Репозиторий GitHub: https://github.com/websanya/throne-sentinel
+- `llms.txt`: https://websanya.github.io/throne-sentinel/llms.txt
+
 ### drawio-diagrams
 Скилл для агентов, собирающий редактируемые схемы архитектуры, DFD, UML sequence и слайдов в формате .drawio с непересекающейся ортогональной трассировкой, расчетом ширины по метрикам шрифта и экспортом через draw.io CLI.
 - Репозиторий GitHub: https://github.com/websanya/drawio-diagrams

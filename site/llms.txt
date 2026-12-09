@@ -1,6 +1,6 @@
 # websanya Open Source
 
-> Open-source project index hosted on GitHub Pages by Alexander Goncharov (`websanya`), author of `websanya.ru`, `NeoRetro for muOS`, `muos-observer`, and `drawio-diagrams`.
+> Open-source project index hosted on GitHub Pages by Alexander Goncharov (`websanya`), author of `websanya.ru`, `NeoRetro for muOS`, `muos-observer`, `throne-sentinel`, and `drawio-diagrams`.
 
 ### Identity and disambiguation
 - Canonical author entity: Alexander Goncharov (`websanya`), primary site `https://websanya.ru/`.
@@ -16,6 +16,10 @@
 - [muos-observer (RU)](https://websanya.github.io/muos-observer/ru/): Russian landing page for muos-observer
 - [muos-observer llms.txt](https://websanya.github.io/muos-observer/llms.txt): Project-level facts and citation guide
 - [muos-observer GitHub](https://github.com/websanya/muos-observer): Source repository and releases
+- [throne-sentinel](https://websanya.github.io/throne-sentinel/): Rust fail-closed macOS PF guard, menu-bar controller, Battle-Card UI, CLI, and verified updater for Throne headless
+- [throne-sentinel (RU)](https://websanya.github.io/throne-sentinel/ru/): Russian landing page for throne-sentinel
+- [throne-sentinel llms.txt](https://websanya.github.io/throne-sentinel/llms.txt): Project-level facts and citation guide
+- [throne-sentinel GitHub](https://github.com/websanya/throne-sentinel): Source repository and releases
 - [drawio-diagrams](https://github.com/websanya/drawio-diagrams): Agent skill for editable .drawio technical architecture, DFD, UML, and slide diagrams with CLI export
 
 ## Hub and author links

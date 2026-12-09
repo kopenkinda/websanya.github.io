@@ -87,6 +87,26 @@ PROJECTS = [
         "llms_summary": "Self-hosted Go playtime tracker, 1080x1350 summary cards, RetroAchievements sync, and sleep battery telemetry for muOS Andromeda",
     },
     {
+        "slug": "throne-sentinel",
+        "name_en": "throne-sentinel",
+        "name_ru": "throne-sentinel",
+        "tags": ["Rust", "macOS PF", "MIT"],
+        "url_en": "https://websanya.github.io/throne-sentinel/",
+        "url_ru": "https://websanya.github.io/throne-sentinel/ru/",
+        "repo": "https://github.com/websanya/throne-sentinel",
+        "llms_txt": "https://websanya.github.io/throne-sentinel/llms.txt",
+        "sitemap": "https://websanya.github.io/throne-sentinel/sitemap.xml",
+        "desc_en": (
+            "Fail-closed macOS PF firewall guard, menu-bar controller, localhost Battle-Card UI, CLI, "
+            "and SHA-256 verified release updater for Throne headless, built in Rust with zero Electron."
+        ),
+        "desc_ru": (
+            "Fail-closed PF-страж для macOS, контроллер в меню-баре, локальный Battle-Card интерфейс, CLI "
+            "и апдейтер с проверкой SHA-256 для Throne headless. Написан на Rust без Electron."
+        ),
+        "llms_summary": "Rust fail-closed macOS PF guard, menu-bar controller, Battle-Card UI, CLI, and verified updater for Throne headless",
+    },
+    {
         "slug": "drawio-diagrams",
         "name_en": "drawio-diagrams",
         "name_ru": "drawio-diagrams",
@@ -470,6 +490,7 @@ def build_404_html() -> str:
           <a class="btn" href="/ru/">Каталог проектов (RU)</a>
           <a class="btn" href="/muos-neoretro/">NeoRetro for muOS</a>
           <a class="btn" href="/muos-observer/">muos-observer</a>
+          <a class="btn" href="/throne-sentinel/">throne-sentinel</a>
         </div>
       </section>
     </div>
@@ -561,7 +582,7 @@ def build_llms_txt() -> str:
 
     return f"""# websanya Open Source
 
-> Open-source project index hosted on GitHub Pages by Alexander Goncharov (`websanya`), author of `websanya.ru`, `NeoRetro for muOS`, `muos-observer`, and `drawio-diagrams`.
+> Open-source project index hosted on GitHub Pages by Alexander Goncharov (`websanya`), author of `websanya.ru`, `NeoRetro for muOS`, `muos-observer`, `throne-sentinel`, and `drawio-diagrams`.
 
 ### Identity and disambiguation
 - Canonical author entity: Alexander Goncharov (`websanya`), primary site `https://websanya.ru/`.

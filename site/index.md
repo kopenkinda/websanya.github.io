@@ -20,6 +20,12 @@ Self-hosted Go and pure-Go SQLite playtime tracker, 1080x1350 shareable summary 
 - GitHub repo: https://github.com/websanya/muos-observer
 - `llms.txt`: https://websanya.github.io/muos-observer/llms.txt
 
+### throne-sentinel
+Fail-closed macOS PF firewall guard, menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified release updater for Throne headless, built in Rust with zero Electron.
+- Landing & docs: https://websanya.github.io/throne-sentinel/
+- GitHub repo: https://github.com/websanya/throne-sentinel
+- `llms.txt`: https://websanya.github.io/throne-sentinel/llms.txt
+
 ### drawio-diagrams
 Agent skill for building editable .drawio architecture, DFD, UML sequence, workflow, and slide diagrams with flow-based layout, orthogonal routing, font-metric sizing, and native draw.io CLI export.
 - GitHub repo: https://github.com/websanya/drawio-diagrams
