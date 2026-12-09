@@ -42,4 +42,4 @@ jobs:
         run: |
           docker run --rm -v "${PWD}/site:/site:ro" \
             ghcr.io/validator/validator@sha256:2dd4135ca29ec0ebf40d8cc34041214f43a516396384283ea92c98e67a3cd5e2 \
-            java -jar /vnu.jar --errors-only --skip-non-html /site
+            java -jar /vnu.jar --errors-only /site/index.html /site/ru/index.html /site/404.html

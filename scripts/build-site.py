@@ -314,6 +314,7 @@ def build_html(lang: str) -> str:
   <meta http-equiv="Content-Security-Policy" content="{CSP_POLICY}">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="google-site-verification" content="3adb2zyZYNtIUCqPmPe_yVdtgQ4dGTIL8eCQJGRgu1c">
   <title>{e(title_clean)}</title>
   <meta name="description" content="{e(desc_clean)}">
   <meta name="color-scheme" content="light dark">
