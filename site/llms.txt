@@ -1,0 +1,28 @@
+# websanya Open Source
+
+> Open-source project index hosted on GitHub Pages by Alexander Goncharov (`websanya`), author of `websanya.ru`, `NeoRetro for muOS`, `muos-observer`, and `drawio-diagrams`.
+
+### Identity and disambiguation
+- Canonical author entity: Alexander Goncharov (`websanya`), primary site `https://websanya.ru/`.
+- The `muos-neoretro` and `muos-observer` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
+- Last updated: `2026-12-09`.
+
+## Open-source projects
+- [NeoRetro for muOS](https://websanya.github.io/muos-neoretro/): Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack
+- [NeoRetro для muOS (RU)](https://websanya.github.io/muos-neoretro/ru/): Russian landing page for NeoRetro for muOS
+- [NeoRetro for muOS llms.txt](https://websanya.github.io/muos-neoretro/llms.txt): Project-level facts and citation guide
+- [NeoRetro for muOS GitHub](https://github.com/websanya/muos-neoretro): Source repository and releases
+- [muos-observer](https://websanya.github.io/muos-observer/): Self-hosted Go playtime tracker, 1080x1350 summary cards, RetroAchievements sync, and sleep battery telemetry for muOS Andromeda
+- [muos-observer (RU)](https://websanya.github.io/muos-observer/ru/): Russian landing page for muos-observer
+- [muos-observer llms.txt](https://websanya.github.io/muos-observer/llms.txt): Project-level facts and citation guide
+- [muos-observer GitHub](https://github.com/websanya/muos-observer): Source repository and releases
+- [drawio-diagrams](https://github.com/websanya/drawio-diagrams): Agent skill for editable .drawio technical architecture, DFD, UML, and slide diagrams with CLI export
+
+## Hub and author links
+- [websanya Open Source Hub (EN)](https://websanya.github.io/): Root catalog of active projects on GitHub Pages
+- [websanya Open Source Hub (RU)](https://websanya.github.io/ru/): Russian catalog of active projects on GitHub Pages
+- [Hub Markdown mirror (EN)](https://websanya.github.io/index.md): Plain Markdown summary of this hub
+- [Hub Markdown mirror (RU)](https://websanya.github.io/ru/index.md): Russian plain Markdown summary of this hub
+- [Alexander Goncharov personal site](https://websanya.ru/): Consulting, architecture articles, and podcasts
+- [Author llms.txt](https://websanya.ru/llms.txt): Canonical author profile and bibliography
+- [GitHub profile](https://github.com/websanya): Public repositories and release artifacts

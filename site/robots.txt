@@ -1,0 +1,14 @@
+# Root robots.txt for websanya.github.io (RFC 9309)
+# Prevent raw Markdown mirrors from competing with canonical HTML in classic search
+# while keeping HTML, llms.txt, and .md mirrors accessible to AI retrieval bots.
+
+User-agent: Googlebot
+Disallow: /*.md$
+
+User-agent: Bingbot
+Disallow: /*.md$
+
+User-agent: *
+Allow: /
+
+Sitemap: https://websanya.github.io/sitemap.xml
