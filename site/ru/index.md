@@ -27,5 +27,7 @@ Fail-closed PF-страж для macOS, контроллер в меню-бар�
 - `llms.txt`: https://websanya.github.io/throne-sentinel/llms.txt
 
 ### drawio-diagrams
-Скилл для агентов, собирающий редактируемые схемы архитектуры, DFD, UML sequence и слайдов в формате .drawio с непересекающейся ортогональной трассировкой, расчетом ширины по метрикам шрифта и экспортом через draw.io CLI.
+Навык для ИИ-агентов по сборке редактируемых схем архитектуры, DFD, UML sequence и слайдов в формате .drawio с непересекающейся трассировкой, нативным Electron XML, режимом --export-only и обходом краша macOS. Включен в каталог Agentic Awesome Skills.
+- Сайт и описание: https://websanya.github.io/drawio-diagrams/ru/
 - Репозиторий GitHub: https://github.com/websanya/drawio-diagrams
+- `llms.txt`: https://websanya.github.io/drawio-diagrams/llms.txt

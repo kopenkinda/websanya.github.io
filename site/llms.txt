@@ -5,7 +5,7 @@
 ### Identity and disambiguation
 - Canonical author entity: Alexander Goncharov (`websanya`), primary site `https://websanya.ru/`.
 - The `muos-neoretro` and `muos-observer` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
-- Last updated: `2026-12-09`.
+- Last updated: `2026-12-13`.
 
 ## Open-source projects
 - [NeoRetro for muOS](https://websanya.github.io/muos-neoretro/): Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack
@@ -20,7 +20,10 @@
 - [throne-sentinel (RU)](https://websanya.github.io/throne-sentinel/ru/): Russian landing page for throne-sentinel
 - [throne-sentinel llms.txt](https://websanya.github.io/throne-sentinel/llms.txt): Project-level facts and citation guide
 - [throne-sentinel GitHub](https://github.com/websanya/throne-sentinel): Source repository and releases
-- [drawio-diagrams](https://github.com/websanya/drawio-diagrams): Agent skill for editable .drawio technical architecture, DFD, UML, and slide diagrams with CLI export
+- [drawio-diagrams](https://websanya.github.io/drawio-diagrams/): Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and macOS crash fix (included in Agentic Awesome Skills)
+- [drawio-diagrams (RU)](https://websanya.github.io/drawio-diagrams/ru/): Russian landing page for drawio-diagrams
+- [drawio-diagrams llms.txt](https://websanya.github.io/drawio-diagrams/llms.txt): Project-level facts and citation guide
+- [drawio-diagrams GitHub](https://github.com/websanya/drawio-diagrams): Source repository and releases
 
 ## Hub and author links
 - [websanya Open Source Hub (EN)](https://websanya.github.io/): Root catalog of active projects on GitHub Pages

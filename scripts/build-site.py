@@ -19,7 +19,7 @@ SITE_DIR = REPO_ROOT / "site"
 
 ORIGIN = "https://websanya.github.io/"
 RU_URL = "https://websanya.github.io/ru/"
-LASTMOD = "2026-12-09"
+LASTMOD = "2026-12-13"
 
 PERSON_ID = "https://websanya.ru/#/schema/person/d2396e7429f1981ab0b746873ae3a117"
 EXTERNAL_PROFILES = [
@@ -110,21 +110,23 @@ PROJECTS = [
         "slug": "drawio-diagrams",
         "name_en": "drawio-diagrams",
         "name_ru": "drawio-diagrams",
-        "tags": ["Agent Skill", "draw.io", "Python"],
-        "url_en": "https://github.com/websanya/drawio-diagrams",
-        "url_ru": "https://github.com/websanya/drawio-diagrams",
+        "tags": ["Agent Skill", "draw.io", "Python", "MIT"],
+        "url_en": "https://websanya.github.io/drawio-diagrams/",
+        "url_ru": "https://websanya.github.io/drawio-diagrams/ru/",
         "repo": "https://github.com/websanya/drawio-diagrams",
-        "llms_txt": None,
-        "sitemap": None,
+        "llms_txt": "https://websanya.github.io/drawio-diagrams/llms.txt",
+        "sitemap": "https://websanya.github.io/drawio-diagrams/sitemap.xml",
         "desc_en": (
             "Agent skill for building editable .drawio architecture, DFD, UML sequence, workflow, and slide "
-            "diagrams with flow-based layout, orthogonal routing, font-metric sizing, and native draw.io CLI export."
+            "diagrams with non-crossing orthogonal routing, native Electron XML, --export-only edit preservation, "
+            "and macOS Launch Services crash fix. Included in Agentic Awesome Skills."
         ),
         "desc_ru": (
-            "Скилл для агентов, собирающий редактируемые схемы архитектуры, DFD, UML sequence и слайдов в формате "
-            ".drawio с непересекающейся ортогональной трассировкой, расчетом ширины по метрикам шрифта и экспортом через draw.io CLI."
+            "Навык для ИИ-агентов по сборке редактируемых схем архитектуры, DFD, UML sequence и слайдов в формате "
+            ".drawio с непересекающейся трассировкой, нативным Electron XML, режимом --export-only и обходом краша "
+            "macOS. Включен в каталог Agentic Awesome Skills."
         ),
-        "llms_summary": "Agent skill for editable .drawio technical architecture, DFD, UML, and slide diagrams with CLI export",
+        "llms_summary": "Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and macOS crash fix (included in Agentic Awesome Skills)",
     },
 ]
 

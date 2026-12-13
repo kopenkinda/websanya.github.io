@@ -27,5 +27,7 @@ Fail-closed macOS PF firewall guard, menu-bar controller, localhost Battle-Card 
 - `llms.txt`: https://websanya.github.io/throne-sentinel/llms.txt
 
 ### drawio-diagrams
-Agent skill for building editable .drawio architecture, DFD, UML sequence, workflow, and slide diagrams with flow-based layout, orthogonal routing, font-metric sizing, and native draw.io CLI export.
+Agent skill for building editable .drawio architecture, DFD, UML sequence, workflow, and slide diagrams with non-crossing orthogonal routing, native Electron XML, --export-only edit preservation, and macOS Launch Services crash fix. Included in Agentic Awesome Skills.
+- Landing & docs: https://websanya.github.io/drawio-diagrams/
 - GitHub repo: https://github.com/websanya/drawio-diagrams
+- `llms.txt`: https://websanya.github.io/drawio-diagrams/llms.txt
