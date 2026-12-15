@@ -270,7 +270,7 @@ main {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 960 / 608;
   object-fit: cover;
   background-color: #141122;
 }

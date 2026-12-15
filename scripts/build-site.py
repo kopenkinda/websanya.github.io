@@ -610,7 +610,7 @@ def build_html(lang: str) -> str:
           </div>
         </div>
         <figure class="hero-reel">
-          <video class="reel-video" autoplay muted loop playsinline preload="metadata" width="960" height="540" poster="{prefix}assets/hero-showcase.webp" data-hero-video>
+          <video class="reel-video" autoplay muted loop playsinline preload="metadata" width="960" height="608" poster="{prefix}assets/hero-showcase.webp" data-hero-video>
             <source src="{prefix}assets/hero-showcase.mp4" type="video/mp4">
           </video>
           <figcaption class="reel-bar">
