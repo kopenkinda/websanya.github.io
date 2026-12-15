@@ -1,6 +1,8 @@
 {
   "name": "websanya Open Source",
   "short_name": "websanya",
+  "lang": "en",
+  "scope": "/",
   "start_url": "/",
   "display": "browser",
   "background_color": "#f4ede0",

@@ -19,7 +19,7 @@ SITE_DIR = REPO_ROOT / "site"
 
 ORIGIN = "https://websanya.github.io/"
 RU_URL = "https://websanya.github.io/ru/"
-LASTMOD = "2026-12-13"
+LASTMOD = "2026-12-15"
 
 PERSON_ID = "https://websanya.ru/#/schema/person/d2396e7429f1981ab0b746873ae3a117"
 EXTERNAL_PROFILES = [
@@ -41,12 +41,27 @@ CSP_POLICY = (
     "form-action 'none';"
 )
 
+LLMS_QUOTE = (
+    "Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and "
+    "telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io "
+    "diagrams, and a Rust Telegram group bot on PostgreSQL 19. Everything ships as static GitHub Pages "
+    "sites or open GitHub repositories with no tracking."
+)
+
+GROUPS = [
+    {"slug": "muos", "name_en": "muOS handhelds", "name_ru": "Консоли на muOS"},
+    {"slug": "macos-system", "name_en": "macOS and system tools", "name_ru": "macOS и системные утилиты"},
+    {"slug": "ai-bots", "name_en": "AI agents and bots", "name_ru": "ИИ-агенты и боты"},
+]
+
 PROJECTS = [
     {
         "slug": "muos-neoretro",
+        "group": "muos",
         "name_en": "NeoRetro for muOS",
         "name_ru": "NeoRetro для muOS",
         "tags": ["muOS Andromeda", "5 resolutions", "MIT / GPL-3.0"],
+        "tags_ru": ["muOS Andromeda", "5 разрешений", "MIT / GPL-3.0"],
         "url_en": "https://websanya.github.io/muos-neoretro/",
         "url_ru": "https://websanya.github.io/muos-neoretro/ru/",
         "repo": "https://github.com/websanya/muos-neoretro",
@@ -55,17 +70,18 @@ PROJECTS = [
         "desc_en": (
             "Dark and Light theme pair for muOS (MustardOS) 2606.0 Andromeda with separate native layouts "
             "across five handheld resolutions (640x480 to 1280x720), horizontal Explore carousel, opaque "
-            "in-game HUD overlays, and an optional no-SSH Companion pack."
+            "in-game HUD overlays, and an optional Companion pack installed without SSH."
         ),
         "desc_ru": (
             "Темная и светлая темы для muOS (MustardOS) 2606.0 Andromeda с отдельной версткой под пять "
-            "родных разрешений (от 640x480 до 1280x720), каруселью Explore, непрозрачными HUD-оверлеями "
-            "и опциональным пакетом Companion без SSH."
+            "нативных разрешений экрана (от 640x480 до 1280x720), каруселью Explore, непрозрачными "
+            "HUD-оверлеями и пакетом Companion, который ставится без SSH."
         ),
-        "llms_summary": "Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack",
+        "llms_summary": "Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack installed without SSH",
     },
     {
         "slug": "muos-observer",
+        "group": "muos",
         "name_en": "muos-observer",
         "name_ru": "muos-observer",
         "tags": ["Go", "SQLite", "MIT"],
@@ -75,19 +91,64 @@ PROJECTS = [
         "llms_txt": "https://websanya.github.io/muos-observer/llms.txt",
         "sitemap": "https://websanya.github.io/muos-observer/sitemap.xml",
         "desc_en": (
-            "Self-hosted Go and pure-Go SQLite playtime tracker, 1080x1350 shareable summary card generator, "
-            "RetroAchievements Web API v1 sync, and overnight sleep battery drain telemetry for muOS Andromeda "
-            "handhelds with zero microSD writes."
+            "Self-hosted playtime tracker for muOS Andromeda handhelds, written in Go with SQLite. "
+            "Renders shareable 1080x1350 summary cards, syncs RetroAchievements, and measures overnight "
+            "battery drain in sleep mode. Exports to Prometheus, Grafana, Zabbix, and Loki without "
+            "microSD writes."
         ),
         "desc_ru": (
-            "Локальный трекер игрового времени на Go и SQLite для консолей на muOS Andromeda: итоговые карточки "
-            "1080x1350, синхронизация RetroAchievements, замер ночного разряда батареи во сне и экспорт в "
-            "Prometheus, Grafana, Zabbix и Loki без записи на microSD."
+            "Трекер игрового времени для своего сервера и консолей на muOS Andromeda, на Go и SQLite. "
+            "Рендерит карточки 1080x1350, синхронизирует RetroAchievements, замеряет разряд батареи за "
+            "ночь в режиме сна. Экспорт в Prometheus, Grafana, Zabbix и Loki без записи на microSD."
         ),
-        "llms_summary": "Self-hosted Go playtime tracker, 1080x1350 summary cards, RetroAchievements sync, and sleep battery telemetry for muOS Andromeda",
+        "llms_summary": "Self-hosted Go playtime tracker for muOS Andromeda, 1080x1350 summary cards, RetroAchievements sync, and overnight sleep battery drain, with exports to Prometheus, Grafana, Zabbix, and Loki",
+    },
+    {
+        "slug": "muos-theme-lint",
+        "group": "muos",
+        "name_en": "muos-theme-lint",
+        "name_ru": "muos-theme-lint",
+        "tags": ["Python CLI", "GitHub Action", "MIT"],
+        "url_en": "https://github.com/websanya/muos-theme-lint",
+        "url_ru": "https://github.com/websanya/muos-theme-lint",
+        "repo": "https://github.com/websanya/muos-theme-lint",
+        "llms_txt": "",
+        "sitemap": "",
+        "desc_en": (
+            "Static validator and PlutoSVG glyph compatibility linter for muOS themes. Ships as a Python "
+            "CLI and a GitHub Action with no runtime dependencies."
+        ),
+        "desc_ru": (
+            "Статический валидатор тем muOS и линтер совместимости глифов PlutoSVG. Python CLI и GitHub "
+            "Action без зависимостей в рантайме."
+        ),
+        "llms_summary": "Static muOS theme validator and PlutoSVG glyph compatibility linter as a Python CLI and GitHub Action, no runtime dependencies",
+    },
+    {
+        "slug": "muos-device-lab",
+        "group": "muos",
+        "name_en": "muos-device-lab",
+        "name_ru": "muos-device-lab",
+        "tags": ["Python 3.12+", "E2E QA", "MIT"],
+        "url_en": "https://github.com/websanya/muos-device-lab",
+        "url_ru": "https://github.com/websanya/muos-device-lab",
+        "repo": "https://github.com/websanya/muos-device-lab",
+        "llms_txt": "",
+        "sitemap": "",
+        "desc_en": (
+            "Dependency-free remote E2E QA harness on Python 3.12+ for muOS handhelds over SSH. Drives "
+            "input via evemu-event and captures screens via screen.sh. Verified on Anbernic RG40XX H."
+        ),
+        "desc_ru": (
+            "Стенд для удаленных E2E-тестов консолей на muOS по SSH, Python 3.12+, без зависимостей. "
+            "Управляет вводом через evemu-event и снимает экран через screen.sh. Проверен на Anbernic "
+            "RG40XX H."
+        ),
+        "llms_summary": "Dependency-free Python 3.12+ remote E2E QA harness for muOS handhelds over SSH via evemu-event and screen.sh, verified on Anbernic RG40XX H",
     },
     {
         "slug": "throne-sentinel",
+        "group": "macos-system",
         "name_en": "throne-sentinel",
         "name_ru": "throne-sentinel",
         "tags": ["Rust", "macOS PF", "MIT"],
@@ -97,66 +158,123 @@ PROJECTS = [
         "llms_txt": "https://websanya.github.io/throne-sentinel/llms.txt",
         "sitemap": "https://websanya.github.io/throne-sentinel/sitemap.xml",
         "desc_en": (
-            "Fail-closed macOS PF firewall guard, menu-bar controller, localhost Battle-Card UI, CLI, "
-            "and SHA-256 verified release updater for Throne headless, built in Rust with zero Electron."
+            "Fail-closed PF firewall guard for macOS that blocks network traffic on failure, with a menu-bar "
+            "controller, localhost Battle-Card UI, CLI, and SHA-256 verified release updater for Throne "
+            "headless. Written in Rust, no Electron."
         ),
         "desc_ru": (
-            "Fail-closed PF-страж для macOS, контроллер в меню-баре, локальный Battle-Card интерфейс, CLI "
-            "и апдейтер с проверкой SHA-256 для Throne headless. Написан на Rust без Electron."
+            "Утилита для macOS, которая блокирует сетевой трафик через PF при сбое (fail-closed). Контроллер в "
+            "строке меню, интерфейс Battle-Card на localhost, CLI и апдейтер с проверкой SHA-256 для "
+            "Throne headless. Написан на Rust без Electron."
         ),
-        "llms_summary": "Rust fail-closed macOS PF guard, menu-bar controller, Battle-Card UI, CLI, and verified updater for Throne headless",
+        "llms_summary": "Rust fail-closed macOS PF guard, menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified updater for Throne headless",
+    },
+    {
+        "slug": "homebrew-tap",
+        "group": "macos-system",
+        "name_en": "homebrew-tap",
+        "name_ru": "homebrew-tap",
+        "tags": ["Ruby", "Homebrew", "MIT"],
+        "url_en": "https://github.com/websanya/homebrew-tap",
+        "url_ru": "https://github.com/websanya/homebrew-tap",
+        "repo": "https://github.com/websanya/homebrew-tap",
+        "llms_txt": "",
+        "sitemap": "",
+        "desc_en": (
+            "Homebrew tap for my tools. For now it ships only throne-sentinel (brew install "
+            "websanya/tap/throne-sentinel)."
+        ),
+        "desc_ru": (
+            "Homebrew-tap с моими утилитами. Пока в нем только throne-sentinel (brew install "
+            "websanya/tap/throne-sentinel)."
+        ),
+        "llms_summary": "Homebrew tap for websanya tools, for now shipping only throne-sentinel via brew install websanya/tap/throne-sentinel",
     },
     {
         "slug": "drawio-diagrams",
+        "group": "ai-bots",
         "name_en": "drawio-diagrams",
         "name_ru": "drawio-diagrams",
         "tags": ["Agent Skill", "draw.io", "Python", "MIT"],
+        "tags_ru": ["Навык для агентов", "draw.io", "Python", "MIT"],
         "url_en": "https://websanya.github.io/drawio-diagrams/",
         "url_ru": "https://websanya.github.io/drawio-diagrams/ru/",
         "repo": "https://github.com/websanya/drawio-diagrams",
         "llms_txt": "https://websanya.github.io/drawio-diagrams/llms.txt",
         "sitemap": "https://websanya.github.io/drawio-diagrams/sitemap.xml",
         "desc_en": (
-            "Agent skill for building editable .drawio architecture, DFD, UML sequence, workflow, and slide "
-            "diagrams with non-crossing orthogonal routing, native Electron XML, --export-only edit preservation, "
-            "and macOS Launch Services crash fix. Included in Agentic Awesome Skills."
+            "Agent skill for building editable .drawio diagrams: architecture, DFD, UML sequence, "
+            "workflow, and slide decks. Non-crossing orthogonal routing, native Electron XML, "
+            "--export-only edit preservation, and a fix for the macOS Launch Services crash. Included in "
+            "Agentic Awesome Skills."
         ),
         "desc_ru": (
-            "Навык для ИИ-агентов по сборке редактируемых схем архитектуры, DFD, UML sequence и слайдов в формате "
-            ".drawio с непересекающейся трассировкой, нативным Electron XML, режимом --export-only и обходом краша "
-            "macOS. Включен в каталог Agentic Awesome Skills."
+            "Навык для ИИ-агентов по сборке редактируемых схем архитектуры, DFD, UML sequence, workflow и "
+            "слайдов в формате .drawio с непересекающейся трассировкой, нативным Electron XML, режимом "
+            "--export-only и обходом падения Launch Services на macOS. Включен в каталог Agentic Awesome "
+            "Skills."
         ),
-        "llms_summary": "Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and macOS crash fix (included in Agentic Awesome Skills)",
+        "llms_summary": "Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and a fix for the macOS Launch Services crash (included in Agentic Awesome Skills)",
+    },
+    {
+        "slug": "slovobot-pro",
+        "group": "ai-bots",
+        "name_en": "slovobot-pro",
+        "name_ru": "slovobot-pro",
+        "tags": ["Rust", "PostgreSQL 19", "Telegram bot", "MIT"],
+        "tags_ru": ["Rust", "PostgreSQL 19", "Telegram-бот", "MIT"],
+        "url_en": "https://websanya.github.io/slovobot-pro/",
+        "url_ru": "https://websanya.github.io/slovobot-pro/ru/",
+        "repo": "https://github.com/websanya/slovobot-pro",
+        "llms_txt": "https://websanya.github.io/slovobot-pro/llms.txt",
+        "sitemap": "https://websanya.github.io/slovobot-pro/sitemap.xml",
+        "desc_en": (
+            "Telegram group bot written in Rust on PostgreSQL 19. 45 commands across seven modules "
+            "covering analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, "
+            "and privacy controls."
+        ),
+        "desc_ru": (
+            "Групповой Telegram-бот на Rust и PostgreSQL 19, 45 команд в семи модулях. Аналитика, "
+            "репутация, стикеры-цитаты, которые рендерятся на CPU, ежедневные награды, испытания и "
+            "управление приватностью."
+        ),
+        "llms_summary": "Rust Telegram group bot on PostgreSQL 19 with 45 commands across seven modules, analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls",
     },
 ]
 
+PAGES_COUNT = sum(1 for p in PROJECTS if p["url_en"] != p["repo"])
+
 COPY = {
     "en": {
-        "title": "websanya Open Source | Projects on GitHub Pages",
+        "title": "websanya Open Source | muOS, Rust, Go & Python Projects",
         "description": (
-            "Open-source projects by Alexander Goncharov (websanya): NeoRetro themes and muos-observer "
-            "telemetry for muOS Andromeda handhelds, plus developer tools."
+            "Open-source projects by websanya. muOS themes and telemetry, a Rust PF guard for macOS, a "
+            "Telegram bot, Homebrew tooling, and draw.io Agent Skills."
         ),
-        "og_alt": "websanya Open Source hub listing NeoRetro for muOS, muos-observer, and developer tools",
+        "og_alt": "websanya Open Source hub with muOS themes and telemetry, a Rust macOS PF guard, a Telegram bot, and Agent Skills",
         "skip": "Skip to main content",
         "eyebrow": "Alexander Goncharov / websanya",
         "h1": "Open-source projects by websanya",
         "lead": (
             "Small self-contained tools built for my own handhelds, homelab, and engineering workflows. "
-            "Everything below is source-available on GitHub with no cloud accounts or tracking."
+            "Everything below is open source on GitHub with no cloud accounts or tracking."
         ),
         "cta_site": "websanya.ru",
         "cta_github": "GitHub profile",
-        "section_projects": "Active projects",
+        "group_nav_label": "Project groups",
+        "aria_language": "Language",
+        "aria_theme": "Theme",
+        "aria_footer": "Links",
+        "group_projects": "projects",
         "link_landing": "Landing & docs",
         "link_repo": "GitHub repo",
         "link_llms": "llms.txt",
         "section_index": "Machine-readable endpoints",
         "index_items": [
-            ("Root llms.txt", "llms.txt", "Structured directory of projects and canonical links for AI tools."),
-            ("Sitemap index", "sitemap.xml", "Aggregated XML sitemap covering this hub and project sites."),
-            ("Markdown mirror (EN)", "index.md", "Plain Markdown copy of this page."),
-            ("Author llms.txt", "https://websanya.ru/llms.txt", "Primary identity, consulting, and writing index on websanya.ru."),
+            ("Root llms.txt", "llms.txt", "structured directory of projects and canonical links for AI tools"),
+            ("Sitemap index", "sitemap.xml", f"aggregated XML sitemap covering the hub and all {PAGES_COUNT} project sites"),
+            ("Markdown mirror (EN)", "index.md", "plain Markdown copy of this page"),
+            ("Author llms.txt", "https://websanya.ru/llms.txt", "primary identity, consulting, and writing index on websanya.ru"),
         ],
         "theme_system": "Auto",
         "theme_light": "Light",
@@ -164,31 +282,36 @@ COPY = {
         "footer_copy": "Alexander Goncharov (websanya). Static HTML, self-hosted fonts, zero trackers.",
     },
     "ru": {
-        "title": "Открытые проекты websanya на GitHub Pages",
+        "title": "Открытые проекты websanya | muOS, Rust, Go и Python",
         "description": (
-            "Открытые проекты Александра Гончарова (websanya): темы NeoRetro и телеметрия muos-observer "
-            "для консолей на muOS Andromeda, а также инструменты разработки."
+            "Открытые проекты Александра Гончарова. Темы и телеметрия для muOS, Rust-страж PF на macOS, "
+            "Telegram-бот, Homebrew-tap и навыки ИИ-агентов для draw.io."
         ),
-        "og_alt": "Каталог открытых проектов websanya: NeoRetro для muOS, muos-observer и инструменты разработки",
+        "og_alt": "Каталог открытых проектов websanya с темами и телеметрией для muOS, Rust-стражем PF, Telegram-ботом и навыками для ИИ-агентов",
         "skip": "Перейти к основному содержимому",
         "eyebrow": "Александр Гончаров / websanya",
         "h1": "Открытые проекты websanya",
         "lead": (
-            "Небольшие автономные инструменты, которые я делаю для своих портативных консолей, домашнего сервера "
-            "и рабочих инженерных задач. Все исходники открыты на GitHub, без облачных аккаунтов и трекеров."
+            "Небольшие самодостаточные инструменты, которые я делаю для своих портативных консолей, "
+            "домашнего сервера и рабочих задач. Все исходники открыты на GitHub, без облачных аккаунтов "
+            "и трекеров."
         ),
         "cta_site": "websanya.ru",
         "cta_github": "Профиль GitHub",
-        "section_projects": "Активные проекты",
+        "group_nav_label": "Группы проектов",
+        "aria_language": "Язык",
+        "aria_theme": "Тема",
+        "aria_footer": "Ссылки",
+        "group_projects": "проекта",
         "link_landing": "Сайт и описание",
         "link_repo": "Репозиторий GitHub",
         "link_llms": "llms.txt",
         "section_index": "Машиночитаемые индексы",
         "index_items": [
-            ("Корневой llms.txt", "../llms.txt", "Структурированный каталог проектов и канонических ссылок для ИИ."),
-            ("Индекс карт сайта", "../sitemap.xml", "Общий XML sitemapindex для хаба и лендингов проектов."),
-            ("Markdown-зеркало (RU)", "index.md", "Чистая текстовая версия этой страницы."),
-            ("llms.txt автора", "https://websanya.ru/llms.txt", "Основной профиль, статьи и консультации на websanya.ru."),
+            ("Корневой llms.txt", "../llms.txt", "структурированный каталог проектов и канонических ссылок для ИИ"),
+            ("Индекс карт сайта", "../sitemap.xml", f"карты сайта для каталога и всех {PAGES_COUNT} сайтов проектов"),
+            ("Markdown-зеркало (RU)", "index.md", "чистая текстовая версия этой страницы"),
+            ("llms.txt автора", "https://websanya.ru/llms.txt", "основной профиль, статьи и консультации на websanya.ru"),
         ],
         "theme_system": "Авто",
         "theme_light": "Светлая",
@@ -206,6 +329,10 @@ def plain_ascii_spaces(val: str) -> str:
     return str(val).replace("\u00a0", " ").replace("\u202f", " ")
 
 
+def projects_in_group(slug: str) -> list[dict]:
+    return [proj for proj in PROJECTS if proj["group"] == slug]
+
+
 def build_json_ld(lang: str) -> str:
     is_ru = lang == "ru"
     c = COPY[lang]
@@ -221,8 +348,13 @@ def build_json_ld(lang: str) -> str:
             {
                 "@type": "ListItem",
                 "position": idx,
-                "name": proj["name_ru"] if is_ru else proj["name_en"],
-                "url": proj["url_ru"] if is_ru else proj["url_en"],
+                "item": {
+                    "@type": "SoftwareSourceCode",
+                    "name": proj["name_ru"] if is_ru else proj["name_en"],
+                    "description": proj["desc_ru"] if is_ru else proj["desc_en"],
+                    "url": proj["url_ru"] if is_ru else proj["url_en"],
+                    "codeRepository": proj["repo"],
+                },
             }
         )
 
@@ -234,6 +366,7 @@ def build_json_ld(lang: str) -> str:
                 "@id": PERSON_ID,
                 "name": person_name,
                 "alternateName": alt_names,
+                "jobTitle": "Deputy CTO",
                 "url": "https://websanya.ru/",
                 "sameAs": EXTERNAL_PROFILES,
             },
@@ -241,7 +374,7 @@ def build_json_ld(lang: str) -> str:
                 "@type": "WebSite",
                 "@id": f"{ORIGIN}#website",
                 "url": ORIGIN,
-                "name": "Открытые проекты websanya" if is_ru else "websanya Open Source",
+                "name": "websanya Open Source",
                 "alternateName": "websanya.github.io",
                 "inLanguage": ["en", "ru"],
                 "author": {"@id": PERSON_ID},
@@ -253,6 +386,7 @@ def build_json_ld(lang: str) -> str:
                 "name": plain_ascii_spaces(c["title"]),
                 "description": plain_ascii_spaces(c["description"]),
                 "inLanguage": "ru" if is_ru else "en",
+                "dateModified": LASTMOD,
                 "isPartOf": {"@id": f"{ORIGIN}#website"},
                 "author": {"@id": PERSON_ID},
                 "relatedLink": ["https://websanya.ru/", "https://github.com/websanya"],
@@ -295,41 +429,73 @@ def build_html(lang: str) -> str:
         '          <a class="seg-btn" href="ru/" hreflang="ru" lang="ru">RU</a>'
     )
 
-    cards_html = []
-    for proj in PROJECTS:
-        p_name = proj["name_ru"] if is_ru else proj["name_en"]
-        p_desc = proj["desc_ru"] if is_ru else proj["desc_en"]
-        p_url = proj["url_ru"] if is_ru else proj["url_en"]
-        pills = "".join(
-            f'<span class="pill{" pill-jade" if i == 0 else ""}">{e(tag)}</span>'
-            for i, tag in enumerate(proj["tags"])
-        )
-        links = []
-        if p_url != proj["repo"]:
-            links.append(f'<a href="{e(p_url)}">{e(c["link_landing"])}</a>')
-        links.append(f'<a href="{e(proj["repo"])}">{e(c["link_repo"])}</a>')
-        if proj["llms_txt"]:
-            links.append(f'<a href="{e(proj["llms_txt"])}">{e(c["link_llms"])}</a>')
+    group_nav_html = "\n".join(
+        f'        <a class="group-pill" href="#group-{g["slug"]}">'
+        f'{e(g["name_ru"] if is_ru else g["name_en"])}</a>'
+        for g in GROUPS
+    )
 
-        cards_html.append(
-            f"""        <article class="card">
-          <div class="card-meta">{pills}</div>
-          <h2>{e(p_name)}</h2>
+    groups_html = []
+    for g in GROUPS:
+        gname = g["name_ru"] if is_ru else g["name_en"]
+        cards = []
+        for proj in projects_in_group(g["slug"]):
+            p_name = proj["name_ru"] if is_ru else proj["name_en"]
+            p_desc = proj["desc_ru"] if is_ru else proj["desc_en"]
+            p_url = proj["url_ru"] if is_ru else proj["url_en"]
+            tags = proj.get("tags_ru") if is_ru and proj.get("tags_ru") else proj["tags"]
+            pills = "\n".join(
+                f'            <li><span class="pill{" pill-jade" if i == 0 else ""}">{e(tag)}</span></li>'
+                for i, tag in enumerate(tags)
+            )
+            links = []
+            if p_url != proj["repo"]:
+                links.append(
+                    f'<li><a href="{e(p_url)}">{e(c["link_landing"])}'
+                    f'<span class="visually-hidden">: {e(p_name)}</span></a></li>'
+                )
+            links.append(
+                f'<li><a href="{e(proj["repo"])}">{e(c["link_repo"])}'
+                f'<span class="visually-hidden">: {e(p_name)}</span></a></li>'
+            )
+            if proj["llms_txt"]:
+                links.append(
+                    f'<li><a href="{e(proj["llms_txt"])}">{e(c["link_llms"])}'
+                    f'<span class="visually-hidden">: {e(p_name)}</span></a></li>'
+                )
+            links_html = "\n".join(f"            {ln}" for ln in links)
+
+            cards.append(
+                f"""        <article class="card">
+          <h3>{e(p_name)}</h3>
+          <ul class="card-meta">
+{pills}
+          </ul>
           <p>{e(p_desc)}</p>
-          <div class="card-links">
-            {" ".join(links)}
-          </div>
+          <ul class="card-links">
+{links_html}
+          </ul>
         </article>"""
+            )
+
+        count_label = f"{len(cards)} {c['group_projects']}"
+        groups_html.append(
+            f"""      <section class="project-group" id="group-{g["slug"]}" aria-labelledby="group-{g["slug"]}-title">
+        <h2 id="group-{g["slug"]}-title" class="group-title">{e(gname)} <span class="group-count" aria-hidden="true">{len(cards)}</span><span class="visually-hidden"> {count_label}</span></h2>
+        <div class="project-grid">
+{chr(10).join(cards)}
+        </div>
+      </section>"""
         )
 
     index_items_html = "\n".join(
-        f'          <li><a href="{e(href)}">{e(label)}</a>: {e(note)}</li>'
+        f'          <li><a href="{e(href)}">{e(label)}</a> ({e(note)}).</li>'
         for label, href, note in c["index_items"]
     )
     json_ld = build_json_ld(lang)
 
     return f"""<!DOCTYPE html>
-<html lang="{lang}" data-theme="light" data-asset-base="{prefix}">
+<html lang="{lang}" data-asset-base="{prefix}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -392,10 +558,10 @@ def build_html(lang: str) -> str:
         <span>websanya.github.io</span>
       </a>
       <div class="controls">
-        <nav class="segmented" aria-label="Language">
+        <nav class="segmented" aria-label="{e(c["aria_language"])}">
           {lang_nav}
         </nav>
-        <div class="segmented" role="group" aria-label="Theme">
+        <div class="segmented" role="group" aria-label="{e(c["aria_theme"])}">
           <button type="button" class="seg-btn" data-theme-btn="system" aria-pressed="true">{e(c["theme_system"])}</button>
           <button type="button" class="seg-btn" data-theme-btn="light" aria-pressed="false">{e(c["theme_light"])}</button>
           <button type="button" class="seg-btn" data-theme-btn="dark" aria-pressed="false">{e(c["theme_dark"])}</button>
@@ -406,9 +572,9 @@ def build_html(lang: str) -> str:
 
   <main id="main-content">
     <div class="container">
-      <section class="hero">
-        <span class="eyebrow">{e(c["eyebrow"])}</span>
-        <h1>{e(c["h1"])}</h1>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">{e(c["eyebrow"])}</p>
+        <h1 id="hero-title">{e(c["h1"])}</h1>
         <p class="lead">{e(c["lead"])}</p>
         <div class="hero-links">
           <a class="btn btn-primary" href="https://websanya.ru/">{e(c["cta_site"])}</a>
@@ -416,12 +582,11 @@ def build_html(lang: str) -> str:
         </div>
       </section>
 
-      <section aria-labelledby="projects-heading">
-        <h2 id="projects-heading" class="section-title">{e(c["section_projects"])}</h2>
-        <div class="project-grid">
-{chr(10).join(cards_html)}
-        </div>
-      </section>
+      <nav class="group-nav" aria-label="{e(c["group_nav_label"])}">
+{group_nav_html}
+      </nav>
+
+{chr(10).join(groups_html)}
 
       <section class="meta-panel" aria-labelledby="index-heading">
         <h2 id="index-heading" class="section-title">{e(c["section_index"])}</h2>
@@ -435,12 +600,12 @@ def build_html(lang: str) -> str:
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>{e(c["footer_copy"])}</span>
-      <div class="footer-links">
+      <nav class="footer-links" aria-label="{e(c["aria_footer"])}">
         <a href="https://websanya.ru/">websanya.ru</a>
         <a href="https://github.com/websanya">GitHub</a>
         <a href="https://t.me/websanya">Telegram</a>
         <a href="{prefix}llms.txt">llms.txt</a>
-      </div>
+      </nav>
     </div>
   </footer>
 
@@ -451,8 +616,13 @@ def build_html(lang: str) -> str:
 
 
 def build_404_html() -> str:
+    project_links = "\n".join(
+        f'          <li><a class="btn" href="{e(proj["url_en"])}">{e(proj["name_en"])}</a></li>'
+        for proj in PROJECTS
+        if proj["url_en"] != proj["repo"]
+    )
     return f"""<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -460,6 +630,7 @@ def build_404_html() -> str:
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="noindex">
   <title>404 | websanya Open Source</title>
+  <meta name="description" content="404 page of websanya.github.io. Try the open-source hub or one of the project pages.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f4ede0" id="meta-theme-color">
 
@@ -472,6 +643,8 @@ def build_404_html() -> str:
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
@@ -483,17 +656,17 @@ def build_404_html() -> str:
 
   <main id="main-content">
     <div class="container">
-      <section class="hero">
-        <span class="eyebrow">HTTP 404</span>
-        <h1>Page not found</h1>
-        <p class="lead">The requested URL does not exist on websanya.github.io. Use one of the active project links below.</p>
-        <div class="hero-links">
-          <a class="btn btn-primary" href="/">Open-source hub (EN)</a>
-          <a class="btn" href="/ru/">Каталог проектов (RU)</a>
-          <a class="btn" href="/muos-neoretro/">NeoRetro for muOS</a>
-          <a class="btn" href="/muos-observer/">muos-observer</a>
-          <a class="btn" href="/throne-sentinel/">throne-sentinel</a>
-        </div>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">HTTP 404</p>
+        <h1 id="hero-title">Page not found</h1>
+        <p class="lead">The requested URL does not exist on websanya.github.io. Try one of these.</p>
+        <nav aria-label="Projects">
+          <ul class="hero-links">
+            <li><a class="btn btn-primary" href="/">Open-source hub (EN)</a></li>
+            <li><a class="btn" href="/ru/" lang="ru">Каталог проектов (RU)</a></li>
+{project_links}
+          </ul>
+        </nav>
       </section>
     </div>
   </main>
@@ -501,10 +674,10 @@ def build_404_html() -> str:
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>Alexander Goncharov (websanya)</span>
-      <div class="footer-links">
+      <nav class="footer-links" aria-label="Links">
         <a href="https://websanya.ru/">websanya.ru</a>
         <a href="https://github.com/websanya">GitHub</a>
-      </div>
+      </nav>
     </div>
   </footer>
 </body>
@@ -523,6 +696,9 @@ Disallow: /*.md$
 User-agent: Bingbot
 Disallow: /*.md$
 
+User-agent: YandexBot
+Disallow: /*.md$
+
 User-agent: *
 Allow: /
 
@@ -531,20 +707,22 @@ Sitemap: {ORIGIN}sitemap.xml
 
 
 def build_sitemap_index() -> str:
-    sitemaps = [f"{ORIGIN}hub-sitemap.xml"]
-    for proj in PROJECTS:
-        if proj["sitemap"]:
-            sitemaps.append(proj["sitemap"])
-    entries = "\n".join(
+    entries = [
         f"""  <sitemap>
-    <loc>{url}</loc>
+    <loc>{ORIGIN}hub-sitemap.xml</loc>
     <lastmod>{LASTMOD}</lastmod>
   </sitemap>"""
-        for url in sitemaps
-    )
+    ]
+    for proj in PROJECTS:
+        if proj["sitemap"]:
+            entries.append(
+                f"""  <sitemap>
+    <loc>{proj["sitemap"]}</loc>
+  </sitemap>"""
+            )
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{entries}
+{chr(10).join(entries)}
 </sitemapindex>
 """
 
@@ -572,36 +750,53 @@ def build_hub_sitemap() -> str:
 
 
 def build_llms_txt() -> str:
-    project_lines = []
+    def main_bullet(proj: dict) -> str:
+        url = proj["repo"] if proj["url_en"] == proj["repo"] else proj["url_en"]
+        return f"- [{proj['name_en']}]({url}): {proj['llms_summary']}"
+
+    def optional_bullets(proj: dict) -> list[str]:
+        if proj["url_en"] == proj["repo"]:
+            return []
+        return [
+            f"- [{proj['name_en']} (RU)]({proj['url_ru']}): Russian landing page for {proj['name_en']}",
+            f"- [{proj['name_en']} llms.txt]({proj['llms_txt']}): Project-level facts and citation guide",
+            f"- [{proj['name_en']} GitHub]({proj['repo']}): Source repository and releases",
+        ]
+
+    sections = []
+    for group in GROUPS:
+        bullets = [main_bullet(proj) for proj in projects_in_group(group["slug"])]
+        sections.append("## " + group["name_en"] + "\n" + "\n".join(bullets))
+
+    sections.append(
+        """## Hub and author links
+- [websanya Open Source Hub (EN)](https://websanya.github.io/): Root catalog of active projects on GitHub Pages
+- [websanya Open Source Hub (RU)](https://websanya.github.io/ru/): Russian catalog of active projects on GitHub Pages
+- [Hub Markdown mirror (EN)](https://websanya.github.io/index.md): Plain Markdown summary of this hub
+- [Hub Markdown mirror (RU)](https://websanya.github.io/ru/index.md): Russian plain Markdown summary of this hub
+- [Alexander Goncharov personal site](https://websanya.ru/): Consulting, architecture articles, and podcasts
+- [Author llms.txt](https://websanya.ru/llms.txt): Canonical author profile and bibliography
+- [GitHub profile](https://github.com/websanya): Public repositories and release artifacts"""
+    )
+
+    optional_lines: list[str] = []
     for proj in PROJECTS:
-        project_lines.append(f"- [{proj['name_en']}]({proj['url_en']}): {proj['llms_summary']}")
-        if proj["url_ru"] != proj["url_en"]:
-            project_lines.append(f"- [{proj['name_ru']} (RU)]({proj['url_ru']}): Russian landing page for {proj['name_en']}")
-        if proj["llms_txt"]:
-            project_lines.append(f"- [{proj['name_en']} llms.txt]({proj['llms_txt']}): Project-level facts and citation guide")
-        if proj["url_en"] != proj["repo"]:
-            project_lines.append(f"- [{proj['name_en']} GitHub]({proj['repo']}): Source repository and releases")
+        optional_lines.extend(optional_bullets(proj))
+    sections.append("## Optional\n" + "\n".join(optional_lines))
+
+    body = "\n\n".join(sections)
 
     return f"""# websanya Open Source
 
-> Open-source project index hosted on GitHub Pages by Alexander Goncharov (`websanya`), author of `websanya.ru`, `NeoRetro for muOS`, `muos-observer`, `throne-sentinel`, and `drawio-diagrams`.
+> {LLMS_QUOTE}
 
 ### Identity and disambiguation
-- Canonical author entity: Alexander Goncharov (`websanya`), primary site `https://websanya.ru/`.
-- The `muos-neoretro` and `muos-observer` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
-- Last updated: `{LASTMOD}`.
+- Canonical author entity Alexander Goncharov (`websanya`), main site `https://websanya.ru/`.
+- The `muos-neoretro`, `muos-observer`, `muos-theme-lint`, and `muos-device-lab` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
 
-## Open-source projects
-{chr(10).join(project_lines)}
+Last updated `{LASTMOD}`.
 
-## Hub and author links
-- [websanya Open Source Hub (EN)]({ORIGIN}): Root catalog of active projects on GitHub Pages
-- [websanya Open Source Hub (RU)]({RU_URL}): Russian catalog of active projects on GitHub Pages
-- [Hub Markdown mirror (EN)]({ORIGIN}index.md): Plain Markdown summary of this hub
-- [Hub Markdown mirror (RU)]({RU_URL}index.md): Russian plain Markdown summary of this hub
-- [Alexander Goncharov personal site](https://websanya.ru/): Consulting, architecture articles, and podcasts
-- [Author llms.txt](https://websanya.ru/llms.txt): Canonical author profile and bibliography
-- [GitHub profile](https://github.com/websanya): Public repositories and release artifacts
+{body}
 """
 
 
@@ -609,30 +804,44 @@ def build_markdown_mirror(lang: str) -> str:
     is_ru = lang == "ru"
     c = COPY[lang]
     page_url = RU_URL if is_ru else ORIGIN
+    if is_ru:
+        canonical_label = "Каноническая страница"
+        llms_label = "Корневой llms.txt"
+        author_line = "- Автор Александр Гончаров (`websanya`), сайт [websanya.ru](https://websanya.ru/)"
+    else:
+        canonical_label = "Canonical page"
+        llms_label = "Root llms.txt"
+        author_line = "- Author Alexander Goncharov (`websanya`), site [websanya.ru](https://websanya.ru/)"
+
     lines = [
         f"# {plain_ascii_spaces(c['h1'])}",
         "",
         f"> {plain_ascii_spaces(c['lead'])}",
         "",
-        f"- Canonical page: {page_url}",
-        f"- Root `llms.txt`: {ORIGIN}llms.txt",
-        "- Author: " + ("Александр Гончаров (`websanya`), https://websanya.ru/" if is_ru else "Alexander Goncharov (`websanya`), https://websanya.ru/"),
-        "",
-        f"## {c['section_projects']}",
+        f"- [{canonical_label}]({page_url})",
+        f"- [{llms_label}]({ORIGIN}llms.txt)",
+        author_line,
         "",
     ]
-    for proj in PROJECTS:
-        p_name = proj["name_ru"] if is_ru else proj["name_en"]
-        p_desc = proj["desc_ru"] if is_ru else proj["desc_en"]
-        p_url = proj["url_ru"] if is_ru else proj["url_en"]
-        lines.append(f"### {p_name}")
-        lines.append(plain_ascii_spaces(p_desc))
-        if p_url != proj["repo"]:
-            lines.append(f"- {c['link_landing']}: {p_url}")
-        lines.append(f"- {c['link_repo']}: {proj['repo']}")
-        if proj["llms_txt"]:
-            lines.append(f"- `llms.txt`: {proj['llms_txt']}")
+
+    for group in GROUPS:
+        gname = group["name_ru"] if is_ru else group["name_en"]
+        lines.append(f"## {gname}")
         lines.append("")
+        for proj in projects_in_group(group["slug"]):
+            p_name = proj["name_ru"] if is_ru else proj["name_en"]
+            p_desc = proj["desc_ru"] if is_ru else proj["desc_en"]
+            p_url = proj["url_ru"] if is_ru else proj["url_en"]
+            lines.append(f"### {p_name}")
+            lines.append("")
+            lines.append(p_desc)
+            lines.append("")
+            if p_url != proj["repo"]:
+                lines.append(f"- [{c['link_landing']}]({p_url})")
+            lines.append(f"- [{c['link_repo']}]({proj['repo']})")
+            if proj["llms_txt"]:
+                lines.append(f"- [{c['link_llms']}]({proj['llms_txt']})")
+            lines.append("")
 
     return "\n".join(lines)
 
@@ -641,6 +850,8 @@ def build_manifest() -> str:
     manifest = {
         "name": "websanya Open Source",
         "short_name": "websanya",
+        "lang": "en",
+        "scope": "/",
         "start_url": "/",
         "display": "browser",
         "background_color": "#f4ede0",

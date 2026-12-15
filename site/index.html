@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light" data-asset-base="">
+<html lang="en" data-asset-base="">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,8 +9,8 @@
   <meta name="google-site-verification" content="3adb2zyZYNtIUCqPmPe_yVdtgQ4dGTIL8eCQJGRgu1c">
   <meta name="msvalidate.01" content="7539AB6FBFF2CF8A264C9520A8C27C46">
   <meta name="yandex-verification" content="02b0524043097f63">
-  <title>websanya Open Source | Projects on GitHub Pages</title>
-  <meta name="description" content="Open-source projects by Alexander Goncharov (websanya): NeoRetro themes and muos-observer telemetry for muOS Andromeda handhelds, plus developer tools.">
+  <title>websanya Open Source | muOS, Rust, Go &amp; Python Projects</title>
+  <meta name="description" content="Open-source projects by websanya. muOS themes and telemetry, a Rust PF guard for macOS, a Telegram bot, Homebrew tooling, and draw.io Agent Skills.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f4ede0" id="meta-theme-color">
 
@@ -30,18 +30,18 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:url" content="https://websanya.github.io/">
-  <meta property="og:title" content="websanya Open Source | Projects on GitHub Pages">
-  <meta property="og:description" content="Open-source projects by Alexander Goncharov (websanya): NeoRetro themes and muos-observer telemetry for muOS Andromeda handhelds, plus developer tools.">
+  <meta property="og:title" content="websanya Open Source | muOS, Rust, Go &amp; Python Projects">
+  <meta property="og:description" content="Open-source projects by websanya. muOS themes and telemetry, a Rust PF guard for macOS, a Telegram bot, Homebrew tooling, and draw.io Agent Skills.">
   <meta property="og:image" content="https://websanya.github.io/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="websanya Open Source hub listing NeoRetro for muOS, muos-observer, and developer tools">
+  <meta property="og:image:alt" content="websanya Open Source hub with muOS themes and telemetry, a Rust macOS PF guard, a Telegram bot, and Agent Skills">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="websanya Open Source | Projects on GitHub Pages">
-  <meta name="twitter:description" content="Open-source projects by Alexander Goncharov (websanya): NeoRetro themes and muos-observer telemetry for muOS Andromeda handhelds, plus developer tools.">
+  <meta name="twitter:title" content="websanya Open Source | muOS, Rust, Go &amp; Python Projects">
+  <meta name="twitter:description" content="Open-source projects by websanya. muOS themes and telemetry, a Rust PF guard for macOS, a Telegram bot, Homebrew tooling, and draw.io Agent Skills.">
   <meta name="twitter:image" content="https://websanya.github.io/og-image.png">
-  <meta name="twitter:image:alt" content="websanya Open Source hub listing NeoRetro for muOS, muos-observer, and developer tools">
+  <meta name="twitter:image:alt" content="websanya Open Source hub with muOS themes and telemetry, a Rust macOS PF guard, a Telegram bot, and Agent Skills">
 
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
@@ -62,6 +62,7 @@
         "Александр Гончаров",
         "Вебсаня"
       ],
+      "jobTitle": "Deputy CTO",
       "url": "https://websanya.ru/",
       "sameAs": [
         "https://github.com/websanya",
@@ -88,9 +89,10 @@
       "@type": "CollectionPage",
       "@id": "https://websanya.github.io/#webpage",
       "url": "https://websanya.github.io/",
-      "name": "websanya Open Source | Projects on GitHub Pages",
-      "description": "Open-source projects by Alexander Goncharov (websanya): NeoRetro themes and muos-observer telemetry for muOS Andromeda handhelds, plus developer tools.",
+      "name": "websanya Open Source | muOS, Rust, Go & Python Projects",
+      "description": "Open-source projects by websanya. muOS themes and telemetry, a Rust PF guard for macOS, a Telegram bot, Homebrew tooling, and draw.io Agent Skills.",
       "inLanguage": "en",
+      "dateModified": "2026-12-15",
       "isPartOf": {
         "@id": "https://websanya.github.io/#website"
       },
@@ -113,26 +115,90 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "NeoRetro for muOS",
-            "url": "https://websanya.github.io/muos-neoretro/"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "NeoRetro for muOS",
+              "description": "Dark and Light theme pair for muOS (MustardOS) 2606.0 Andromeda with separate native layouts across five handheld resolutions (640x480 to 1280x720), horizontal Explore carousel, opaque in-game HUD overlays, and an optional Companion pack installed without SSH.",
+              "url": "https://websanya.github.io/muos-neoretro/",
+              "codeRepository": "https://github.com/websanya/muos-neoretro"
+            }
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "muos-observer",
-            "url": "https://websanya.github.io/muos-observer/"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "muos-observer",
+              "description": "Self-hosted playtime tracker for muOS Andromeda handhelds, written in Go with SQLite. Renders shareable 1080x1350 summary cards, syncs RetroAchievements, and measures overnight battery drain in sleep mode. Exports to Prometheus, Grafana, Zabbix, and Loki without microSD writes.",
+              "url": "https://websanya.github.io/muos-observer/",
+              "codeRepository": "https://github.com/websanya/muos-observer"
+            }
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "throne-sentinel",
-            "url": "https://websanya.github.io/throne-sentinel/"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "muos-theme-lint",
+              "description": "Static validator and PlutoSVG glyph compatibility linter for muOS themes. Ships as a Python CLI and a GitHub Action with no runtime dependencies.",
+              "url": "https://github.com/websanya/muos-theme-lint",
+              "codeRepository": "https://github.com/websanya/muos-theme-lint"
+            }
           },
           {
             "@type": "ListItem",
             "position": 4,
-            "name": "drawio-diagrams",
-            "url": "https://websanya.github.io/drawio-diagrams/"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "muos-device-lab",
+              "description": "Dependency-free remote E2E QA harness on Python 3.12+ for muOS handhelds over SSH. Drives input via evemu-event and captures screens via screen.sh. Verified on Anbernic RG40XX H.",
+              "url": "https://github.com/websanya/muos-device-lab",
+              "codeRepository": "https://github.com/websanya/muos-device-lab"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "throne-sentinel",
+              "description": "Fail-closed PF firewall guard for macOS that blocks network traffic on failure, with a menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified release updater for Throne headless. Written in Rust, no Electron.",
+              "url": "https://websanya.github.io/throne-sentinel/",
+              "codeRepository": "https://github.com/websanya/throne-sentinel"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "homebrew-tap",
+              "description": "Homebrew tap for my tools. For now it ships only throne-sentinel (brew install websanya/tap/throne-sentinel).",
+              "url": "https://github.com/websanya/homebrew-tap",
+              "codeRepository": "https://github.com/websanya/homebrew-tap"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "drawio-diagrams",
+              "description": "Agent skill for building editable .drawio diagrams: architecture, DFD, UML sequence, workflow, and slide decks. Non-crossing orthogonal routing, native Electron XML, --export-only edit preservation, and a fix for the macOS Launch Services crash. Included in Agentic Awesome Skills.",
+              "url": "https://websanya.github.io/drawio-diagrams/",
+              "codeRepository": "https://github.com/websanya/drawio-diagrams"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "slovobot-pro",
+              "description": "Telegram group bot written in Rust on PostgreSQL 19. 45 commands across seven modules covering analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls.",
+              "url": "https://websanya.github.io/slovobot-pro/",
+              "codeRepository": "https://github.com/websanya/slovobot-pro"
+            }
           }
         ]
       }
@@ -169,50 +235,142 @@
 
   <main id="main-content">
     <div class="container">
-      <section class="hero">
-        <span class="eyebrow">Alexander Goncharov / websanya</span>
-        <h1>Open-source projects by websanya</h1>
-        <p class="lead">Small self-contained tools built for my own handhelds, homelab, and engineering workflows. Everything below is source-available on GitHub with no cloud accounts or tracking.</p>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Alexander Goncharov / websanya</p>
+        <h1 id="hero-title">Open-source projects by websanya</h1>
+        <p class="lead">Small self-contained tools built for my own handhelds, homelab, and engineering workflows. Everything below is open source on GitHub with no cloud accounts or tracking.</p>
         <div class="hero-links">
           <a class="btn btn-primary" href="https://websanya.ru/">websanya.ru</a>
           <a class="btn" href="https://github.com/websanya">GitHub profile</a>
         </div>
       </section>
 
-      <section aria-labelledby="projects-heading">
-        <h2 id="projects-heading" class="section-title">Active projects</h2>
+      <nav class="group-nav" aria-label="Project groups">
+        <a class="group-pill" href="#group-muos">muOS handhelds</a>
+        <a class="group-pill" href="#group-macos-system">macOS and system tools</a>
+        <a class="group-pill" href="#group-ai-bots">AI agents and bots</a>
+      </nav>
+
+      <section class="project-group" id="group-muos" aria-labelledby="group-muos-title">
+        <h2 id="group-muos-title" class="group-title">muOS handhelds <span class="group-count" aria-hidden="true">4</span><span class="visually-hidden"> 4 projects</span></h2>
         <div class="project-grid">
         <article class="card">
-          <div class="card-meta"><span class="pill pill-jade">muOS Andromeda</span><span class="pill">5 resolutions</span><span class="pill">MIT / GPL-3.0</span></div>
-          <h2>NeoRetro for muOS</h2>
-          <p>Dark and Light theme pair for muOS (MustardOS) 2606.0 Andromeda with separate native layouts across five handheld resolutions (640x480 to 1280x720), horizontal Explore carousel, opaque in-game HUD overlays, and an optional no-SSH Companion pack.</p>
-          <div class="card-links">
-            <a href="https://websanya.github.io/muos-neoretro/">Landing &amp; docs</a> <a href="https://github.com/websanya/muos-neoretro">GitHub repo</a> <a href="https://websanya.github.io/muos-neoretro/llms.txt">llms.txt</a>
-          </div>
+          <h3>NeoRetro for muOS</h3>
+          <ul class="card-meta">
+            <li><span class="pill pill-jade">muOS Andromeda</span></li>
+            <li><span class="pill">5 resolutions</span></li>
+            <li><span class="pill">MIT / GPL-3.0</span></li>
+          </ul>
+          <p>Dark and Light theme pair for muOS (MustardOS) 2606.0 Andromeda with separate native layouts across five handheld resolutions (640x480 to 1280x720), horizontal Explore carousel, opaque in-game HUD overlays, and an optional Companion pack installed without SSH.</p>
+          <ul class="card-links">
+            <li><a href="https://websanya.github.io/muos-neoretro/">Landing &amp; docs<span class="visually-hidden">: NeoRetro for muOS</span></a></li>
+            <li><a href="https://github.com/websanya/muos-neoretro">GitHub repo<span class="visually-hidden">: NeoRetro for muOS</span></a></li>
+            <li><a href="https://websanya.github.io/muos-neoretro/llms.txt">llms.txt<span class="visually-hidden">: NeoRetro for muOS</span></a></li>
+          </ul>
         </article>
         <article class="card">
-          <div class="card-meta"><span class="pill pill-jade">Go</span><span class="pill">SQLite</span><span class="pill">MIT</span></div>
-          <h2>muos-observer</h2>
-          <p>Self-hosted Go and pure-Go SQLite playtime tracker, 1080x1350 shareable summary card generator, RetroAchievements Web API v1 sync, and overnight sleep battery drain telemetry for muOS Andromeda handhelds with zero microSD writes.</p>
-          <div class="card-links">
-            <a href="https://websanya.github.io/muos-observer/">Landing &amp; docs</a> <a href="https://github.com/websanya/muos-observer">GitHub repo</a> <a href="https://websanya.github.io/muos-observer/llms.txt">llms.txt</a>
-          </div>
+          <h3>muos-observer</h3>
+          <ul class="card-meta">
+            <li><span class="pill pill-jade">Go</span></li>
+            <li><span class="pill">SQLite</span></li>
+            <li><span class="pill">MIT</span></li>
+          </ul>
+          <p>Self-hosted playtime tracker for muOS Andromeda handhelds, written in Go with SQLite. Renders shareable 1080x1350 summary cards, syncs RetroAchievements, and measures overnight battery drain in sleep mode. Exports to Prometheus, Grafana, Zabbix, and Loki without microSD writes.</p>
+          <ul class="card-links">
+            <li><a href="https://websanya.github.io/muos-observer/">Landing &amp; docs<span class="visually-hidden">: muos-observer</span></a></li>
+            <li><a href="https://github.com/websanya/muos-observer">GitHub repo<span class="visually-hidden">: muos-observer</span></a></li>
+            <li><a href="https://websanya.github.io/muos-observer/llms.txt">llms.txt<span class="visually-hidden">: muos-observer</span></a></li>
+          </ul>
         </article>
         <article class="card">
-          <div class="card-meta"><span class="pill pill-jade">Rust</span><span class="pill">macOS PF</span><span class="pill">MIT</span></div>
-          <h2>throne-sentinel</h2>
-          <p>Fail-closed macOS PF firewall guard, menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified release updater for Throne headless, built in Rust with zero Electron.</p>
-          <div class="card-links">
-            <a href="https://websanya.github.io/throne-sentinel/">Landing &amp; docs</a> <a href="https://github.com/websanya/throne-sentinel">GitHub repo</a> <a href="https://websanya.github.io/throne-sentinel/llms.txt">llms.txt</a>
-          </div>
+          <h3>muos-theme-lint</h3>
+          <ul class="card-meta">
+            <li><span class="pill pill-jade">Python CLI</span></li>
+            <li><span class="pill">GitHub Action</span></li>
+            <li><span class="pill">MIT</span></li>
+          </ul>
+          <p>Static validator and PlutoSVG glyph compatibility linter for muOS themes. Ships as a Python CLI and a GitHub Action with no runtime dependencies.</p>
+          <ul class="card-links">
+            <li><a href="https://github.com/websanya/muos-theme-lint">GitHub repo<span class="visually-hidden">: muos-theme-lint</span></a></li>
+          </ul>
         </article>
         <article class="card">
-          <div class="card-meta"><span class="pill pill-jade">Agent Skill</span><span class="pill">draw.io</span><span class="pill">Python</span><span class="pill">MIT</span></div>
-          <h2>drawio-diagrams</h2>
-          <p>Agent skill for building editable .drawio architecture, DFD, UML sequence, workflow, and slide diagrams with non-crossing orthogonal routing, native Electron XML, --export-only edit preservation, and macOS Launch Services crash fix. Included in Agentic Awesome Skills.</p>
-          <div class="card-links">
-            <a href="https://websanya.github.io/drawio-diagrams/">Landing &amp; docs</a> <a href="https://github.com/websanya/drawio-diagrams">GitHub repo</a> <a href="https://websanya.github.io/drawio-diagrams/llms.txt">llms.txt</a>
-          </div>
+          <h3>muos-device-lab</h3>
+          <ul class="card-meta">
+            <li><span class="pill pill-jade">Python 3.12+</span></li>
+            <li><span class="pill">E2E QA</span></li>
+            <li><span class="pill">MIT</span></li>
+          </ul>
+          <p>Dependency-free remote E2E QA harness on Python 3.12+ for muOS handhelds over SSH. Drives input via evemu-event and captures screens via screen.sh. Verified on Anbernic RG40XX H.</p>
+          <ul class="card-links">
+            <li><a href="https://github.com/websanya/muos-device-lab">GitHub repo<span class="visually-hidden">: muos-device-lab</span></a></li>
+          </ul>
+        </article>
+        </div>
+      </section>
+      <section class="project-group" id="group-macos-system" aria-labelledby="group-macos-system-title">
+        <h2 id="group-macos-system-title" class="group-title">macOS and system tools <span class="group-count" aria-hidden="true">2</span><span class="visually-hidden"> 2 projects</span></h2>
+        <div class="project-grid">
+        <article class="card">
+          <h3>throne-sentinel</h3>
+          <ul class="card-meta">
+            <li><span class="pill pill-jade">Rust</span></li>
+            <li><span class="pill">macOS PF</span></li>
+            <li><span class="pill">MIT</span></li>
+          </ul>
+          <p>Fail-closed PF firewall guard for macOS that blocks network traffic on failure, with a menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified release updater for Throne headless. Written in Rust, no Electron.</p>
+          <ul class="card-links">
+            <li><a href="https://websanya.github.io/throne-sentinel/">Landing &amp; docs<span class="visually-hidden">: throne-sentinel</span></a></li>
+            <li><a href="https://github.com/websanya/throne-sentinel">GitHub repo<span class="visually-hidden">: throne-sentinel</span></a></li>
+            <li><a href="https://websanya.github.io/throne-sentinel/llms.txt">llms.txt<span class="visually-hidden">: throne-sentinel</span></a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>homebrew-tap</h3>
+          <ul class="card-meta">
+            <li><span class="pill pill-jade">Ruby</span></li>
+            <li><span class="pill">Homebrew</span></li>
+            <li><span class="pill">MIT</span></li>
+          </ul>
+          <p>Homebrew tap for my tools. For now it ships only throne-sentinel (brew install websanya/tap/throne-sentinel).</p>
+          <ul class="card-links">
+            <li><a href="https://github.com/websanya/homebrew-tap">GitHub repo<span class="visually-hidden">: homebrew-tap</span></a></li>
+          </ul>
+        </article>
+        </div>
+      </section>
+      <section class="project-group" id="group-ai-bots" aria-labelledby="group-ai-bots-title">
+        <h2 id="group-ai-bots-title" class="group-title">AI agents and bots <span class="group-count" aria-hidden="true">2</span><span class="visually-hidden"> 2 projects</span></h2>
+        <div class="project-grid">
+        <article class="card">
+          <h3>drawio-diagrams</h3>
+          <ul class="card-meta">
+            <li><span class="pill pill-jade">Agent Skill</span></li>
+            <li><span class="pill">draw.io</span></li>
+            <li><span class="pill">Python</span></li>
+            <li><span class="pill">MIT</span></li>
+          </ul>
+          <p>Agent skill for building editable .drawio diagrams: architecture, DFD, UML sequence, workflow, and slide decks. Non-crossing orthogonal routing, native Electron XML, --export-only edit preservation, and a fix for the macOS Launch Services crash. Included in Agentic Awesome Skills.</p>
+          <ul class="card-links">
+            <li><a href="https://websanya.github.io/drawio-diagrams/">Landing &amp; docs<span class="visually-hidden">: drawio-diagrams</span></a></li>
+            <li><a href="https://github.com/websanya/drawio-diagrams">GitHub repo<span class="visually-hidden">: drawio-diagrams</span></a></li>
+            <li><a href="https://websanya.github.io/drawio-diagrams/llms.txt">llms.txt<span class="visually-hidden">: drawio-diagrams</span></a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>slovobot-pro</h3>
+          <ul class="card-meta">
+            <li><span class="pill pill-jade">Rust</span></li>
+            <li><span class="pill">PostgreSQL 19</span></li>
+            <li><span class="pill">Telegram bot</span></li>
+            <li><span class="pill">MIT</span></li>
+          </ul>
+          <p>Telegram group bot written in Rust on PostgreSQL 19. 45 commands across seven modules covering analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls.</p>
+          <ul class="card-links">
+            <li><a href="https://websanya.github.io/slovobot-pro/">Landing &amp; docs<span class="visually-hidden">: slovobot-pro</span></a></li>
+            <li><a href="https://github.com/websanya/slovobot-pro">GitHub repo<span class="visually-hidden">: slovobot-pro</span></a></li>
+            <li><a href="https://websanya.github.io/slovobot-pro/llms.txt">llms.txt<span class="visually-hidden">: slovobot-pro</span></a></li>
+          </ul>
         </article>
         </div>
       </section>
@@ -220,10 +378,10 @@
       <section class="meta-panel" aria-labelledby="index-heading">
         <h2 id="index-heading" class="section-title">Machine-readable endpoints</h2>
         <ul class="meta-list">
-          <li><a href="llms.txt">Root llms.txt</a>: Structured directory of projects and canonical links for AI tools.</li>
-          <li><a href="sitemap.xml">Sitemap index</a>: Aggregated XML sitemap covering this hub and project sites.</li>
-          <li><a href="index.md">Markdown mirror (EN)</a>: Plain Markdown copy of this page.</li>
-          <li><a href="https://websanya.ru/llms.txt">Author llms.txt</a>: Primary identity, consulting, and writing index on websanya.ru.</li>
+          <li><a href="llms.txt">Root llms.txt</a> (structured directory of projects and canonical links for AI tools).</li>
+          <li><a href="sitemap.xml">Sitemap index</a> (aggregated XML sitemap covering the hub and all 5 project sites).</li>
+          <li><a href="index.md">Markdown mirror (EN)</a> (plain Markdown copy of this page).</li>
+          <li><a href="https://websanya.ru/llms.txt">Author llms.txt</a> (primary identity, consulting, and writing index on websanya.ru).</li>
         </ul>
       </section>
     </div>
@@ -232,12 +390,12 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>Alexander Goncharov (websanya). Static HTML, self-hosted fonts, zero trackers.</span>
-      <div class="footer-links">
+      <nav class="footer-links" aria-label="Links">
         <a href="https://websanya.ru/">websanya.ru</a>
         <a href="https://github.com/websanya">GitHub</a>
         <a href="https://t.me/websanya">Telegram</a>
         <a href="llms.txt">llms.txt</a>
-      </div>
+      </nav>
     </div>
   </footer>
 

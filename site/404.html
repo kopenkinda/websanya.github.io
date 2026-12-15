@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="noindex">
   <title>404 | websanya Open Source</title>
+  <meta name="description" content="404 page of websanya.github.io. Try the open-source hub or one of the project pages.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f4ede0" id="meta-theme-color">
 
@@ -19,6 +20,8 @@
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
@@ -30,17 +33,21 @@
 
   <main id="main-content">
     <div class="container">
-      <section class="hero">
-        <span class="eyebrow">HTTP 404</span>
-        <h1>Page not found</h1>
-        <p class="lead">The requested URL does not exist on websanya.github.io. Use one of the active project links below.</p>
-        <div class="hero-links">
-          <a class="btn btn-primary" href="/">Open-source hub (EN)</a>
-          <a class="btn" href="/ru/">Каталог проектов (RU)</a>
-          <a class="btn" href="/muos-neoretro/">NeoRetro for muOS</a>
-          <a class="btn" href="/muos-observer/">muos-observer</a>
-          <a class="btn" href="/throne-sentinel/">throne-sentinel</a>
-        </div>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">HTTP 404</p>
+        <h1 id="hero-title">Page not found</h1>
+        <p class="lead">The requested URL does not exist on websanya.github.io. Try one of these.</p>
+        <nav aria-label="Projects">
+          <ul class="hero-links">
+            <li><a class="btn btn-primary" href="/">Open-source hub (EN)</a></li>
+            <li><a class="btn" href="/ru/" lang="ru">Каталог проектов (RU)</a></li>
+          <li><a class="btn" href="https://websanya.github.io/muos-neoretro/">NeoRetro for muOS</a></li>
+          <li><a class="btn" href="https://websanya.github.io/muos-observer/">muos-observer</a></li>
+          <li><a class="btn" href="https://websanya.github.io/throne-sentinel/">throne-sentinel</a></li>
+          <li><a class="btn" href="https://websanya.github.io/drawio-diagrams/">drawio-diagrams</a></li>
+          <li><a class="btn" href="https://websanya.github.io/slovobot-pro/">slovobot-pro</a></li>
+          </ul>
+        </nav>
       </section>
     </div>
   </main>
@@ -48,10 +55,10 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>Alexander Goncharov (websanya)</span>
-      <div class="footer-links">
+      <nav class="footer-links" aria-label="Links">
         <a href="https://websanya.ru/">websanya.ru</a>
         <a href="https://github.com/websanya">GitHub</a>
-      </div>
+      </nav>
     </div>
   </footer>
 </body>

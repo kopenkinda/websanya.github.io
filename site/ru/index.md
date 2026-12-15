@@ -1,33 +1,71 @@
 # Открытые проекты websanya
 
-> Небольшие автономные инструменты, которые я делаю для своих портативных консолей, домашнего сервера и рабочих инженерных задач. Все исходники открыты на GitHub, без облачных аккаунтов и трекеров.
+> Небольшие самодостаточные инструменты, которые я делаю для своих портативных консолей, домашнего сервера и рабочих задач. Все исходники открыты на GitHub, без облачных аккаунтов и трекеров.
 
-- Canonical page: https://websanya.github.io/ru/
-- Root `llms.txt`: https://websanya.github.io/llms.txt
-- Author: Александр Гончаров (`websanya`), https://websanya.ru/
+- [Каноническая страница](https://websanya.github.io/ru/)
+- [Корневой llms.txt](https://websanya.github.io/llms.txt)
+- Автор Александр Гончаров (`websanya`), сайт [websanya.ru](https://websanya.ru/)
 
-## Активные проекты
+## Консоли на muOS
 
 ### NeoRetro для muOS
-Темная и светлая темы для muOS (MustardOS) 2606.0 Andromeda с отдельной версткой под пять родных разрешений (от 640x480 до 1280x720), каруселью Explore, непрозрачными HUD-оверлеями и опциональным пакетом Companion без SSH.
-- Сайт и описание: https://websanya.github.io/muos-neoretro/ru/
-- Репозиторий GitHub: https://github.com/websanya/muos-neoretro
-- `llms.txt`: https://websanya.github.io/muos-neoretro/llms.txt
+
+Темная и светлая темы для muOS (MustardOS) 2606.0 Andromeda с отдельной версткой под пять нативных разрешений экрана (от 640x480 до 1280x720), каруселью Explore, непрозрачными HUD-оверлеями и пакетом Companion, который ставится без SSH.
+
+- [Сайт и описание](https://websanya.github.io/muos-neoretro/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/muos-neoretro)
+- [llms.txt](https://websanya.github.io/muos-neoretro/llms.txt)
 
 ### muos-observer
-Локальный трекер игрового времени на Go и SQLite для консолей на muOS Andromeda: итоговые карточки 1080x1350, синхронизация RetroAchievements, замер ночного разряда батареи во сне и экспорт в Prometheus, Grafana, Zabbix и Loki без записи на microSD.
-- Сайт и описание: https://websanya.github.io/muos-observer/ru/
-- Репозиторий GitHub: https://github.com/websanya/muos-observer
-- `llms.txt`: https://websanya.github.io/muos-observer/llms.txt
+
+Трекер игрового времени для своего сервера и консолей на muOS Andromeda, на Go и SQLite. Рендерит карточки 1080x1350, синхронизирует RetroAchievements, замеряет разряд батареи за ночь в режиме сна. Экспорт в Prometheus, Grafana, Zabbix и Loki без записи на microSD.
+
+- [Сайт и описание](https://websanya.github.io/muos-observer/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/muos-observer)
+- [llms.txt](https://websanya.github.io/muos-observer/llms.txt)
+
+### muos-theme-lint
+
+Статический валидатор тем muOS и линтер совместимости глифов PlutoSVG. Python CLI и GitHub Action без зависимостей в рантайме.
+
+- [Репозиторий GitHub](https://github.com/websanya/muos-theme-lint)
+
+### muos-device-lab
+
+Стенд для удаленных E2E-тестов консолей на muOS по SSH, Python 3.12+, без зависимостей. Управляет вводом через evemu-event и снимает экран через screen.sh. Проверен на Anbernic RG40XX H.
+
+- [Репозиторий GitHub](https://github.com/websanya/muos-device-lab)
+
+## macOS и системные утилиты
 
 ### throne-sentinel
-Fail-closed PF-страж для macOS, контроллер в меню-баре, локальный Battle-Card интерфейс, CLI и апдейтер с проверкой SHA-256 для Throne headless. Написан на Rust без Electron.
-- Сайт и описание: https://websanya.github.io/throne-sentinel/ru/
-- Репозиторий GitHub: https://github.com/websanya/throne-sentinel
-- `llms.txt`: https://websanya.github.io/throne-sentinel/llms.txt
+
+Утилита для macOS, которая блокирует сетевой трафик через PF при сбое (fail-closed). Контроллер в строке меню, интерфейс Battle-Card на localhost, CLI и апдейтер с проверкой SHA-256 для Throne headless. Написан на Rust без Electron.
+
+- [Сайт и описание](https://websanya.github.io/throne-sentinel/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/throne-sentinel)
+- [llms.txt](https://websanya.github.io/throne-sentinel/llms.txt)
+
+### homebrew-tap
+
+Homebrew-tap с моими утилитами. Пока в нем только throne-sentinel (brew install websanya/tap/throne-sentinel).
+
+- [Репозиторий GitHub](https://github.com/websanya/homebrew-tap)
+
+## ИИ-агенты и боты
 
 ### drawio-diagrams
-Навык для ИИ-агентов по сборке редактируемых схем архитектуры, DFD, UML sequence и слайдов в формате .drawio с непересекающейся трассировкой, нативным Electron XML, режимом --export-only и обходом краша macOS. Включен в каталог Agentic Awesome Skills.
-- Сайт и описание: https://websanya.github.io/drawio-diagrams/ru/
-- Репозиторий GitHub: https://github.com/websanya/drawio-diagrams
-- `llms.txt`: https://websanya.github.io/drawio-diagrams/llms.txt
+
+Навык для ИИ-агентов по сборке редактируемых схем архитектуры, DFD, UML sequence, workflow и слайдов в формате .drawio с непересекающейся трассировкой, нативным Electron XML, режимом --export-only и обходом падения Launch Services на macOS. Включен в каталог Agentic Awesome Skills.
+
+- [Сайт и описание](https://websanya.github.io/drawio-diagrams/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/drawio-diagrams)
+- [llms.txt](https://websanya.github.io/drawio-diagrams/llms.txt)
+
+### slovobot-pro
+
+Групповой Telegram-бот на Rust и PostgreSQL 19, 45 команд в семи модулях. Аналитика, репутация, стикеры-цитаты, которые рендерятся на CPU, ежедневные награды, испытания и управление приватностью.
+
+- [Сайт и описание](https://websanya.github.io/slovobot-pro/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/slovobot-pro)
+- [llms.txt](https://websanya.github.io/slovobot-pro/llms.txt)

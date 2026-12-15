@@ -8,6 +8,9 @@ Disallow: /*.md$
 User-agent: Bingbot
 Disallow: /*.md$
 
+User-agent: YandexBot
+Disallow: /*.md$
+
 User-agent: *
 Allow: /
 

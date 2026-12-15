@@ -1,29 +1,26 @@
 # websanya Open Source
 
-> Open-source project index hosted on GitHub Pages by Alexander Goncharov (`websanya`), author of `websanya.ru`, `NeoRetro for muOS`, `muos-observer`, `throne-sentinel`, and `drawio-diagrams`.
+> Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io diagrams, and a Rust Telegram group bot on PostgreSQL 19. Everything ships as static GitHub Pages sites or open GitHub repositories with no tracking.
 
 ### Identity and disambiguation
-- Canonical author entity: Alexander Goncharov (`websanya`), primary site `https://websanya.ru/`.
-- The `muos-neoretro` and `muos-observer` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
-- Last updated: `2026-12-13`.
+- Canonical author entity Alexander Goncharov (`websanya`), main site `https://websanya.ru/`.
+- The `muos-neoretro`, `muos-observer`, `muos-theme-lint`, and `muos-device-lab` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
 
-## Open-source projects
-- [NeoRetro for muOS](https://websanya.github.io/muos-neoretro/): Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack
-- [NeoRetro для muOS (RU)](https://websanya.github.io/muos-neoretro/ru/): Russian landing page for NeoRetro for muOS
-- [NeoRetro for muOS llms.txt](https://websanya.github.io/muos-neoretro/llms.txt): Project-level facts and citation guide
-- [NeoRetro for muOS GitHub](https://github.com/websanya/muos-neoretro): Source repository and releases
-- [muos-observer](https://websanya.github.io/muos-observer/): Self-hosted Go playtime tracker, 1080x1350 summary cards, RetroAchievements sync, and sleep battery telemetry for muOS Andromeda
-- [muos-observer (RU)](https://websanya.github.io/muos-observer/ru/): Russian landing page for muos-observer
-- [muos-observer llms.txt](https://websanya.github.io/muos-observer/llms.txt): Project-level facts and citation guide
-- [muos-observer GitHub](https://github.com/websanya/muos-observer): Source repository and releases
-- [throne-sentinel](https://websanya.github.io/throne-sentinel/): Rust fail-closed macOS PF guard, menu-bar controller, Battle-Card UI, CLI, and verified updater for Throne headless
-- [throne-sentinel (RU)](https://websanya.github.io/throne-sentinel/ru/): Russian landing page for throne-sentinel
-- [throne-sentinel llms.txt](https://websanya.github.io/throne-sentinel/llms.txt): Project-level facts and citation guide
-- [throne-sentinel GitHub](https://github.com/websanya/throne-sentinel): Source repository and releases
-- [drawio-diagrams](https://websanya.github.io/drawio-diagrams/): Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and macOS crash fix (included in Agentic Awesome Skills)
-- [drawio-diagrams (RU)](https://websanya.github.io/drawio-diagrams/ru/): Russian landing page for drawio-diagrams
-- [drawio-diagrams llms.txt](https://websanya.github.io/drawio-diagrams/llms.txt): Project-level facts and citation guide
-- [drawio-diagrams GitHub](https://github.com/websanya/drawio-diagrams): Source repository and releases
+Last updated `2026-12-15`.
+
+## muOS handhelds
+- [NeoRetro for muOS](https://websanya.github.io/muos-neoretro/): Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack installed without SSH
+- [muos-observer](https://websanya.github.io/muos-observer/): Self-hosted Go playtime tracker for muOS Andromeda, 1080x1350 summary cards, RetroAchievements sync, and overnight sleep battery drain, with exports to Prometheus, Grafana, Zabbix, and Loki
+- [muos-theme-lint](https://github.com/websanya/muos-theme-lint): Static muOS theme validator and PlutoSVG glyph compatibility linter as a Python CLI and GitHub Action, no runtime dependencies
+- [muos-device-lab](https://github.com/websanya/muos-device-lab): Dependency-free Python 3.12+ remote E2E QA harness for muOS handhelds over SSH via evemu-event and screen.sh, verified on Anbernic RG40XX H
+
+## macOS and system tools
+- [throne-sentinel](https://websanya.github.io/throne-sentinel/): Rust fail-closed macOS PF guard, menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified updater for Throne headless
+- [homebrew-tap](https://github.com/websanya/homebrew-tap): Homebrew tap for websanya tools, for now shipping only throne-sentinel via brew install websanya/tap/throne-sentinel
+
+## AI agents and bots
+- [drawio-diagrams](https://websanya.github.io/drawio-diagrams/): Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and a fix for the macOS Launch Services crash (included in Agentic Awesome Skills)
+- [slovobot-pro](https://websanya.github.io/slovobot-pro/): Rust Telegram group bot on PostgreSQL 19 with 45 commands across seven modules, analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls
 
 ## Hub and author links
 - [websanya Open Source Hub (EN)](https://websanya.github.io/): Root catalog of active projects on GitHub Pages
@@ -33,3 +30,20 @@
 - [Alexander Goncharov personal site](https://websanya.ru/): Consulting, architecture articles, and podcasts
 - [Author llms.txt](https://websanya.ru/llms.txt): Canonical author profile and bibliography
 - [GitHub profile](https://github.com/websanya): Public repositories and release artifacts
+
+## Optional
+- [NeoRetro for muOS (RU)](https://websanya.github.io/muos-neoretro/ru/): Russian landing page for NeoRetro for muOS
+- [NeoRetro for muOS llms.txt](https://websanya.github.io/muos-neoretro/llms.txt): Project-level facts and citation guide
+- [NeoRetro for muOS GitHub](https://github.com/websanya/muos-neoretro): Source repository and releases
+- [muos-observer (RU)](https://websanya.github.io/muos-observer/ru/): Russian landing page for muos-observer
+- [muos-observer llms.txt](https://websanya.github.io/muos-observer/llms.txt): Project-level facts and citation guide
+- [muos-observer GitHub](https://github.com/websanya/muos-observer): Source repository and releases
+- [throne-sentinel (RU)](https://websanya.github.io/throne-sentinel/ru/): Russian landing page for throne-sentinel
+- [throne-sentinel llms.txt](https://websanya.github.io/throne-sentinel/llms.txt): Project-level facts and citation guide
+- [throne-sentinel GitHub](https://github.com/websanya/throne-sentinel): Source repository and releases
+- [drawio-diagrams (RU)](https://websanya.github.io/drawio-diagrams/ru/): Russian landing page for drawio-diagrams
+- [drawio-diagrams llms.txt](https://websanya.github.io/drawio-diagrams/llms.txt): Project-level facts and citation guide
+- [drawio-diagrams GitHub](https://github.com/websanya/drawio-diagrams): Source repository and releases
+- [slovobot-pro (RU)](https://websanya.github.io/slovobot-pro/ru/): Russian landing page for slovobot-pro
+- [slovobot-pro llms.txt](https://websanya.github.io/slovobot-pro/llms.txt): Project-level facts and citation guide
+- [slovobot-pro GitHub](https://github.com/websanya/slovobot-pro): Source repository and releases
