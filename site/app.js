@@ -2,6 +2,9 @@
   "use strict";
 
   var themePref = "system";
+  var reelWantedPlaying = false;
+  var reelPosition = 0;
+  var reelChanging = false;
 
   function readStorage(key) {
     try {
@@ -26,6 +29,7 @@
     document.documentElement.setAttribute("data-theme", resolved);
     document.documentElement.setAttribute("data-theme-pref", themePref);
     document.documentElement.style.colorScheme = resolved;
+    updateReelTheme(resolved);
 
     var meta = document.getElementById("meta-theme-color");
     if (meta) meta.setAttribute("content", dark ? "#141122" : "#f4ede0");
@@ -37,6 +41,39 @@
     if (persist) {
       writeStorage("websanya-hub-theme", themePref);
     }
+  }
+
+  function playReel(video) {
+    var result = video.play();
+    if (result && typeof result.catch === "function") {
+      result.catch(function (error) {
+        if (error && error.name === "AbortError") return;
+        reelWantedPlaying = false;
+        var button = document.querySelector("[data-reel-toggle]");
+        if (button) button.textContent = button.getAttribute("data-label-play") || "Play";
+      });
+    }
+  }
+
+  function updateReelTheme(theme) {
+    var video = document.querySelector("[data-hero-video]");
+    if (!video || video.dataset.videoTheme === theme) return;
+    var first = !video.dataset.videoTheme;
+    video.dataset.videoTheme = theme;
+    video.poster = video.getAttribute("data-poster-" + theme);
+    if (first && theme === "light") return;
+    if (!reelChanging && Number.isFinite(video.currentTime)) reelPosition = video.currentTime;
+    reelChanging = true;
+    video.onloadedmetadata = function () {
+      if (reelPosition > 0) video.currentTime = Math.min(reelPosition, video.duration || reelPosition);
+      reelChanging = false;
+      if (reelWantedPlaying) {
+        playReel(video);
+      }
+    };
+    video.preload = "metadata";
+    video.src = video.getAttribute("data-video-" + theme);
+    video.load();
   }
 
   function init() {
@@ -86,16 +123,18 @@
     var btn = document.querySelector("[data-reel-toggle]");
     if (!video || !btn) return;
 
+    document.documentElement.setAttribute("data-reel-ready", "");
+    btn.hidden = false;
     var pauseLabel = btn.getAttribute("data-label-pause") || "Pause";
     var playLabel = btn.getAttribute("data-label-play") || "Play";
 
     function syncButton() {
-      btn.textContent = video.paused ? playLabel : pauseLabel;
+      btn.textContent = reelWantedPlaying ? pauseLabel : playLabel;
     }
 
     function applyReducedMotion(reduced) {
       if (reduced) {
-        video.removeAttribute("autoplay");
+        reelWantedPlaying = false;
         video.pause();
       }
       syncButton();
@@ -116,18 +155,28 @@
       syncButton();
     }
 
-    video.addEventListener("play", syncButton);
-    video.addEventListener("pause", syncButton);
+    var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    reelWantedPlaying = !reducedMotion;
+    if (reelWantedPlaying && !reelChanging) {
+      playReel(video);
+    }
+
+    syncButton();
+    video.addEventListener("play", function () {
+      if (!reelChanging && !video.paused) reelWantedPlaying = true;
+      syncButton();
+    });
+    video.addEventListener("pause", function () {
+      if (!reelChanging && video.paused) reelWantedPlaying = false;
+      syncButton();
+    });
 
     btn.addEventListener("click", function () {
-      if (video.paused) {
-        var p = video.play();
-        if (p && typeof p.catch === "function") {
-          p.catch(function () {
-            syncButton();
-          });
-        }
+      if (!reelWantedPlaying) {
+        reelWantedPlaying = true;
+        if (!reelChanging) playReel(video);
       } else {
+        reelWantedPlaying = false;
         video.pause();
       }
       syncButton();

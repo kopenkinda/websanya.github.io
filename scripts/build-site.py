@@ -14,6 +14,10 @@ import json
 import sys
 from pathlib import Path
 
+from media import PROJECTS as MEDIA_PROJECTS
+
+CARD_IMAGES = {slug: (light, dark) for slug, light, dark, _, _ in MEDIA_PROJECTS}
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SITE_DIR = REPO_ROOT / "site"
 
@@ -488,11 +492,18 @@ def build_html(lang: str) -> str:
                 )
             links_html = "\n".join(f"            {ln}" for ln in links)
 
+            light_image, dark_image = CARD_IMAGES[proj["slug"]]
+            images = f'<img src="{prefix}assets/cards/{light_image}" alt="" width="960" height="540" loading="lazy" decoding="async"'
+            if light_image == dark_image:
+                images += ">"
+            else:
+                images += f' data-card-theme="light"><img src="{prefix}assets/cards/{dark_image}" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="dark">'
+
             cards.append(
                 f"""        <article class="card">
           <h3>{e(p_name)}</h3>
           <a class="card-media" href="{e(p_url)}" tabindex="-1" aria-hidden="true">
-            <img src="{prefix}assets/cards/{proj["slug"]}.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+            {images}
           </a>
           <ul class="card-meta">
 {pills}
@@ -610,12 +621,14 @@ def build_html(lang: str) -> str:
           </div>
         </div>
         <figure class="hero-reel">
-          <video class="reel-video" autoplay muted loop playsinline preload="metadata" width="960" height="608" poster="{prefix}assets/hero-showcase.webp" data-hero-video>
+          <img class="reel-poster" data-reel-poster="light" src="{prefix}assets/hero-showcase.webp" alt="" width="960" height="608">
+          <img class="reel-poster" data-reel-poster="dark" src="{prefix}assets/hero-showcase-dark.webp" alt="" width="960" height="608">
+          <video class="reel-video" muted loop playsinline preload="none" width="960" height="608" poster="{prefix}assets/hero-showcase.webp" data-poster-light="{prefix}assets/hero-showcase.webp" data-poster-dark="{prefix}assets/hero-showcase-dark.webp" data-video-light="{prefix}assets/hero-showcase.mp4" data-video-dark="{prefix}assets/hero-showcase-dark.mp4" data-hero-video>
             <source src="{prefix}assets/hero-showcase.mp4" type="video/mp4">
           </video>
           <figcaption class="reel-bar">
             <span class="reel-caption">{e(c["reel_caption"])}</span>
-            <button type="button" class="reel-toggle" data-reel-toggle data-label-pause="{e(c["reel_pause"])}" data-label-play="{e(c["reel_play"])}">{e(c["reel_pause"])}</button>
+            <button type="button" class="reel-toggle" hidden data-reel-toggle data-label-pause="{e(c["reel_pause"])}" data-label-play="{e(c["reel_play"])}">{e(c["reel_pause"])}</button>
           </figcaption>
         </figure>
       </section>
