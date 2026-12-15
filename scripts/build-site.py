@@ -36,6 +36,7 @@ CSP_POLICY = (
     "style-src 'self'; "
     "font-src 'self'; "
     "img-src 'self' data:; "
+    "media-src 'self'; "
     "object-src 'none'; "
     "base-uri 'self'; "
     "form-action 'none';"
@@ -279,6 +280,11 @@ COPY = {
         "theme_system": "Auto",
         "theme_light": "Light",
         "theme_dark": "Dark",
+        "reel_caption": "8 projects in 16s",
+        "reel_pause": "Pause",
+        "reel_play": "Play",
+        "video_name": "websanya Open Source project reel",
+        "video_desc": "16-second overview of all eight active open-source projects by Alexander Goncharov across muOS handhelds, macOS tools, AI agents, and Telegram bots.",
         "footer_copy": "Alexander Goncharov (websanya). Static HTML, self-hosted fonts, zero trackers.",
     },
     "ru": {
@@ -316,6 +322,11 @@ COPY = {
         "theme_system": "Авто",
         "theme_light": "Светлая",
         "theme_dark": "Темная",
+        "reel_caption": "8 проектов за 16 с",
+        "reel_pause": "Пауза",
+        "reel_play": "Смотреть",
+        "video_name": "Обзор открытых проектов websanya",
+        "video_desc": "16-секундный обзор восьми активных открытых проектов Александра Гончарова для консолей на muOS, macOS, ИИ-агентов и Telegram.",
         "footer_copy": "Александр Гончаров (websanya). Статический HTML, локальные шрифты, без трекеров.",
     },
 }
@@ -401,6 +412,18 @@ def build_json_ld(lang: str) -> str:
                     "itemListElement": item_list,
                 },
             },
+            {
+                "@type": "VideoObject",
+                "@id": f"{page_url}#showcase-video",
+                "name": plain_ascii_spaces(c["video_name"]),
+                "description": plain_ascii_spaces(c["video_desc"]),
+                "thumbnailUrl": f"{ORIGIN}assets/hero-showcase.webp",
+                "contentUrl": f"{ORIGIN}assets/hero-showcase.mp4",
+                "uploadDate": LASTMOD,
+                "duration": "PT16S",
+                "inLanguage": "ru" if is_ru else "en",
+                "author": {"@id": PERSON_ID},
+            },
         ],
     }
     return json.dumps(graph, ensure_ascii=False, indent=2).replace("</", "<\\/")
@@ -468,6 +491,9 @@ def build_html(lang: str) -> str:
             cards.append(
                 f"""        <article class="card">
           <h3>{e(p_name)}</h3>
+          <a class="card-media" href="{e(p_url)}" tabindex="-1" aria-hidden="true">
+            <img src="{prefix}assets/cards/{proj["slug"]}.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          </a>
           <ul class="card-meta">
 {pills}
           </ul>
@@ -535,6 +561,7 @@ def build_html(lang: str) -> str:
   <meta name="twitter:image" content="{og_img}">
   <meta name="twitter:image:alt" content="{e(og_alt_clean)}">
 
+  <link rel="preload" as="image" href="{prefix}assets/hero-showcase.webp" fetchpriority="high">
   <link rel="icon" href="{prefix}favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" sizes="48x48" href="{prefix}favicon-48x48.png">
   <link rel="icon" type="image/svg+xml" href="{prefix}favicon.svg" sizes="any">
@@ -573,13 +600,24 @@ def build_html(lang: str) -> str:
   <main id="main-content">
     <div class="container">
       <section class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">{e(c["eyebrow"])}</p>
-        <h1 id="hero-title">{e(c["h1"])}</h1>
-        <p class="lead">{e(c["lead"])}</p>
-        <div class="hero-links">
-          <a class="btn btn-primary" href="https://websanya.ru/">{e(c["cta_site"])}</a>
-          <a class="btn" href="https://github.com/websanya">{e(c["cta_github"])}</a>
+        <div class="hero-copy">
+          <p class="eyebrow">{e(c["eyebrow"])}</p>
+          <h1 id="hero-title">{e(c["h1"])}</h1>
+          <p class="lead">{e(c["lead"])}</p>
+          <div class="hero-links">
+            <a class="btn btn-primary" href="https://websanya.ru/">{e(c["cta_site"])}</a>
+            <a class="btn" href="https://github.com/websanya">{e(c["cta_github"])}</a>
+          </div>
         </div>
+        <figure class="hero-reel">
+          <video class="reel-video" autoplay muted loop playsinline preload="metadata" width="960" height="540" poster="{prefix}assets/hero-showcase.webp" data-hero-video>
+            <source src="{prefix}assets/hero-showcase.mp4" type="video/mp4">
+          </video>
+          <figcaption class="reel-bar">
+            <span class="reel-caption">{e(c["reel_caption"])}</span>
+            <button type="button" class="reel-toggle" data-reel-toggle data-label-pause="{e(c["reel_pause"])}" data-label-play="{e(c["reel_play"])}">{e(c["reel_pause"])}</button>
+          </figcaption>
+        </figure>
       </section>
 
       <nav class="group-nav" aria-label="{e(c["group_nav_label"])}">

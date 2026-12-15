@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="google-site-verification" content="3adb2zyZYNtIUCqPmPe_yVdtgQ4dGTIL8eCQJGRgu1c">
@@ -43,6 +43,7 @@
   <meta name="twitter:image" content="https://websanya.github.io/og-image.png">
   <meta name="twitter:image:alt" content="websanya Open Source hub with muOS themes and telemetry, a Rust macOS PF guard, a Telegram bot, and Agent Skills">
 
+  <link rel="preload" as="image" href="assets/hero-showcase.webp" fetchpriority="high">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg" sizes="any">
@@ -202,6 +203,20 @@
           }
         ]
       }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://websanya.github.io/#showcase-video",
+      "name": "websanya Open Source project reel",
+      "description": "16-second overview of all eight active open-source projects by Alexander Goncharov across muOS handhelds, macOS tools, AI agents, and Telegram bots.",
+      "thumbnailUrl": "https://websanya.github.io/assets/hero-showcase.webp",
+      "contentUrl": "https://websanya.github.io/assets/hero-showcase.mp4",
+      "uploadDate": "2026-12-15",
+      "duration": "PT16S",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://websanya.ru/#/schema/person/d2396e7429f1981ab0b746873ae3a117"
+      }
     }
   ]
 }
@@ -236,13 +251,24 @@
   <main id="main-content">
     <div class="container">
       <section class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">Alexander Goncharov / websanya</p>
-        <h1 id="hero-title">Open-source projects by websanya</h1>
-        <p class="lead">Small self-contained tools built for my own handhelds, homelab, and engineering workflows. Everything below is open source on GitHub with no cloud accounts or tracking.</p>
-        <div class="hero-links">
-          <a class="btn btn-primary" href="https://websanya.ru/">websanya.ru</a>
-          <a class="btn" href="https://github.com/websanya">GitHub profile</a>
+        <div class="hero-copy">
+          <p class="eyebrow">Alexander Goncharov / websanya</p>
+          <h1 id="hero-title">Open-source projects by websanya</h1>
+          <p class="lead">Small self-contained tools built for my own handhelds, homelab, and engineering workflows. Everything below is open source on GitHub with no cloud accounts or tracking.</p>
+          <div class="hero-links">
+            <a class="btn btn-primary" href="https://websanya.ru/">websanya.ru</a>
+            <a class="btn" href="https://github.com/websanya">GitHub profile</a>
+          </div>
         </div>
+        <figure class="hero-reel">
+          <video class="reel-video" autoplay muted loop playsinline preload="metadata" width="960" height="540" poster="assets/hero-showcase.webp" data-hero-video>
+            <source src="assets/hero-showcase.mp4" type="video/mp4">
+          </video>
+          <figcaption class="reel-bar">
+            <span class="reel-caption">8 projects in 16s</span>
+            <button type="button" class="reel-toggle" data-reel-toggle data-label-pause="Pause" data-label-play="Play">Pause</button>
+          </figcaption>
+        </figure>
       </section>
 
       <nav class="group-nav" aria-label="Project groups">
@@ -256,6 +282,9 @@
         <div class="project-grid">
         <article class="card">
           <h3>NeoRetro for muOS</h3>
+          <a class="card-media" href="https://websanya.github.io/muos-neoretro/" tabindex="-1" aria-hidden="true">
+            <img src="assets/cards/muos-neoretro.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          </a>
           <ul class="card-meta">
             <li><span class="pill pill-jade">muOS Andromeda</span></li>
             <li><span class="pill">5 resolutions</span></li>
@@ -270,6 +299,9 @@
         </article>
         <article class="card">
           <h3>muos-observer</h3>
+          <a class="card-media" href="https://websanya.github.io/muos-observer/" tabindex="-1" aria-hidden="true">
+            <img src="assets/cards/muos-observer.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          </a>
           <ul class="card-meta">
             <li><span class="pill pill-jade">Go</span></li>
             <li><span class="pill">SQLite</span></li>
@@ -284,6 +316,9 @@
         </article>
         <article class="card">
           <h3>muos-theme-lint</h3>
+          <a class="card-media" href="https://github.com/websanya/muos-theme-lint" tabindex="-1" aria-hidden="true">
+            <img src="assets/cards/muos-theme-lint.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          </a>
           <ul class="card-meta">
             <li><span class="pill pill-jade">Python CLI</span></li>
             <li><span class="pill">GitHub Action</span></li>
@@ -296,6 +331,9 @@
         </article>
         <article class="card">
           <h3>muos-device-lab</h3>
+          <a class="card-media" href="https://github.com/websanya/muos-device-lab" tabindex="-1" aria-hidden="true">
+            <img src="assets/cards/muos-device-lab.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          </a>
           <ul class="card-meta">
             <li><span class="pill pill-jade">Python 3.12+</span></li>
             <li><span class="pill">E2E QA</span></li>
@@ -313,6 +351,9 @@
         <div class="project-grid">
         <article class="card">
           <h3>throne-sentinel</h3>
+          <a class="card-media" href="https://websanya.github.io/throne-sentinel/" tabindex="-1" aria-hidden="true">
+            <img src="assets/cards/throne-sentinel.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          </a>
           <ul class="card-meta">
             <li><span class="pill pill-jade">Rust</span></li>
             <li><span class="pill">macOS PF</span></li>
@@ -327,6 +368,9 @@
         </article>
         <article class="card">
           <h3>homebrew-tap</h3>
+          <a class="card-media" href="https://github.com/websanya/homebrew-tap" tabindex="-1" aria-hidden="true">
+            <img src="assets/cards/homebrew-tap.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          </a>
           <ul class="card-meta">
             <li><span class="pill pill-jade">Ruby</span></li>
             <li><span class="pill">Homebrew</span></li>
@@ -344,6 +388,9 @@
         <div class="project-grid">
         <article class="card">
           <h3>drawio-diagrams</h3>
+          <a class="card-media" href="https://websanya.github.io/drawio-diagrams/" tabindex="-1" aria-hidden="true">
+            <img src="assets/cards/drawio-diagrams.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          </a>
           <ul class="card-meta">
             <li><span class="pill pill-jade">Agent Skill</span></li>
             <li><span class="pill">draw.io</span></li>
@@ -359,6 +406,9 @@
         </article>
         <article class="card">
           <h3>slovobot-pro</h3>
+          <a class="card-media" href="https://websanya.github.io/slovobot-pro/" tabindex="-1" aria-hidden="true">
+            <img src="assets/cards/slovobot-pro.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+          </a>
           <ul class="card-meta">
             <li><span class="pill pill-jade">Rust</span></li>
             <li><span class="pill">PostgreSQL 19</span></li>
