@@ -23,7 +23,7 @@ SITE_DIR = REPO_ROOT / "site"
 
 ORIGIN = "https://websanya.github.io/"
 RU_URL = "https://websanya.github.io/ru/"
-LASTMOD = "2026-12-15"
+LASTMOD = "2026-12-17"
 
 PERSON_ID = "https://websanya.ru/#/schema/person/d2396e7429f1981ab0b746873ae3a117"
 EXTERNAL_PROFILES = [
@@ -244,6 +244,30 @@ PROJECTS = [
             "управление приватностью."
         ),
         "llms_summary": "Rust Telegram group bot on PostgreSQL 19 with 45 commands across seven modules, analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls",
+    },
+    {
+        "slug": "ironscribe",
+        "group": "ai-bots",
+        "name_en": "Ironscribe",
+        "name_ru": "Ironscribe",
+        "tags": ["Rust", "D&D 5e", "Telegram bot", "MIT / Apache-2.0"],
+        "tags_ru": ["Rust", "D&D 5e", "Telegram-бот", "MIT / Apache-2.0"],
+        "url_en": "https://websanya.github.io/ironscribe/",
+        "url_ru": "https://websanya.github.io/ironscribe/ru/",
+        "repo": "https://github.com/websanya/ironscribe",
+        "llms_txt": "https://websanya.github.io/ironscribe/llms.txt",
+        "sitemap": "https://websanya.github.io/ironscribe/sitemap.xml",
+        "desc_en": (
+            "Self-hosted AI Dungeon Master bot in Rust for async D&D 5e games in Telegram chats. "
+            "Deterministic CSPRNG dice, clear turn windows with /pause and /resume, SQLite or "
+            "PostgreSQL 19 storage, Foundry and D&D Beyond JSON import, and 2D PNG battlemaps."
+        ),
+        "desc_ru": (
+            "Открытый ИИ-мастер на Rust для асинхронных партий D&D 5e в группах Telegram. "
+            "Честные кубы CSPRNG, окна хода с паузой и догонялкой, SQLite или PostgreSQL 19, "
+            "импорт листов из Foundry и D&D Beyond и 2D-карты боя в PNG."
+        ),
+        "llms_summary": "Self-hosted Rust AI Dungeon Master Telegram bot for async D&D 5e with deterministic CSPRNG dice, turn windows, SQLite or PostgreSQL 19, Foundry/D&D Beyond JSON import, and PNG battlemaps",
     },
 ]
 

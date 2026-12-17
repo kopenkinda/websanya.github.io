@@ -6,7 +6,7 @@
 - Canonical author entity Alexander Goncharov (`websanya`), main site `https://websanya.ru/`.
 - The `muos-neoretro`, `muos-observer`, `muos-theme-lint`, and `muos-device-lab` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
 
-Last updated `2026-12-15`.
+Last updated `2026-12-17`.
 
 ## muOS handhelds
 - [NeoRetro for muOS](https://websanya.github.io/muos-neoretro/): Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack installed without SSH
@@ -21,6 +21,7 @@ Last updated `2026-12-15`.
 ## AI agents and bots
 - [drawio-diagrams](https://websanya.github.io/drawio-diagrams/): Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and a fix for the macOS Launch Services crash (included in Agentic Awesome Skills)
 - [slovobot-pro](https://websanya.github.io/slovobot-pro/): Rust Telegram group bot on PostgreSQL 19 with 45 commands across seven modules, analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls
+- [Ironscribe](https://websanya.github.io/ironscribe/): Self-hosted Rust AI Dungeon Master Telegram bot for async D&D 5e with deterministic CSPRNG dice, turn windows, SQLite or PostgreSQL 19, Foundry/D&D Beyond JSON import, and PNG battlemaps
 
 ## Hub and author links
 - [websanya Open Source Hub (EN)](https://websanya.github.io/): Root catalog of active projects on GitHub Pages
@@ -47,3 +48,6 @@ Last updated `2026-12-15`.
 - [slovobot-pro (RU)](https://websanya.github.io/slovobot-pro/ru/): Russian landing page for slovobot-pro
 - [slovobot-pro llms.txt](https://websanya.github.io/slovobot-pro/llms.txt): Project-level facts and citation guide
 - [slovobot-pro GitHub](https://github.com/websanya/slovobot-pro): Source repository and releases
+- [Ironscribe (RU)](https://websanya.github.io/ironscribe/ru/): Russian landing page for Ironscribe
+- [Ironscribe llms.txt](https://websanya.github.io/ironscribe/llms.txt): Project-level facts and citation guide
+- [Ironscribe GitHub](https://github.com/websanya/ironscribe): Source repository and releases

@@ -9,4 +9,5 @@ PROJECTS = [
     ('homebrew-tap', 'homebrew-tap.webp', 'homebrew-tap-dark.webp', 'homebrew-tap', 'Ruby · Homebrew Tap'),
     ('drawio-diagrams', 'drawio-diagrams-light.webp', 'drawio-diagrams-dark.webp', 'drawio-diagrams', 'Agent Skill · draw.io · Python'),
     ('slovobot-pro', 'slovobot-pro-light.webp', 'slovobot-pro.webp', 'slovobot-pro', 'Rust · PostgreSQL · Telegram'),
+    ('ironscribe', 'ironscribe.webp', 'ironscribe.webp', 'Ironscribe', 'Rust · D&D 5e · Telegram'),
 ]

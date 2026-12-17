@@ -69,3 +69,11 @@ Telegram group bot written in Rust on PostgreSQL 19. 45 commands across seven mo
 - [Landing & docs](https://websanya.github.io/slovobot-pro/)
 - [GitHub repo](https://github.com/websanya/slovobot-pro)
 - [llms.txt](https://websanya.github.io/slovobot-pro/llms.txt)
+
+### Ironscribe
+
+Self-hosted AI Dungeon Master bot in Rust for async D&D 5e games in Telegram chats. Deterministic CSPRNG dice, clear turn windows with /pause and /resume, SQLite or PostgreSQL 19 storage, Foundry and D&D Beyond JSON import, and 2D PNG battlemaps.
+
+- [Landing & docs](https://websanya.github.io/ironscribe/)
+- [GitHub repo](https://github.com/websanya/ironscribe)
+- [llms.txt](https://websanya.github.io/ironscribe/llms.txt)

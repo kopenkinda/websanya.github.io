@@ -2,7 +2,7 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://websanya.github.io/hub-sitemap.xml</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://websanya.github.io/muos-neoretro/sitemap.xml</loc>
@@ -18,5 +18,8 @@
   </sitemap>
   <sitemap>
     <loc>https://websanya.github.io/slovobot-pro/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://websanya.github.io/ironscribe/sitemap.xml</loc>
   </sitemap>
 </sitemapindex>

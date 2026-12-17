@@ -69,3 +69,11 @@ Homebrew-tap с моими утилитами. Пока в нем только t
 - [Сайт и описание](https://websanya.github.io/slovobot-pro/ru/)
 - [Репозиторий GitHub](https://github.com/websanya/slovobot-pro)
 - [llms.txt](https://websanya.github.io/slovobot-pro/llms.txt)
+
+### Ironscribe
+
+Открытый ИИ-мастер на Rust для асинхронных партий D&D 5e в группах Telegram. Честные кубы CSPRNG, окна хода с паузой и догонялкой, SQLite или PostgreSQL 19, импорт листов из Foundry и D&D Beyond и 2D-карты боя в PNG.
+
+- [Сайт и описание](https://websanya.github.io/ironscribe/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/ironscribe)
+- [llms.txt](https://websanya.github.io/ironscribe/llms.txt)
