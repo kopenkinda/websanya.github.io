@@ -68,6 +68,14 @@ Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry acro
 - [GitHub repo](https://github.com/websanya/fleet-vpn-telemetry)
 - [llms.txt](https://websanya.github.io/fleet-vpn-telemetry/llms.txt)
 
+### grafana-dashboard-linter
+
+Zero-dependency Python 3.12+ static linter, GitHub Action, and pre-commit hook for Grafana dashboard JSON files. Catches broken /d/<uid> links, gridPos overlaps, datasource issues, Light/Dark contrast hazards, and opt-in 390px mobile rules with SARIF 2.1.0 output.
+
+- [Landing & docs](https://websanya.github.io/grafana-dashboard-linter/)
+- [GitHub repo](https://github.com/websanya/grafana-dashboard-linter)
+- [llms.txt](https://websanya.github.io/grafana-dashboard-linter/llms.txt)
+
 ## AI agents and bots
 
 ### drawio-diagrams

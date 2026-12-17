@@ -242,6 +242,29 @@ PROJECTS = [
         "llms_summary": "Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry across WireGuard, AmneziaWG, Xray/VLESS, and TrustTunnel with JSON, Zabbix LLD, and Prometheus textfile outputs",
     },
     {
+        "slug": "grafana-dashboard-linter",
+        "group": "macos-system",
+        "name_en": "grafana-dashboard-linter",
+        "name_ru": "grafana-dashboard-linter",
+        "tags": ["Python 3.12+", "Grafana", "GitHub Action", "SARIF", "MIT"],
+        "url_en": "https://websanya.github.io/grafana-dashboard-linter/",
+        "url_ru": "https://websanya.github.io/grafana-dashboard-linter/ru/",
+        "repo": "https://github.com/websanya/grafana-dashboard-linter",
+        "llms_txt": "https://websanya.github.io/grafana-dashboard-linter/llms.txt",
+        "sitemap": "https://websanya.github.io/grafana-dashboard-linter/sitemap.xml",
+        "desc_en": (
+            "Zero-dependency Python 3.12+ static linter, GitHub Action, and pre-commit hook for Grafana "
+            "dashboard JSON files. Catches broken /d/<uid> links, gridPos overlaps, datasource issues, "
+            "Light/Dark contrast hazards, and opt-in 390px mobile rules with SARIF 2.1.0 output."
+        ),
+        "desc_ru": (
+            "Статический линтер JSON-дашбордов Grafana на Python 3.12+ без зависимостей: CLI, GitHub "
+            "Action и pre-commit хук. Проверяет битые ссылки /d/<uid>, перекрытия gridPos, датасорсы, "
+            "контраст Light/Dark и опциональные мобильные правила 390px с выводом в SARIF 2.1.0."
+        ),
+        "llms_summary": "Zero-dependency Python 3.12+ static linter, GitHub Action, and pre-commit hook for Grafana dashboard JSON with broken link, gridPos, Light/Dark contrast, mobile 390px rules, and SARIF 2.1.0 output",
+    },
+    {
         "slug": "drawio-diagrams",
         "group": "ai-bots",
         "name_en": "drawio-diagrams",

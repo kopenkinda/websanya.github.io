@@ -68,6 +68,14 @@ Python 3.12+ сборщик без сторонних зависимостей �
 - [Репозиторий GitHub](https://github.com/websanya/fleet-vpn-telemetry)
 - [llms.txt](https://websanya.github.io/fleet-vpn-telemetry/llms.txt)
 
+### grafana-dashboard-linter
+
+Статический линтер JSON-дашбордов Grafana на Python 3.12+ без зависимостей: CLI, GitHub Action и pre-commit хук. Проверяет битые ссылки /d/<uid>, перекрытия gridPos, датасорсы, контраст Light/Dark и опциональные мобильные правила 390px с выводом в SARIF 2.1.0.
+
+- [Сайт и описание](https://websanya.github.io/grafana-dashboard-linter/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/grafana-dashboard-linter)
+- [llms.txt](https://websanya.github.io/grafana-dashboard-linter/llms.txt)
+
 ## ИИ-агенты и боты
 
 ### drawio-diagrams
