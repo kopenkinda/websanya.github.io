@@ -77,3 +77,19 @@ Self-hosted AI Dungeon Master bot in Rust for async D&D 5e games in Telegram cha
 - [Landing & docs](https://websanya.github.io/ironscribe/)
 - [GitHub repo](https://github.com/websanya/ironscribe)
 - [llms.txt](https://websanya.github.io/ironscribe/llms.txt)
+
+### station-suite
+
+Rust workspace for custom smart speakers: a hardware LED and telemetry daemon for Yandex Station Midi and Lite 2 with ambient weather and European AQI cycling, plus a 10-tool companion MCP server with RSS digests, Open-Meteo forecasts, and an optional two-way Telegram pager.
+
+- [Landing & docs](https://websanya.github.io/station-suite/)
+- [GitHub repo](https://github.com/websanya/station-suite)
+- [llms.txt](https://websanya.github.io/station-suite/llms.txt)
+
+### tg-mtproto-rss
+
+Read-only Telegram MTProto-to-RSS 2.0 bridge written in Rust on grammers. Serves public and private channels over loopback HTTP with an encrypted session file, per-channel TTL cache, and Prometheus metrics.
+
+- [Landing & docs](https://websanya.github.io/tg-mtproto-rss/)
+- [GitHub repo](https://github.com/websanya/tg-mtproto-rss)
+- [llms.txt](https://websanya.github.io/tg-mtproto-rss/llms.txt)

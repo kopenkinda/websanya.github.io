@@ -77,3 +77,19 @@ Homebrew-tap с моими утилитами. Пока в нем только t
 - [Сайт и описание](https://websanya.github.io/ironscribe/ru/)
 - [Репозиторий GitHub](https://github.com/websanya/ironscribe)
 - [llms.txt](https://websanya.github.io/ironscribe/llms.txt)
+
+### station-suite
+
+Набор Rust-сервисов для кастомных умных колонок: аппаратный демон LED-панели и телеметрии для Яндекс Станции Миди и Лайт 2 с циклом погоды и индекса AQI, плюс MCP-сервер на 10 инструментов с дайджестами RSS, прогнозом Open-Meteo и опциональным Telegram-пейджером.
+
+- [Сайт и описание](https://websanya.github.io/station-suite/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/station-suite)
+- [llms.txt](https://websanya.github.io/station-suite/llms.txt)
+
+### tg-mtproto-rss
+
+Read-only мост из Telegram MTProto в RSS 2.0 на Rust и grammers. Отдает публичные и приватные каналы по локальному HTTP с зашифрованным файлом сессии, кэшем с TTL на канал и метриками Prometheus.
+
+- [Сайт и описание](https://websanya.github.io/tg-mtproto-rss/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/tg-mtproto-rss)
+- [llms.txt](https://websanya.github.io/tg-mtproto-rss/llms.txt)

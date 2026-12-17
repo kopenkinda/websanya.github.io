@@ -1,6 +1,6 @@
 # websanya Open Source
 
-> Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io diagrams, and a Rust Telegram group bot on PostgreSQL 19. Everything ships as static GitHub Pages sites or open GitHub repositories with no tracking.
+> Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io diagrams, Rust Telegram bots, a smart-speaker MCP and LED suite, and an MTProto RSS bridge. Everything ships as static GitHub Pages or open GitHub repos with no tracking.
 
 ### Identity and disambiguation
 - Canonical author entity Alexander Goncharov (`websanya`), main site `https://websanya.ru/`.
@@ -22,6 +22,8 @@ Last updated `2026-12-17`.
 - [drawio-diagrams](https://websanya.github.io/drawio-diagrams/): Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and a fix for the macOS Launch Services crash (included in Agentic Awesome Skills)
 - [slovobot-pro](https://websanya.github.io/slovobot-pro/): Rust Telegram group bot on PostgreSQL 19 with 45 commands across seven modules, analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls
 - [Ironscribe](https://websanya.github.io/ironscribe/): Self-hosted Rust AI Dungeon Master Telegram bot for async D&D 5e with deterministic CSPRNG dice, turn windows, SQLite or PostgreSQL 19, Foundry/D&D Beyond JSON import, and PNG battlemaps
+- [station-suite](https://websanya.github.io/station-suite/): Rust workspace for Yandex Station Midi and Lite 2 with LED ambient weather/AQI daemon and a 10-tool MCP companion server with RSS digests and optional two-way Telegram pager
+- [tg-mtproto-rss](https://websanya.github.io/tg-mtproto-rss/): Read-only Rust Telegram MTProto-to-RSS 2.0 bridge on grammers for public and private channels over loopback HTTP with encrypted session and Prometheus metrics
 
 ## Hub and author links
 - [websanya Open Source Hub (EN)](https://websanya.github.io/): Root catalog of active projects on GitHub Pages
@@ -51,3 +53,9 @@ Last updated `2026-12-17`.
 - [Ironscribe (RU)](https://websanya.github.io/ironscribe/ru/): Russian landing page for Ironscribe
 - [Ironscribe llms.txt](https://websanya.github.io/ironscribe/llms.txt): Project-level facts and citation guide
 - [Ironscribe GitHub](https://github.com/websanya/ironscribe): Source repository and releases
+- [station-suite (RU)](https://websanya.github.io/station-suite/ru/): Russian landing page for station-suite
+- [station-suite llms.txt](https://websanya.github.io/station-suite/llms.txt): Project-level facts and citation guide
+- [station-suite GitHub](https://github.com/websanya/station-suite): Source repository and releases
+- [tg-mtproto-rss (RU)](https://websanya.github.io/tg-mtproto-rss/ru/): Russian landing page for tg-mtproto-rss
+- [tg-mtproto-rss llms.txt](https://websanya.github.io/tg-mtproto-rss/llms.txt): Project-level facts and citation guide
+- [tg-mtproto-rss GitHub](https://github.com/websanya/tg-mtproto-rss): Source repository and releases

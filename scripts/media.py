@@ -10,4 +10,6 @@ PROJECTS = [
     ('drawio-diagrams', 'drawio-diagrams-light.webp', 'drawio-diagrams-dark.webp', 'drawio-diagrams', 'Agent Skill · draw.io · Python'),
     ('slovobot-pro', 'slovobot-pro-light.webp', 'slovobot-pro.webp', 'slovobot-pro', 'Rust · PostgreSQL · Telegram'),
     ('ironscribe', 'ironscribe.webp', 'ironscribe.webp', 'Ironscribe', 'Rust · D&D 5e · Telegram'),
+    ('station-suite', 'station-suite.webp', 'station-suite.webp', 'station-suite', 'Rust · Smart Speaker · MCP · LED'),
+    ('tg-mtproto-rss', 'tg-mtproto-rss.webp', 'tg-mtproto-rss.webp', 'tg-mtproto-rss', 'Rust · MTProto · RSS Bridge'),
 ]

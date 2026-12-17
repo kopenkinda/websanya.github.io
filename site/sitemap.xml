@@ -22,4 +22,10 @@
   <sitemap>
     <loc>https://websanya.github.io/ironscribe/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://websanya.github.io/station-suite/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://websanya.github.io/tg-mtproto-rss/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>

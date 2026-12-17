@@ -49,8 +49,8 @@ CSP_POLICY = (
 LLMS_QUOTE = (
     "Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and "
     "telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io "
-    "diagrams, and a Rust Telegram group bot on PostgreSQL 19. Everything ships as static GitHub Pages "
-    "sites or open GitHub repositories with no tracking."
+    "diagrams, Rust Telegram bots, a smart-speaker MCP and LED suite, and an MTProto RSS bridge. "
+    "Everything ships as static GitHub Pages or open GitHub repos with no tracking."
 )
 
 GROUPS = [
@@ -268,6 +268,55 @@ PROJECTS = [
             "импорт листов из Foundry и D&D Beyond и 2D-карты боя в PNG."
         ),
         "llms_summary": "Self-hosted Rust AI Dungeon Master Telegram bot for async D&D 5e with deterministic CSPRNG dice, turn windows, SQLite or PostgreSQL 19, Foundry/D&D Beyond JSON import, and PNG battlemaps",
+    },
+    {
+        "slug": "station-suite",
+        "group": "ai-bots",
+        "name_en": "station-suite",
+        "name_ru": "station-suite",
+        "tags": ["Rust", "MCP", "Smart Speaker", "MIT"],
+        "tags_ru": ["Rust", "MCP", "Умные колонки", "MIT"],
+        "url_en": "https://websanya.github.io/station-suite/",
+        "url_ru": "https://websanya.github.io/station-suite/ru/",
+        "repo": "https://github.com/websanya/station-suite",
+        "llms_txt": "https://websanya.github.io/station-suite/llms.txt",
+        "sitemap": "https://websanya.github.io/station-suite/sitemap.xml",
+        "desc_en": (
+            "Rust workspace for custom smart speakers: a hardware LED and telemetry daemon for Yandex "
+            "Station Midi and Lite 2 with ambient weather and European AQI cycling, plus a 10-tool "
+            "companion MCP server with RSS digests, Open-Meteo forecasts, and an optional two-way "
+            "Telegram pager."
+        ),
+        "desc_ru": (
+            "Набор Rust-сервисов для кастомных умных колонок: аппаратный демон LED-панели и телеметрии "
+            "для Яндекс Станции Миди и Лайт 2 с циклом погоды и индекса AQI, плюс MCP-сервер на 10 "
+            "инструментов с дайджестами RSS, прогнозом Open-Meteo и опциональным Telegram-пейджером."
+        ),
+        "llms_summary": "Rust workspace for Yandex Station Midi and Lite 2 with LED ambient weather/AQI daemon and a 10-tool MCP companion server with RSS digests and optional two-way Telegram pager",
+    },
+    {
+        "slug": "tg-mtproto-rss",
+        "group": "ai-bots",
+        "name_en": "tg-mtproto-rss",
+        "name_ru": "tg-mtproto-rss",
+        "tags": ["Rust", "MTProto", "RSS", "MIT"],
+        "tags_ru": ["Rust", "MTProto", "RSS", "MIT"],
+        "url_en": "https://websanya.github.io/tg-mtproto-rss/",
+        "url_ru": "https://websanya.github.io/tg-mtproto-rss/ru/",
+        "repo": "https://github.com/websanya/tg-mtproto-rss",
+        "llms_txt": "https://websanya.github.io/tg-mtproto-rss/llms.txt",
+        "sitemap": "https://websanya.github.io/tg-mtproto-rss/sitemap.xml",
+        "desc_en": (
+            "Read-only Telegram MTProto-to-RSS 2.0 bridge written in Rust on grammers. Serves public "
+            "and private channels over loopback HTTP with an encrypted session file, per-channel TTL "
+            "cache, and Prometheus metrics."
+        ),
+        "desc_ru": (
+            "Read-only мост из Telegram MTProto в RSS 2.0 на Rust и grammers. Отдает публичные и "
+            "приватные каналы по локальному HTTP с зашифрованным файлом сессии, кэшем с TTL на канал "
+            "и метриками Prometheus."
+        ),
+        "llms_summary": "Read-only Rust Telegram MTProto-to-RSS 2.0 bridge on grammers for public and private channels over loopback HTTP with encrypted session and Prometheus metrics",
     },
 ]
 
