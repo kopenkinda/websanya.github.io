@@ -18,6 +18,7 @@ Last updated `2026-12-18`.
 - [throne-sentinel](https://websanya.github.io/throne-sentinel/): Rust fail-closed macOS PF guard, menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified updater for Throne headless
 - [homebrew-tap](https://github.com/websanya/homebrew-tap): Homebrew tap for websanya tools, for now shipping only throne-sentinel via brew install websanya/tap/throne-sentinel
 - [backup-proof](https://websanya.github.io/backup-proof/): Zero-dependency Python 3.12+ CLI verifying Restic snapshot freshness, required files inside the snapshot, and local config drift with JSON, Prometheus textfile, and Healthchecks outputs
+- [fleet-vpn-telemetry](https://websanya.github.io/fleet-vpn-telemetry/): Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry across WireGuard, AmneziaWG, Xray/VLESS, and TrustTunnel with JSON, Zabbix LLD, and Prometheus textfile outputs
 
 ## AI agents and bots
 - [drawio-diagrams](https://websanya.github.io/drawio-diagrams/): Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and a fix for the macOS Launch Services crash (included in Agentic Awesome Skills)
@@ -48,6 +49,9 @@ Last updated `2026-12-18`.
 - [backup-proof (RU)](https://websanya.github.io/backup-proof/ru/): Russian landing page for backup-proof
 - [backup-proof llms.txt](https://websanya.github.io/backup-proof/llms.txt): Project-level facts and citation guide
 - [backup-proof GitHub](https://github.com/websanya/backup-proof): Source repository and releases
+- [fleet-vpn-telemetry (RU)](https://websanya.github.io/fleet-vpn-telemetry/ru/): Russian landing page for fleet-vpn-telemetry
+- [fleet-vpn-telemetry llms.txt](https://websanya.github.io/fleet-vpn-telemetry/llms.txt): Project-level facts and citation guide
+- [fleet-vpn-telemetry GitHub](https://github.com/websanya/fleet-vpn-telemetry): Source repository and releases
 - [drawio-diagrams (RU)](https://websanya.github.io/drawio-diagrams/ru/): Russian landing page for drawio-diagrams
 - [drawio-diagrams llms.txt](https://websanya.github.io/drawio-diagrams/llms.txt): Project-level facts and citation guide
 - [drawio-diagrams GitHub](https://github.com/websanya/drawio-diagrams): Source repository and releases

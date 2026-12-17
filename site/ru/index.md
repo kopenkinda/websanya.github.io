@@ -60,6 +60,14 @@ Python 3.12+ CLI без сторонних зависимостей для пр�
 - [Репозиторий GitHub](https://github.com/websanya/backup-proof)
 - [llms.txt](https://websanya.github.io/backup-proof/llms.txt)
 
+### fleet-vpn-telemetry
+
+Python 3.12+ сборщик без сторонних зависимостей для единой поклиентской телеметрии WireGuard, AmneziaWG, Xray/VLESS и TrustTunnel с разделением direct/relay, JSON, Zabbix LLD и Prometheus textfile.
+
+- [Сайт и описание](https://websanya.github.io/fleet-vpn-telemetry/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/fleet-vpn-telemetry)
+- [llms.txt](https://websanya.github.io/fleet-vpn-telemetry/llms.txt)
+
 ## ИИ-агенты и боты
 
 ### drawio-diagrams

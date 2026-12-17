@@ -60,6 +60,14 @@ Zero-dependency Python 3.12+ CLI that verifies Restic snapshot freshness, checks
 - [GitHub repo](https://github.com/websanya/backup-proof)
 - [llms.txt](https://websanya.github.io/backup-proof/llms.txt)
 
+### fleet-vpn-telemetry
+
+Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry across WireGuard, AmneziaWG, Xray/VLESS, and TrustTunnel with direct/relay path separation, JSON, Zabbix LLD, and Prometheus textfile outputs.
+
+- [Landing & docs](https://websanya.github.io/fleet-vpn-telemetry/)
+- [GitHub repo](https://github.com/websanya/fleet-vpn-telemetry)
+- [llms.txt](https://websanya.github.io/fleet-vpn-telemetry/llms.txt)
+
 ## AI agents and bots
 
 ### drawio-diagrams

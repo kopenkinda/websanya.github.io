@@ -219,6 +219,29 @@ PROJECTS = [
         "llms_summary": "Zero-dependency Python 3.12+ CLI verifying Restic snapshot freshness, required files inside the snapshot, and local config drift with JSON, Prometheus textfile, and Healthchecks outputs",
     },
     {
+        "slug": "fleet-vpn-telemetry",
+        "group": "macos-system",
+        "name_en": "fleet-vpn-telemetry",
+        "name_ru": "fleet-vpn-telemetry",
+        "tags": ["Python 3.12+", "WireGuard / AWG", "VLESS / TrustTunnel", "MIT"],
+        "url_en": "https://websanya.github.io/fleet-vpn-telemetry/",
+        "url_ru": "https://websanya.github.io/fleet-vpn-telemetry/ru/",
+        "repo": "https://github.com/websanya/fleet-vpn-telemetry",
+        "llms_txt": "https://websanya.github.io/fleet-vpn-telemetry/llms.txt",
+        "sitemap": "https://websanya.github.io/fleet-vpn-telemetry/sitemap.xml",
+        "desc_en": (
+            "Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry across "
+            "WireGuard, AmneziaWG, Xray/VLESS, and TrustTunnel with direct/relay path separation, "
+            "JSON, Zabbix LLD, and Prometheus textfile outputs."
+        ),
+        "desc_ru": (
+            "Python 3.12+ сборщик без сторонних зависимостей для единой поклиентской телеметрии "
+            "WireGuard, AmneziaWG, Xray/VLESS и TrustTunnel с разделением direct/relay, JSON, "
+            "Zabbix LLD и Prometheus textfile."
+        ),
+        "llms_summary": "Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry across WireGuard, AmneziaWG, Xray/VLESS, and TrustTunnel with JSON, Zabbix LLD, and Prometheus textfile outputs",
+    },
+    {
         "slug": "drawio-diagrams",
         "group": "ai-bots",
         "name_en": "drawio-diagrams",
