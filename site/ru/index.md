@@ -52,6 +52,14 @@ Homebrew-tap с моими утилитами. Пока в нем только t
 
 - [Репозиторий GitHub](https://github.com/websanya/homebrew-tap)
 
+### backup-proof
+
+Python 3.12+ CLI без сторонних зависимостей для проверки свежести снимков Restic, наличия обязательных файлов внутри снимка и дрейфа локальных конфигов. Отдает JSON, метрики Prometheus textfile и пинги Healthchecks без редиректов.
+
+- [Сайт и описание](https://websanya.github.io/backup-proof/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/backup-proof)
+- [llms.txt](https://websanya.github.io/backup-proof/llms.txt)
+
 ## ИИ-агенты и боты
 
 ### drawio-diagrams

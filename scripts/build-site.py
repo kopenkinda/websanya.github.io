@@ -23,7 +23,7 @@ SITE_DIR = REPO_ROOT / "site"
 
 ORIGIN = "https://websanya.github.io/"
 RU_URL = "https://websanya.github.io/ru/"
-LASTMOD = "2026-12-17"
+LASTMOD = "2026-12-18"
 
 PERSON_ID = "https://websanya.ru/#/schema/person/d2396e7429f1981ab0b746873ae3a117"
 EXTERNAL_PROFILES = [
@@ -194,6 +194,29 @@ PROJECTS = [
             "websanya/tap/throne-sentinel)."
         ),
         "llms_summary": "Homebrew tap for websanya tools, for now shipping only throne-sentinel via brew install websanya/tap/throne-sentinel",
+    },
+    {
+        "slug": "backup-proof",
+        "group": "macos-system",
+        "name_en": "backup-proof",
+        "name_ru": "backup-proof",
+        "tags": ["Python 3.12+", "Restic", "Prometheus", "MIT"],
+        "url_en": "https://websanya.github.io/backup-proof/",
+        "url_ru": "https://websanya.github.io/backup-proof/ru/",
+        "repo": "https://github.com/websanya/backup-proof",
+        "llms_txt": "https://websanya.github.io/backup-proof/llms.txt",
+        "sitemap": "https://websanya.github.io/backup-proof/sitemap.xml",
+        "desc_en": (
+            "Zero-dependency Python 3.12+ CLI that verifies Restic snapshot freshness, checks required "
+            "files inside the latest snapshot, and flags local config drift. Outputs JSON, Prometheus "
+            "textfile metrics, and no-redirect Healthchecks pings."
+        ),
+        "desc_ru": (
+            "Python 3.12+ CLI без сторонних зависимостей для проверки свежести снимков Restic, "
+            "наличия обязательных файлов внутри снимка и дрейфа локальных конфигов. Отдает JSON, "
+            "метрики Prometheus textfile и пинги Healthchecks без редиректов."
+        ),
+        "llms_summary": "Zero-dependency Python 3.12+ CLI verifying Restic snapshot freshness, required files inside the snapshot, and local config drift with JSON, Prometheus textfile, and Healthchecks outputs",
     },
     {
         "slug": "drawio-diagrams",

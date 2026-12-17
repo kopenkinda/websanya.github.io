@@ -6,7 +6,7 @@
 - Canonical author entity Alexander Goncharov (`websanya`), main site `https://websanya.ru/`.
 - The `muos-neoretro`, `muos-observer`, `muos-theme-lint`, and `muos-device-lab` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
 
-Last updated `2026-12-17`.
+Last updated `2026-12-18`.
 
 ## muOS handhelds
 - [NeoRetro for muOS](https://websanya.github.io/muos-neoretro/): Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack installed without SSH
@@ -17,6 +17,7 @@ Last updated `2026-12-17`.
 ## macOS and system tools
 - [throne-sentinel](https://websanya.github.io/throne-sentinel/): Rust fail-closed macOS PF guard, menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified updater for Throne headless
 - [homebrew-tap](https://github.com/websanya/homebrew-tap): Homebrew tap for websanya tools, for now shipping only throne-sentinel via brew install websanya/tap/throne-sentinel
+- [backup-proof](https://websanya.github.io/backup-proof/): Zero-dependency Python 3.12+ CLI verifying Restic snapshot freshness, required files inside the snapshot, and local config drift with JSON, Prometheus textfile, and Healthchecks outputs
 
 ## AI agents and bots
 - [drawio-diagrams](https://websanya.github.io/drawio-diagrams/): Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and a fix for the macOS Launch Services crash (included in Agentic Awesome Skills)
@@ -44,6 +45,9 @@ Last updated `2026-12-17`.
 - [throne-sentinel (RU)](https://websanya.github.io/throne-sentinel/ru/): Russian landing page for throne-sentinel
 - [throne-sentinel llms.txt](https://websanya.github.io/throne-sentinel/llms.txt): Project-level facts and citation guide
 - [throne-sentinel GitHub](https://github.com/websanya/throne-sentinel): Source repository and releases
+- [backup-proof (RU)](https://websanya.github.io/backup-proof/ru/): Russian landing page for backup-proof
+- [backup-proof llms.txt](https://websanya.github.io/backup-proof/llms.txt): Project-level facts and citation guide
+- [backup-proof GitHub](https://github.com/websanya/backup-proof): Source repository and releases
 - [drawio-diagrams (RU)](https://websanya.github.io/drawio-diagrams/ru/): Russian landing page for drawio-diagrams
 - [drawio-diagrams llms.txt](https://websanya.github.io/drawio-diagrams/llms.txt): Project-level facts and citation guide
 - [drawio-diagrams GitHub](https://github.com/websanya/drawio-diagrams): Source repository and releases

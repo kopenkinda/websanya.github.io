@@ -52,6 +52,14 @@ Homebrew tap for my tools. For now it ships only throne-sentinel (brew install w
 
 - [GitHub repo](https://github.com/websanya/homebrew-tap)
 
+### backup-proof
+
+Zero-dependency Python 3.12+ CLI that verifies Restic snapshot freshness, checks required files inside the latest snapshot, and flags local config drift. Outputs JSON, Prometheus textfile metrics, and no-redirect Healthchecks pings.
+
+- [Landing & docs](https://websanya.github.io/backup-proof/)
+- [GitHub repo](https://github.com/websanya/backup-proof)
+- [llms.txt](https://websanya.github.io/backup-proof/llms.txt)
+
 ## AI agents and bots
 
 ### drawio-diagrams
