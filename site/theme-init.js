@@ -14,6 +14,12 @@
     document.documentElement.style.colorScheme = resolved;
     var meta = document.getElementById("meta-theme-color");
     if (meta) meta.setAttribute("content", dark ? "#0d0d0f" : "#f2f1ee");
+    // This script sits after the stylesheets, so the bundled fonts are declared by now. Loading them
+    // here makes Chrome hold the first paint until they are decoded, so text never reflows.
+    if (document.fonts) {
+      document.fonts.load('1em "Sofia Sans"', "Aя");
+      document.fonts.load('900 1em "Sofia Sans Extra Condensed"', "Aя");
+    }
   } catch (e) {
     document.documentElement.setAttribute("data-theme", "light");
     document.documentElement.style.colorScheme = "light";
