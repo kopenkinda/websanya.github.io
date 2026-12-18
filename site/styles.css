@@ -92,7 +92,7 @@ svg { display: block; flex: none; }
    the line height so every line is spaced the same. */
 .hero .hero-sentence { max-width: 20em; font-size: clamp(38px, 5.6vw, 84px); line-height: 1.2; color: var(--muted); }
 .chip {
-  display: inline-block; max-width: 100%; padding: 0.05em 0.16em 0.07em; border-radius: 0.24em; white-space: normal;
+  display: inline-block; max-width: 100%; padding: 0.05em 0.16em 0.07em 0.1em; border-radius: 0.24em; white-space: normal;
   line-height: 1; background: var(--chip); color: var(--ink);
 }
 .chip:hover { background: color-mix(in srgb, var(--chip) 82%, #fff); }
@@ -101,7 +101,10 @@ svg { display: block; flex: none; }
 .chip-ai-bots { --chip: #229ed9; }
 .chip-github { --chip: var(--text); color: var(--page); }
 .chip-github:hover { background: color-mix(in srgb, var(--text) 86%, var(--page)); }
-.chip-icon { display: inline-block; width: 0.74em; height: 0.74em; margin-right: 0.12em; vertical-align: -0.06em; }
+/* Centered on the cap height. Phosphor icons carry about 10% padding in their box (hence the smaller left
+   chip padding); the full-bleed GitHub mark is scaled down to the same visual size. */
+.chip-icon { display: inline-block; width: 0.84em; height: 0.84em; margin-right: 0.1em; vertical-align: -0.11em; }
+.chip-github .chip-icon { transform: scale(0.74); }
 .hero-lead { margin: 32px 0 0; max-width: 38ch; font-size: 22px; line-height: 1.45; text-wrap: pretty; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
 

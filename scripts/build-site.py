@@ -321,9 +321,9 @@ COPY = {
         "eyebrow": "Alexander Goncharov",
         # Plain strings are text; (chip, href, label) tuples become colored chip links.
         "h1": (
-            "I build small self-contained tools for ", ("muos", "#group-muos", "muOS handhelds"), ", ",
+            "I write code for ", ("muos", "#group-muos", "muOS handhelds"), ", ",
             ("macos-system", "#group-macos-system", "macOS"), ", and ", ("ai-bots", "#group-ai-bots", "AI agents & bots"),
-            ". Everything is ", ("github", "https://github.com/websanya", "open source on GitHub"),
+            ". All of it is ", ("github", "https://github.com/websanya", "open source on GitHub"),
             ".",
         ),
         "cta_site": "websanya.ru",
@@ -357,7 +357,7 @@ COPY = {
         "skip": "Перейти к основному содержимому",
         "eyebrow": "Александр Гончаров",
         "h1": (
-            "Я делаю небольшие самодостаточные инструменты для ", ("muos", "#group-muos", "консолей на muOS"), ", ",
+            "Я пишу код для ", ("muos", "#group-muos", "консолей на muOS"), ", ",
             ("macos-system", "#group-macos-system", "macOS"), " и ", ("ai-bots", "#group-ai-bots", "ИИ-агентов и ботов"),
             ". Все исходники ", ("github", "https://github.com/websanya", "на GitHub"),
             ".",
@@ -500,9 +500,9 @@ def build_html(lang: str) -> str:
         f'aria-label="{e(c["theme_" + key])}" title="{e(c["theme_" + key])}">{icon(name)}</button>'
         for key, name in [("system", "monitor"), ("light", "sun"), ("dark", "moon")]
     )
-    # Group chips lead with the same icon as their nav link; the GitHub chip with the GitHub mark,
-    # which also says the link leaves the page, so no arrow.
-    chip_icons = {g["slug"]: g["icon"] for g in GROUPS} | {"github": "github"}
+    # Group chips lead with their nav icon in the fill weight, which matches the heavy display type
+    # (the bold outline looks thin next to it). The GitHub chip uses the GitHub mark, so no arrow.
+    chip_icons = {g["slug"]: g["icon"] + "-fill" for g in GROUPS} | {"github": "github"}
     h1_bits: list[str] = []
     for part in c["h1"]:
         if isinstance(part, str):

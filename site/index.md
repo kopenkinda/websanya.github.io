@@ -1,4 +1,4 @@
-# I build small self-contained tools for muOS handhelds, macOS, and AI agents & bots. Everything is open source on GitHub.
+# I write code for muOS handhelds, macOS, and AI agents & bots. All of it is open source on GitHub.
 
 - [Canonical page](https://websanya.github.io/)
 - [Root llms.txt](https://websanya.github.io/llms.txt)
