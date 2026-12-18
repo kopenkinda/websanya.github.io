@@ -1,6 +1,6 @@
 # Open-source projects by websanya
 
-> Small self-contained tools built for my own handhelds, homelab, and engineering workflows. Everything below is open source on GitHub with no cloud accounts or tracking.
+> Self-contained tools built for handhelds, macOS, and self-hosted chats. Open source on GitHub, with no accounts or tracking.
 
 - [Canonical page](https://websanya.github.io/)
 - [Root llms.txt](https://websanya.github.io/llms.txt)

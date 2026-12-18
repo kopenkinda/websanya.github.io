@@ -1,13 +1,9 @@
 This repository redistributes the following open-source font families under the
 SIL Open Font License, Version 1.1:
 
-- IBM Plex Sans (IBMPlexSans-Bold.ttf, IBMPlexSans-SemiBold.ttf)
-  Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
-  https://github.com/IBM/plex
-
-- JetBrains Mono (JetBrainsMono-Bold.ttf)
-  Copyright 2020 The JetBrains Mono Project Authors
-  https://github.com/JetBrains/JetBrainsMono
+- Sofia Sans and Sofia Sans Extra Condensed (sofia-sans-*.woff2, sofia-sans-extra-condensed-*.woff2)
+  Copyright 2019 The Sofia Sans Project Authors
+  https://github.com/lettersoup/Sofia-Sans
 
 -------------------------------------------------------------------------------
 

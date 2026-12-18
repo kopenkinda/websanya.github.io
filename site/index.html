@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-asset-base="">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,7 +12,7 @@
   <title>websanya Open Source | muOS, Rust, Go &amp; Python Projects</title>
   <meta name="description" content="Open-source projects by websanya. muOS themes and telemetry, a Rust PF guard for macOS, a Telegram bot, Homebrew tooling, and draw.io Agent Skills.">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f4ede0" id="meta-theme-color">
+  <meta name="theme-color" content="#0d0d0f" id="meta-theme-color">
 
   <link rel="canonical" href="https://websanya.github.io/">
   <link rel="alternate" hreflang="en" href="https://websanya.github.io/">
@@ -43,7 +43,6 @@
   <meta name="twitter:image" content="https://websanya.github.io/og-image.png">
   <meta name="twitter:image:alt" content="websanya Open Source hub with muOS themes and telemetry, a Rust macOS PF guard, a Telegram bot, and Agent Skills">
 
-  <link rel="preload" as="image" href="assets/hero-showcase.webp" fetchpriority="high">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg" sizes="any">
@@ -214,20 +213,6 @@
           }
         ]
       }
-    },
-    {
-      "@type": "VideoObject",
-      "@id": "https://websanya.github.io/#showcase-video",
-      "name": "websanya Open Source project reel",
-      "description": "16-second overview of all eight active open-source projects by Alexander Goncharov across muOS handhelds, macOS tools, AI agents, and Telegram bots.",
-      "thumbnailUrl": "https://websanya.github.io/assets/hero-showcase.webp",
-      "contentUrl": "https://websanya.github.io/assets/hero-showcase.mp4",
-      "uploadDate": "2026-12-17",
-      "duration": "PT16S",
-      "inLanguage": "en",
-      "author": {
-        "@id": "https://websanya.ru/#/schema/person/d2396e7429f1981ab0b746873ae3a117"
-      }
     }
   ]
 }
@@ -240,244 +225,166 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="./">
-        <img src="favicon.svg" alt="" width="24" height="24">
-        <span>websanya.github.io</span>
-      </a>
-      <div class="controls">
-        <nav class="segmented" aria-label="Language">
-          <a class="seg-btn" href="./" aria-current="page">EN</a>
-          <a class="seg-btn" href="ru/" hreflang="ru" lang="ru">RU</a>
-        </nav>
-        <div class="segmented" role="group" aria-label="Theme">
-          <button type="button" class="seg-btn" data-theme-btn="system" aria-pressed="true">Auto</button>
-          <button type="button" class="seg-btn" data-theme-btn="light" aria-pressed="false">Light</button>
-          <button type="button" class="seg-btn" data-theme-btn="dark" aria-pressed="false">Dark</button>
-        </div>
+    <a class="brand" href="./">websanya</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#group-muos"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,116H152a12,12,0,0,1,0-24h24a12,12,0,0,1,0,24ZM104,92h-4V88a12,12,0,0,0-24,0v4H72a12,12,0,0,0,0,24h4v4a12,12,0,0,0,24,0v-4h4a12,12,0,0,0,0-24ZM244.76,202.94a40,40,0,0,1-61,5.35,7,7,0,0,1-.53-.56L144.67,164H111.33L72.81,207.73c-.17.19-.35.38-.53.56A40,40,0,0,1,4.62,173.05a1.18,1.18,0,0,1,0-.2L21,88.79A63.88,63.88,0,0,1,83.88,36H172a64.08,64.08,0,0,1,62.93,52.48,1.8,1.8,0,0,1,0,.19l16.36,84.17a1.77,1.77,0,0,1,0,.2A39.74,39.74,0,0,1,244.76,202.94ZM172,140a40,40,0,0,0,0-80H83.89A39.9,39.9,0,0,0,44.62,93.06a1.55,1.55,0,0,0,0,.21l-16.34,84a16,16,0,0,0,13,18.44,16.07,16.07,0,0,0,13.86-4.21L96.9,144.07a12,12,0,0,1,9-4.07Zm55.76,37.31-7-35.95a63.84,63.84,0,0,1-44.27,22.46l24.41,27.72a16,16,0,0,0,26.85-14.23Z"/></svg><span>muOS</span></a>
+      <a href="#group-macos-system"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232,156h-4V72a28,28,0,0,0-28-28H56A28,28,0,0,0,28,72v84H24a12,12,0,0,0-12,12v24a28,28,0,0,0,28,28H216a28,28,0,0,0,28-28V168A12,12,0,0,0,232,156ZM52,72a4,4,0,0,1,4-4H200a4,4,0,0,1,4,4v84H52ZM220,192a4,4,0,0,1-4,4H40a4,4,0,0,1-4-4V180H220ZM156,96a12,12,0,0,1-12,12H112a12,12,0,0,1,0-24h32A12,12,0,0,1,156,96Z"/></svg><span>macOS &amp; system</span></a>
+      <a href="#group-ai-bots"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M72,104a16,16,0,1,1,16,16A16,16,0,0,1,72,104Zm96,16a16,16,0,1,0-16-16A16,16,0,0,0,168,120Zm68-40V192a36,36,0,0,1-36,36H56a36,36,0,0,1-36-36V80A36,36,0,0,1,56,44h60V16a12,12,0,0,1,24,0V44h60A36,36,0,0,1,236,80Zm-24,0a12,12,0,0,0-12-12H56A12,12,0,0,0,44,80V192a12,12,0,0,0,12,12H200a12,12,0,0,0,12-12Zm-12,82a30,30,0,0,1-30,30H86a30,30,0,0,1,0-60h84A30,30,0,0,1,200,162Zm-80-6v12h16V156ZM86,168H96V156H86a6,6,0,0,0,0,12Zm90-6a6,6,0,0,0-6-6H160v12h10A6,6,0,0,0,176,162Z"/></svg><span>AI &amp; bots</span></a>
+      <a href="https://websanya.ru/"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,187a113.4,113.4,0,0,1-20.39-35h40.82a116.94,116.94,0,0,1-10,20.77A108.61,108.61,0,0,1,128,207Zm-26.49-59a135.42,135.42,0,0,1,0-40h53a135.42,135.42,0,0,1,0,40ZM44,128a83.49,83.49,0,0,1,2.43-20H77.25a160.63,160.63,0,0,0,0,40H46.43A83.49,83.49,0,0,1,44,128Zm84-79a113.4,113.4,0,0,1,20.39,35H107.59a116.94,116.94,0,0,1,10-20.77A108.61,108.61,0,0,1,128,49Zm50.73,59h30.82a83.52,83.52,0,0,1,0,40H178.75a160.63,160.63,0,0,0,0-40Zm20.77-24H173.71a140.82,140.82,0,0,0-15.5-34.36A84.51,84.51,0,0,1,199.52,84ZM97.79,49.64A140.82,140.82,0,0,0,82.29,84H56.48A84.51,84.51,0,0,1,97.79,49.64ZM56.48,172H82.29a140.82,140.82,0,0,0,15.5,34.36A84.51,84.51,0,0,1,56.48,172Zm101.73,34.36A140.82,140.82,0,0,0,173.71,172h25.81A84.51,84.51,0,0,1,158.21,206.36Z"/></svg><span>websanya.ru</span></a>
+    </nav>
+    <div class="controls">
+      <nav class="segmented" aria-label="Language">
+          <a href="./" aria-current="page">EN</a>
+          <a href="ru/" hreflang="ru" lang="ru">RU</a>
+      </nav>
+      <div class="segmented" role="group" aria-label="Theme">
+        <button type="button" data-theme-btn="system" aria-pressed="false" aria-label="Auto" title="Auto"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm12,24.87a83.53,83.53,0,0,1,24,7.25V203.88a83.53,83.53,0,0,1-24,7.25ZM44,128a84.12,84.12,0,0,1,72-83.13V211.13A84.12,84.12,0,0,1,44,128Zm144,58.71V69.29a83.81,83.81,0,0,1,0,117.42Z"/></svg></button>
+        <button type="button" data-theme-btn="light" aria-pressed="false" aria-label="Light" title="Light"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M116,36V20a12,12,0,0,1,24,0V36a12,12,0,0,1-24,0Zm80,92a68,68,0,1,1-68-68A68.07,68.07,0,0,1,196,128Zm-24,0a44,44,0,1,0-44,44A44.05,44.05,0,0,0,172,128ZM51.51,68.49a12,12,0,1,0,17-17l-12-12a12,12,0,0,0-17,17Zm0,119-12,12a12,12,0,0,0,17,17l12-12a12,12,0,1,0-17-17ZM196,72a12,12,0,0,0,8.49-3.51l12-12a12,12,0,0,0-17-17l-12,12A12,12,0,0,0,196,72Zm8.49,115.51a12,12,0,0,0-17,17l12,12a12,12,0,0,0,17-17ZM48,128a12,12,0,0,0-12-12H20a12,12,0,0,0,0,24H36A12,12,0,0,0,48,128Zm80,80a12,12,0,0,0-12,12v16a12,12,0,0,0,24,0V220A12,12,0,0,0,128,208Zm108-92H220a12,12,0,0,0,0,24h16a12,12,0,0,0,0-24Z"/></svg></button>
+        <button type="button" data-theme-btn="dark" aria-pressed="true" aria-label="Dark" title="Dark"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M236.37,139.4a12,12,0,0,0-12-3A84.07,84.07,0,0,1,119.6,31.59a12,12,0,0,0-15-15A108.86,108.86,0,0,0,49.69,55.07,108,108,0,0,0,136,228a107.09,107.09,0,0,0,64.93-21.69,108.86,108.86,0,0,0,38.44-54.94A12,12,0,0,0,236.37,139.4Zm-49.88,47.74A84,84,0,0,1,68.86,69.51,84.93,84.93,0,0,1,92.27,48.29Q92,52.13,92,56A108.12,108.12,0,0,0,200,164q3.87,0,7.71-.27A84.79,84.79,0,0,1,186.49,187.14Z"/></svg></button>
       </div>
+      <a class="btn" href="https://github.com/websanya"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub profile</span></a>
     </div>
   </header>
 
-  <main id="main-content">
-    <div class="container">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Alexander Goncharov / websanya</p>
-          <h1 id="hero-title">Open-source projects by websanya</h1>
-          <p class="lead">Small self-contained tools built for my own handhelds, homelab, and engineering workflows. Everything below is open source on GitHub with no cloud accounts or tracking.</p>
-          <div class="hero-links">
-            <a class="btn btn-primary" href="https://websanya.ru/">websanya.ru</a>
-            <a class="btn" href="https://github.com/websanya">GitHub profile</a>
+  <main id="main-content" class="page">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title"><span>Open-source projects</span> <span>by websanya</span></h1>
+      <div class="hero-aside">
+        <p>Self-contained tools built for handhelds, macOS, and self-hosted chats. Open source on GitHub, with no accounts or tracking.</p>
+        <a class="btn btn-big" href="https://github.com/websanya"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub profile</span><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a>
+      </div>
+    </section>
+
+    <section class="group" id="group-muos" aria-labelledby="group-muos-title">
+      <div class="group-head">
+        <svg class="group-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,116H152a12,12,0,0,1,0-24h24a12,12,0,0,1,0,24ZM104,92h-4V88a12,12,0,0,0-24,0v4H72a12,12,0,0,0,0,24h4v4a12,12,0,0,0,24,0v-4h4a12,12,0,0,0,0-24ZM244.76,202.94a40,40,0,0,1-61,5.35,7,7,0,0,1-.53-.56L144.67,164H111.33L72.81,207.73c-.17.19-.35.38-.53.56A40,40,0,0,1,4.62,173.05a1.18,1.18,0,0,1,0-.2L21,88.79A63.88,63.88,0,0,1,83.88,36H172a64.08,64.08,0,0,1,62.93,52.48,1.8,1.8,0,0,1,0,.19l16.36,84.17a1.77,1.77,0,0,1,0,.2A39.74,39.74,0,0,1,244.76,202.94ZM172,140a40,40,0,0,0,0-80H83.89A39.9,39.9,0,0,0,44.62,93.06a1.55,1.55,0,0,0,0,.21l-16.34,84a16,16,0,0,0,13,18.44,16.07,16.07,0,0,0,13.86-4.21L96.9,144.07a12,12,0,0,1,9-4.07Zm55.76,37.31-7-35.95a63.84,63.84,0,0,1-44.27,22.46l24.41,27.72a16,16,0,0,0,26.85-14.23Z"/></svg>
+        <h2 id="group-muos-title">muOS handhelds</h2>
+        <span class="group-count">4 projects</span>
+      </div>
+      <div class="mosaic">
+        <article class="slab slab-muos-neoretro span-7 slab-wide">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M203.57,51A107.9,107.9,0,0,0,20,128c0,44.72,27.6,82.25,72,97.94A36,36,0,0,0,140,192a12,12,0,0,1,12-12h46.21a35.79,35.79,0,0,0,35.1-28A108.6,108.6,0,0,0,236,127.09,107.23,107.23,0,0,0,203.57,51Zm6.34,95.67a11.91,11.91,0,0,1-11.7,9.3H152a36,36,0,0,0-36,36,12,12,0,0,1-16,11.3c-16.65-5.88-30.65-15.76-40.48-28.56A76,76,0,0,1,44,128a84,84,0,0,1,83.13-84H128a84.35,84.35,0,0,1,84,83.29A84.72,84.72,0,0,1,209.91,146.71ZM144,76a16,16,0,1,1-16-16A16,16,0,0,1,144,76Zm-44,24A16,16,0,1,1,84,84,16,16,0,0,1,100,100Zm0,56a16,16,0,1,1-16-16A16,16,0,0,1,100,156Zm88-56a16,16,0,1,1-16-16A16,16,0,0,1,188,100Z"/></svg>
+          <div class="slab-text">
+            <h3>NeoRetro for muOS</h3>
+            <p class="slab-tags"><span class="nowrap">muOS Andromeda</span> · <span class="nowrap">5 resolutions</span> · <span class="nowrap">MIT / GPL-3.0</span></p>
+            <p class="slab-desc">Dark and Light theme pair for muOS (MustardOS) 2606.0 Andromeda with separate native layouts across five handheld resolutions (640x480 to 1280x720), horizontal Explore carousel, opaque in-game HUD overlays, and an optional Companion pack installed without SSH.</p>
           </div>
-        </div>
-        <figure class="hero-reel">
-          <img class="reel-poster" data-reel-poster="light" src="assets/hero-showcase.webp" alt="" width="960" height="608">
-          <img class="reel-poster" data-reel-poster="dark" src="assets/hero-showcase-dark.webp" alt="" width="960" height="608">
-          <video class="reel-video" muted loop playsinline preload="none" width="960" height="608" poster="assets/hero-showcase.webp" data-poster-light="assets/hero-showcase.webp" data-poster-dark="assets/hero-showcase-dark.webp" data-video-light="assets/hero-showcase.mp4" data-video-dark="assets/hero-showcase-dark.mp4" data-hero-video>
-            <source src="assets/hero-showcase.mp4" type="video/mp4">
-          </video>
-          <figcaption class="reel-bar">
-            <span class="reel-caption">8 projects in 16s</span>
-            <button type="button" class="reel-toggle" hidden data-reel-toggle data-label-pause="Pause" data-label-play="Play">Pause</button>
-          </figcaption>
-        </figure>
-      </section>
-
-      <nav class="group-nav" aria-label="Project groups">
-        <a class="group-pill" href="#group-muos">muOS handhelds</a>
-        <a class="group-pill" href="#group-macos-system">macOS and system tools</a>
-        <a class="group-pill" href="#group-ai-bots">AI agents and bots</a>
-      </nav>
-
-      <section class="project-group" id="group-muos" aria-labelledby="group-muos-title">
-        <h2 id="group-muos-title" class="group-title">muOS handhelds <span class="group-count" aria-hidden="true">4</span><span class="visually-hidden"> 4 projects</span></h2>
-        <div class="project-grid">
-        <article class="card">
-          <h3>NeoRetro for muOS</h3>
-          <a class="card-media" href="https://websanya.github.io/muos-neoretro/" tabindex="-1" aria-hidden="true">
-            <img src="assets/cards/muos-neoretro.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-          </a>
-          <ul class="card-meta">
-            <li><span class="pill pill-jade">muOS Andromeda</span></li>
-            <li><span class="pill">5 resolutions</span></li>
-            <li><span class="pill">MIT / GPL-3.0</span></li>
-          </ul>
-          <p>Dark and Light theme pair for muOS (MustardOS) 2606.0 Andromeda with separate native layouts across five handheld resolutions (640x480 to 1280x720), horizontal Explore carousel, opaque in-game HUD overlays, and an optional Companion pack installed without SSH.</p>
-          <ul class="card-links">
-            <li><a href="https://websanya.github.io/muos-neoretro/">Landing &amp; docs<span class="visually-hidden">: NeoRetro for muOS</span></a></li>
-            <li><a href="https://github.com/websanya/muos-neoretro">GitHub repo<span class="visually-hidden">: NeoRetro for muOS</span></a></li>
-            <li><a href="https://websanya.github.io/muos-neoretro/llms.txt">llms.txt<span class="visually-hidden">: NeoRetro for muOS</span></a></li>
-          </ul>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/muos-neoretro" aria-label="NeoRetro for muOS: GitHub repo" title="GitHub repo"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/muos-neoretro/" aria-label="NeoRetro for muOS: Landing &amp; docs" title="Landing &amp; docs"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" src="assets/cards/muos-neoretro.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
-        <article class="card">
-          <h3>muos-observer</h3>
-          <a class="card-media" href="https://websanya.github.io/muos-observer/" tabindex="-1" aria-hidden="true">
-            <img src="assets/cards/muos-observer-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="light"><img src="assets/cards/muos-observer-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="dark">
-          </a>
-          <ul class="card-meta">
-            <li><span class="pill pill-jade">Go</span></li>
-            <li><span class="pill">SQLite</span></li>
-            <li><span class="pill">MIT</span></li>
-          </ul>
-          <p>Self-hosted playtime tracker for muOS Andromeda handhelds, written in Go with SQLite. Renders shareable 1080x1350 summary cards, syncs RetroAchievements, and measures overnight battery drain in sleep mode. Exports to Prometheus, Grafana, Zabbix, and Loki without microSD writes.</p>
-          <ul class="card-links">
-            <li><a href="https://websanya.github.io/muos-observer/">Landing &amp; docs<span class="visually-hidden">: muos-observer</span></a></li>
-            <li><a href="https://github.com/websanya/muos-observer">GitHub repo<span class="visually-hidden">: muos-observer</span></a></li>
-            <li><a href="https://websanya.github.io/muos-observer/llms.txt">llms.txt<span class="visually-hidden">: muos-observer</span></a></li>
-          </ul>
+        <article class="slab slab-muos-observer span-5">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,196h-4V40a12,12,0,0,0-12-12H152a12,12,0,0,0-12,12V76H96A12,12,0,0,0,84,88v36H48a12,12,0,0,0-12,12v60H32a12,12,0,0,0,0,24H224a12,12,0,0,0,0-24ZM164,52h32V196H164Zm-56,48h32v96H108ZM60,148H84v48H60Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">muos-observer</span></h3>
+            <p class="slab-tags"><span class="nowrap">Go</span> · <span class="nowrap">SQLite</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Self-hosted playtime tracker for muOS Andromeda handhelds, written in Go with SQLite. Renders shareable 1080x1350 summary cards, syncs RetroAchievements, and measures overnight battery drain in sleep mode. Exports to Prometheus, Grafana, Zabbix, and Loki without microSD writes.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/muos-observer" aria-label="muos-observer: GitHub repo" title="GitHub repo"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/muos-observer/" aria-label="muos-observer: Landing &amp; docs" title="Landing &amp; docs"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="assets/cards/muos-observer-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="assets/cards/muos-observer-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
-        <article class="card">
-          <h3>muos-theme-lint</h3>
-          <a class="card-media" href="https://github.com/websanya/muos-theme-lint" tabindex="-1" aria-hidden="true">
-            <img src="assets/cards/muos-theme-lint.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="light"><img src="assets/cards/muos-theme-lint-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="dark">
-          </a>
-          <ul class="card-meta">
-            <li><span class="pill pill-jade">Python CLI</span></li>
-            <li><span class="pill">GitHub Action</span></li>
-            <li><span class="pill">MIT</span></li>
-          </ul>
-          <p>Static validator and PlutoSVG glyph compatibility linter for muOS themes. Ships as a Python CLI and a GitHub Action with no runtime dependencies.</p>
-          <ul class="card-links">
-            <li><a href="https://github.com/websanya/muos-theme-lint">GitHub repo<span class="visually-hidden">: muos-theme-lint</span></a></li>
-          </ul>
+        <article class="slab slab-muos-theme-lint span-5">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.75,100.05c-3.52-3.67-7.15-7.46-8.34-10.33-1.06-2.56-1.14-7.83-1.21-12.47-.15-10-.34-22.44-9.18-31.27s-21.27-9-31.27-9.18c-4.64-.07-9.91-.15-12.47-1.21-2.87-1.19-6.66-4.82-10.33-8.34C148.87,20.46,140.05,12,128,12s-20.87,8.46-27.95,15.25c-3.67,3.52-7.46,7.15-10.33,8.34-2.56,1.06-7.83,1.14-12.47,1.21C67.25,37,54.81,37.14,46,46S37,67.25,36.8,77.25c-.07,4.64-.15,9.91-1.21,12.47-1.19,2.87-4.82,6.66-8.34,10.33C20.46,107.13,12,116,12,128S20.46,148.87,27.25,156c3.52,3.67,7.15,7.46,8.34,10.33,1.06,2.56,1.14,7.83,1.21,12.47.15,10,.34,22.44,9.18,31.27s21.27,9,31.27,9.18c4.64.07,9.91.15,12.47,1.21,2.87,1.19,6.66,4.82,10.33,8.34C107.13,235.54,116,244,128,244s20.87-8.46,27.95-15.25c3.67-3.52,7.46-7.15,10.33-8.34,2.56-1.06,7.83-1.14,12.47-1.21,10-.15,22.44-.34,31.27-9.18s9-21.27,9.18-31.27c.07-4.64.15-9.91,1.21-12.47,1.19-2.87,4.82-6.66,8.34-10.33C235.54,148.87,244,140.05,244,128S235.54,107.13,228.75,100.05Zm-17.32,39.29c-4.82,5-10.28,10.72-13.19,17.76-2.82,6.8-2.93,14.16-3,21.29-.08,5.36-.19,12.71-2.15,14.66s-9.3,2.07-14.66,2.15c-7.13.11-14.49.22-21.29,3-7,2.91-12.73,8.37-17.76,13.19C135.78,214.84,130.4,220,128,220s-7.78-5.16-11.34-8.57c-5-4.82-10.72-10.28-17.76-13.19-6.8-2.82-14.16-2.93-21.29-3-5.36-.08-12.71-.19-14.66-2.15s-2.07-9.3-2.15-14.66c-.11-7.13-.22-14.49-3-21.29-2.91-7-8.37-12.73-13.19-17.76C41.16,135.78,36,130.4,36,128s5.16-7.78,8.57-11.34c4.82-5,10.28-10.72,13.19-17.76,2.82-6.8,2.93-14.16,3-21.29C60.88,72.25,61,64.9,63,63s9.3-2.07,14.66-2.15c7.13-.11,14.49-.22,21.29-3,7-2.91,12.73-8.37,17.76-13.19C120.22,41.16,125.6,36,128,36s7.78,5.16,11.34,8.57c5,4.82,10.72,10.28,17.76,13.19,6.8,2.82,14.16,2.93,21.29,3,5.36.08,12.71.19,14.66,2.15s2.07,9.3,2.15,14.66c.11,7.13.22,14.49,3,21.29,2.91,7,8.37,12.73,13.19,17.76,3.41,3.56,8.57,8.94,8.57,11.34S214.84,135.78,211.43,139.34ZM176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">muos-theme-lint</span></h3>
+            <p class="slab-tags"><span class="nowrap">Python CLI</span> · <span class="nowrap">GitHub Action</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Static validator and PlutoSVG glyph compatibility linter for muOS themes. Ships as a Python CLI and a GitHub Action with no runtime dependencies.</p>
+          </div>
+          <div class="slab-actions"><a class="round round-primary" href="https://github.com/websanya/muos-theme-lint" aria-label="muos-theme-lint: GitHub repo" title="GitHub repo"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="assets/cards/muos-theme-lint.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="assets/cards/muos-theme-lint-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
-        <article class="card">
-          <h3>muos-device-lab</h3>
-          <a class="card-media" href="https://github.com/websanya/muos-device-lab" tabindex="-1" aria-hidden="true">
-            <img src="assets/cards/muos-device-lab-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="light"><img src="assets/cards/muos-device-lab.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="dark">
-          </a>
-          <ul class="card-meta">
-            <li><span class="pill pill-jade">Python 3.12+</span></li>
-            <li><span class="pill">E2E QA</span></li>
-            <li><span class="pill">MIT</span></li>
-          </ul>
-          <p>Dependency-free remote E2E QA harness on Python 3.12+ for muOS handhelds over SSH. Drives input via evemu-event and captures screens via screen.sh. Verified on Anbernic RG40XX H.</p>
-          <ul class="card-links">
-            <li><a href="https://github.com/websanya/muos-device-lab">GitHub repo<span class="visually-hidden">: muos-device-lab</span></a></li>
-          </ul>
+        <article class="slab slab-muos-device-lab span-7 slab-wide">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M225.15,197.71,164,95.81V44h4a12,12,0,0,0,0-24H88a12,12,0,0,0,0,24h4V95.81L30.85,197.71A20,20,0,0,0,48,228H208a20,20,0,0,0,17.15-30.29ZM140,44V99.14a12,12,0,0,0,1.71,6.17l35.13,58.54c-10.79.86-25.15-1.31-43.42-10.56-14-7.08-27.46-11.33-40.27-12.76l21.14-35.22A12,12,0,0,0,116,99.14V44ZM55.06,204,79,164.19c13-1.11,27.62,2.42,43.62,10.52,19.61,9.92,36.25,13.31,49.85,13.31A75.44,75.44,0,0,0,190.11,186l10.83,18Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">muos-device-lab</span></h3>
+            <p class="slab-tags"><span class="nowrap">Python 3.12+</span> · <span class="nowrap">E2E QA</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Dependency-free remote E2E QA harness on Python 3.12+ for muOS handhelds over SSH. Drives input via evemu-event and captures screens via screen.sh. Verified on Anbernic RG40XX H.</p>
+          </div>
+          <div class="slab-actions"><a class="round round-primary" href="https://github.com/websanya/muos-device-lab" aria-label="muos-device-lab: GitHub repo" title="GitHub repo"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="assets/cards/muos-device-lab-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="assets/cards/muos-device-lab.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
-        </div>
-      </section>
-      <section class="project-group" id="group-macos-system" aria-labelledby="group-macos-system-title">
-        <h2 id="group-macos-system-title" class="group-title">macOS and system tools <span class="group-count" aria-hidden="true">2</span><span class="visually-hidden"> 2 projects</span></h2>
-        <div class="project-grid">
-        <article class="card">
-          <h3>throne-sentinel</h3>
-          <a class="card-media" href="https://websanya.github.io/throne-sentinel/" tabindex="-1" aria-hidden="true">
-            <img src="assets/cards/throne-sentinel-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="light"><img src="assets/cards/throne-sentinel.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="dark">
-          </a>
-          <ul class="card-meta">
-            <li><span class="pill pill-jade">Rust</span></li>
-            <li><span class="pill">macOS PF</span></li>
-            <li><span class="pill">MIT</span></li>
-          </ul>
-          <p>Fail-closed PF firewall guard for macOS that blocks network traffic on failure, with a menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified release updater for Throne headless. Written in Rust, no Electron.</p>
-          <ul class="card-links">
-            <li><a href="https://websanya.github.io/throne-sentinel/">Landing &amp; docs<span class="visually-hidden">: throne-sentinel</span></a></li>
-            <li><a href="https://github.com/websanya/throne-sentinel">GitHub repo<span class="visually-hidden">: throne-sentinel</span></a></li>
-            <li><a href="https://websanya.github.io/throne-sentinel/llms.txt">llms.txt<span class="visually-hidden">: throne-sentinel</span></a></li>
-          </ul>
+      </div>
+    </section>
+    <section class="group" id="group-macos-system" aria-labelledby="group-macos-system-title">
+      <div class="group-head">
+        <svg class="group-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232,156h-4V72a28,28,0,0,0-28-28H56A28,28,0,0,0,28,72v84H24a12,12,0,0,0-12,12v24a28,28,0,0,0,28,28H216a28,28,0,0,0,28-28V168A12,12,0,0,0,232,156ZM52,72a4,4,0,0,1,4-4H200a4,4,0,0,1,4,4v84H52ZM220,192a4,4,0,0,1-4,4H40a4,4,0,0,1-4-4V180H220ZM156,96a12,12,0,0,1-12,12H112a12,12,0,0,1,0-24h32A12,12,0,0,1,156,96Z"/></svg>
+        <h2 id="group-macos-system-title">macOS and system tools</h2>
+        <span class="group-count">2 projects</span>
+      </div>
+      <div class="mosaic">
+        <article class="slab slab-throne-sentinel span-8 slab-wide">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,212H204V117l10.14-10.14A19.86,19.86,0,0,0,220,92.69V48a20,20,0,0,0-20-20H56A20,20,0,0,0,36,48V92.69a19.86,19.86,0,0,0,5.86,14.14L52,117v95H40a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24ZM72.49,103.51,60,91V52H88V76a12,12,0,0,0,24,0V52h32V76a12,12,0,0,0,24,0V52h28V91l-12.49,12.48A12,12,0,0,0,180,112V212H164V168a36,36,0,0,0-72,0v44H76V112A12,12,0,0,0,72.49,103.51ZM140,212H116V168a12,12,0,0,1,24,0Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">throne-sentinel</span></h3>
+            <p class="slab-tags"><span class="nowrap">Rust</span> · <span class="nowrap">macOS PF</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Fail-closed PF firewall guard for macOS that blocks network traffic on failure, with a menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified release updater for Throne headless. Written in Rust, no Electron.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/throne-sentinel" aria-label="throne-sentinel: GitHub repo" title="GitHub repo"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/throne-sentinel/" aria-label="throne-sentinel: Landing &amp; docs" title="Landing &amp; docs"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="assets/cards/throne-sentinel-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="assets/cards/throne-sentinel.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
-        <article class="card">
-          <h3>homebrew-tap</h3>
-          <a class="card-media" href="https://github.com/websanya/homebrew-tap" tabindex="-1" aria-hidden="true">
-            <img src="assets/cards/homebrew-tap.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="light"><img src="assets/cards/homebrew-tap-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="dark">
-          </a>
-          <ul class="card-meta">
-            <li><span class="pill pill-jade">Ruby</span></li>
-            <li><span class="pill">Homebrew</span></li>
-            <li><span class="pill">MIT</span></li>
-          </ul>
-          <p>Homebrew tap for my tools. For now it ships only throne-sentinel (brew install websanya/tap/throne-sentinel).</p>
-          <ul class="card-links">
-            <li><a href="https://github.com/websanya/homebrew-tap">GitHub repo<span class="visually-hidden">: homebrew-tap</span></a></li>
-          </ul>
+        <article class="slab slab-homebrew-tap span-4">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,84H204V72a44.05,44.05,0,0,0-44-44h-9.73C137.77,17.78,121.18,12,104,12,66.5,12,36,38.92,36,72V208a20,20,0,0,0,20,20H184a20,20,0,0,0,20-20v-4h12a28,28,0,0,0,28-28V112A28,28,0,0,0,216,84ZM104,36c12.85,0,25,4.62,33.44,12.67a12,12,0,0,0,8.3,3.33H160a20,20,0,0,1,19.6,16H60.28C62.72,50,81.39,36,104,36Zm76,168H60V92H180Zm40-28a4,4,0,0,1-4,4H204V108h12a4,4,0,0,1,4,4ZM108,120v56a12,12,0,0,1-24,0V120a12,12,0,0,1,24,0Zm48,0v56a12,12,0,0,1-24,0V120a12,12,0,0,1,24,0Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">homebrew-tap</span></h3>
+            <p class="slab-tags"><span class="nowrap">Ruby</span> · <span class="nowrap">Homebrew</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Homebrew tap for my tools. For now it ships only throne-sentinel (brew install websanya/tap/throne-sentinel).</p>
+          </div>
+          <div class="slab-actions"><a class="round round-primary" href="https://github.com/websanya/homebrew-tap" aria-label="homebrew-tap: GitHub repo" title="GitHub repo"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="assets/cards/homebrew-tap.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="assets/cards/homebrew-tap-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
-        </div>
-      </section>
-      <section class="project-group" id="group-ai-bots" aria-labelledby="group-ai-bots-title">
-        <h2 id="group-ai-bots-title" class="group-title">AI agents and bots <span class="group-count" aria-hidden="true">3</span><span class="visually-hidden"> 3 projects</span></h2>
-        <div class="project-grid">
-        <article class="card">
-          <h3>drawio-diagrams</h3>
-          <a class="card-media" href="https://websanya.github.io/drawio-diagrams/" tabindex="-1" aria-hidden="true">
-            <img src="assets/cards/drawio-diagrams-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="light"><img src="assets/cards/drawio-diagrams-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="dark">
-          </a>
-          <ul class="card-meta">
-            <li><span class="pill pill-jade">Agent Skill</span></li>
-            <li><span class="pill">draw.io</span></li>
-            <li><span class="pill">Python</span></li>
-            <li><span class="pill">MIT</span></li>
-          </ul>
-          <p>Agent skill for building editable .drawio diagrams: architecture, DFD, UML sequence, workflow, and slide decks. Non-crossing orthogonal routing, native Electron XML, --export-only edit preservation, and a fix for the macOS Launch Services crash. Included in Agentic Awesome Skills.</p>
-          <ul class="card-links">
-            <li><a href="https://websanya.github.io/drawio-diagrams/">Landing &amp; docs<span class="visually-hidden">: drawio-diagrams</span></a></li>
-            <li><a href="https://github.com/websanya/drawio-diagrams">GitHub repo<span class="visually-hidden">: drawio-diagrams</span></a></li>
-            <li><a href="https://websanya.github.io/drawio-diagrams/llms.txt">llms.txt<span class="visually-hidden">: drawio-diagrams</span></a></li>
-          </ul>
+      </div>
+    </section>
+    <section class="group" id="group-ai-bots" aria-labelledby="group-ai-bots-title">
+      <div class="group-head">
+        <svg class="group-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M72,104a16,16,0,1,1,16,16A16,16,0,0,1,72,104Zm96,16a16,16,0,1,0-16-16A16,16,0,0,0,168,120Zm68-40V192a36,36,0,0,1-36,36H56a36,36,0,0,1-36-36V80A36,36,0,0,1,56,44h60V16a12,12,0,0,1,24,0V44h60A36,36,0,0,1,236,80Zm-24,0a12,12,0,0,0-12-12H56A12,12,0,0,0,44,80V192a12,12,0,0,0,12,12H200a12,12,0,0,0,12-12Zm-12,82a30,30,0,0,1-30,30H86a30,30,0,0,1,0-60h84A30,30,0,0,1,200,162Zm-80-6v12h16V156ZM86,168H96V156H86a6,6,0,0,0,0,12Zm90-6a6,6,0,0,0-6-6H160v12h10A6,6,0,0,0,176,162Z"/></svg>
+        <h2 id="group-ai-bots-title">AI agents and bots</h2>
+        <span class="group-count">3 projects</span>
+      </div>
+      <div class="mosaic">
+        <article class="slab slab-drawio-diagrams span-4">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M248.49,71.51l-32-32a12,12,0,0,0-17,17L211,68h-3c-52,0-64.8,30.71-75.08,55.38-8.82,21.17-15.45,37.05-42.75,40.09a44,44,0,1,0,.28,24.08c43.34-3.87,55.07-32,64.63-54.93C164.9,109,172,92,208,92h3l-11.52,11.51a12,12,0,0,0,17,17l32-32A12,12,0,0,0,248.49,71.51ZM48,196a20,20,0,1,1,20-20A20,20,0,0,1,48,196Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">drawio-diagrams</span></h3>
+            <p class="slab-tags"><span class="nowrap">Agent Skill</span> · <span class="nowrap">draw.io</span> · <span class="nowrap">Python</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Agent skill for building editable .drawio diagrams: architecture, DFD, UML sequence, workflow, and slide decks. Non-crossing orthogonal routing, native Electron XML, --export-only edit preservation, and a fix for the macOS Launch Services crash. Included in Agentic Awesome Skills.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/drawio-diagrams" aria-label="drawio-diagrams: GitHub repo" title="GitHub repo"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/drawio-diagrams/" aria-label="drawio-diagrams: Landing &amp; docs" title="Landing &amp; docs"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="assets/cards/drawio-diagrams-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="assets/cards/drawio-diagrams-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
-        <article class="card">
-          <h3>slovobot-pro</h3>
-          <a class="card-media" href="https://websanya.github.io/slovobot-pro/" tabindex="-1" aria-hidden="true">
-            <img src="assets/cards/slovobot-pro-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="light"><img src="assets/cards/slovobot-pro.webp" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="dark">
-          </a>
-          <ul class="card-meta">
-            <li><span class="pill pill-jade">Rust</span></li>
-            <li><span class="pill">PostgreSQL 19</span></li>
-            <li><span class="pill">Telegram bot</span></li>
-            <li><span class="pill">MIT</span></li>
-          </ul>
-          <p>Telegram group bot written in Rust on PostgreSQL 19. 45 commands across seven modules covering analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls.</p>
-          <ul class="card-links">
-            <li><a href="https://websanya.github.io/slovobot-pro/">Landing &amp; docs<span class="visually-hidden">: slovobot-pro</span></a></li>
-            <li><a href="https://github.com/websanya/slovobot-pro">GitHub repo<span class="visually-hidden">: slovobot-pro</span></a></li>
-            <li><a href="https://websanya.github.io/slovobot-pro/llms.txt">llms.txt<span class="visually-hidden">: slovobot-pro</span></a></li>
-          </ul>
+        <article class="slab slab-slovobot-pro span-4">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M84,100A12,12,0,0,1,96,88h64a12,12,0,0,1,0,24H96A12,12,0,0,1,84,100Zm12,52h64a12,12,0,0,0,0-24H96a12,12,0,0,0,0,24ZM236,56V184a20,20,0,0,1-20,20H157.89l-12.52,21.92a20,20,0,0,1-34.74,0L98.11,204H40a20,20,0,0,1-20-20V56A20,20,0,0,1,40,36H216A20,20,0,0,1,236,56Zm-24,4H44V180h61.07a12,12,0,0,1,10.42,6.05L128,207.94l12.51-21.89A12,12,0,0,1,150.93,180H212Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">slovobot-pro</span></h3>
+            <p class="slab-tags"><span class="nowrap">Rust</span> · <span class="nowrap">PostgreSQL 19</span> · <span class="nowrap">Telegram bot</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Telegram group bot written in Rust on PostgreSQL 19. 45 commands across seven modules covering analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/slovobot-pro" aria-label="slovobot-pro: GitHub repo" title="GitHub repo"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/slovobot-pro/" aria-label="slovobot-pro: Landing &amp; docs" title="Landing &amp; docs"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="assets/cards/slovobot-pro-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="assets/cards/slovobot-pro.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
-        <article class="card">
-          <h3>Ironscribe</h3>
-          <a class="card-media" href="https://websanya.github.io/ironscribe/" tabindex="-1" aria-hidden="true">
-            <img src="assets/cards/ironscribe.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-          </a>
-          <ul class="card-meta">
-            <li><span class="pill pill-jade">Rust</span></li>
-            <li><span class="pill">D&amp;D 5e</span></li>
-            <li><span class="pill">Telegram bot</span></li>
-            <li><span class="pill">MIT / Apache-2.0</span></li>
-          </ul>
-          <p>Self-hosted AI Dungeon Master bot in Rust for async D&amp;D 5e games in Telegram chats. Deterministic CSPRNG dice, clear turn windows with /pause and /resume, SQLite or PostgreSQL 19 storage, Foundry and D&amp;D Beyond JSON import, and 2D PNG battlemaps.</p>
-          <ul class="card-links">
-            <li><a href="https://websanya.github.io/ironscribe/">Landing &amp; docs<span class="visually-hidden">: Ironscribe</span></a></li>
-            <li><a href="https://github.com/websanya/ironscribe">GitHub repo<span class="visually-hidden">: Ironscribe</span></a></li>
-            <li><a href="https://websanya.github.io/ironscribe/llms.txt">llms.txt<span class="visually-hidden">: Ironscribe</span></a></li>
-          </ul>
+        <article class="slab slab-ironscribe span-4">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M92,92a12,12,0,0,1,12-12h60a12,12,0,0,1,0,24H104A12,12,0,0,1,92,92Zm12,52h60a12,12,0,0,0,0-24H104a12,12,0,0,0,0,24Zm132,48a36,36,0,0,1-36,36H88a36,36,0,0,1-36-36V64a12,12,0,0,0-24,0c0,3.73,3.35,6.51,3.38,6.54l-.18-.14h0A12,12,0,1,1,16.81,89.59h0C15.49,88.62,4,79.55,4,64A36,36,0,0,1,40,28H176a36,36,0,0,1,36,36V164h4a12,12,0,0,1,7.2,2.4C224.51,167.38,236,176.45,236,192ZM92.62,172.2A12,12,0,0,1,104,164h84V64a12,12,0,0,0-12-12H73.94A35.88,35.88,0,0,1,76,64V192a12,12,0,0,0,24,0c0-3.58-3.17-6.38-3.2-6.4A12,12,0,0,1,92.62,172.2ZM212,192a7.69,7.69,0,0,0-1.24-4h-87a30.32,30.32,0,0,1,.26,4,35.84,35.84,0,0,1-2.06,12H200A12,12,0,0,0,212,192Z"/></svg>
+          <div class="slab-text">
+            <h3>Ironscribe</h3>
+            <p class="slab-tags"><span class="nowrap">Rust</span> · <span class="nowrap">D&amp;D 5e</span> · <span class="nowrap">Telegram bot</span> · <span class="nowrap">MIT / Apache-2.0</span></p>
+            <p class="slab-desc">Self-hosted AI Dungeon Master bot in Rust for async D&amp;D 5e games in Telegram chats. Deterministic CSPRNG dice, clear turn windows with /pause and /resume, SQLite or PostgreSQL 19 storage, Foundry and D&amp;D Beyond JSON import, and 2D PNG battlemaps.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/ironscribe" aria-label="Ironscribe: GitHub repo" title="GitHub repo"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/ironscribe/" aria-label="Ironscribe: Landing &amp; docs" title="Landing &amp; docs"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" src="assets/cards/ironscribe.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
-        </div>
-      </section>
-
-      <section class="meta-panel" aria-labelledby="index-heading">
-        <h2 id="index-heading" class="section-title">Machine-readable endpoints</h2>
-        <ul class="meta-list">
-          <li><a href="llms.txt">Root llms.txt</a> (structured directory of projects and canonical links for AI tools).</li>
-          <li><a href="sitemap.xml">Sitemap index</a> (aggregated XML sitemap covering the hub and all 6 project sites).</li>
-          <li><a href="index.md">Markdown mirror (EN)</a> (plain Markdown copy of this page).</li>
-          <li><a href="https://websanya.ru/llms.txt">Author llms.txt</a> (primary identity, consulting, and writing index on websanya.ru).</li>
-        </ul>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>Alexander Goncharov (websanya). Static HTML, self-hosted fonts, zero trackers.</span>
+    <div class="footer-slab">
+      <span class="brand">websanya</span>
       <nav class="footer-links" aria-label="Links">
-        <a href="https://websanya.ru/">websanya.ru</a>
-        <a href="https://github.com/websanya">GitHub</a>
-        <a href="https://t.me/websanya">Telegram</a>
-        <a href="llms.txt">llms.txt</a>
+        <a href="https://github.com/websanya"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
+        <a href="https://t.me/websanya"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg><span>Telegram</span></a>
+        <a href="https://websanya.ru/"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,187a113.4,113.4,0,0,1-20.39-35h40.82a116.94,116.94,0,0,1-10,20.77A108.61,108.61,0,0,1,128,207Zm-26.49-59a135.42,135.42,0,0,1,0-40h53a135.42,135.42,0,0,1,0,40ZM44,128a83.49,83.49,0,0,1,2.43-20H77.25a160.63,160.63,0,0,0,0,40H46.43A83.49,83.49,0,0,1,44,128Zm84-79a113.4,113.4,0,0,1,20.39,35H107.59a116.94,116.94,0,0,1,10-20.77A108.61,108.61,0,0,1,128,49Zm50.73,59h30.82a83.52,83.52,0,0,1,0,40H178.75a160.63,160.63,0,0,0,0-40Zm20.77-24H173.71a140.82,140.82,0,0,0-15.5-34.36A84.51,84.51,0,0,1,199.52,84ZM97.79,49.64A140.82,140.82,0,0,0,82.29,84H56.48A84.51,84.51,0,0,1,97.79,49.64ZM56.48,172H82.29a140.82,140.82,0,0,0,15.5,34.36A84.51,84.51,0,0,1,56.48,172Zm101.73,34.36A140.82,140.82,0,0,0,173.71,172h25.81A84.51,84.51,0,0,1,158.21,206.36Z"/></svg><span>websanya.ru</span></a>
       </nav>
+      <p>Alexander Goncharov (websanya). Static HTML, self-hosted fonts, zero trackers.</p>
     </div>
+    <p class="machine-links">Machine-readable endpoints: <a href="llms.txt" title="structured directory of projects and canonical links for AI tools">Root llms.txt</a> · <a href="sitemap.xml" title="aggregated XML sitemap covering the hub and all 6 project sites">Sitemap index</a> · <a href="index.md" title="plain Markdown copy of this page">Markdown mirror (EN)</a> · <a href="https://websanya.ru/llms.txt" title="primary identity, consulting, and writing index on websanya.ru">Author llms.txt</a></p>
   </footer>
 
   <script src="app.js" defer></script>

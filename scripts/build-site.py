@@ -54,14 +54,24 @@ LLMS_QUOTE = (
 )
 
 GROUPS = [
-    {"slug": "muos", "name_en": "muOS handhelds", "name_ru": "Консоли на muOS"},
-    {"slug": "macos-system", "name_en": "macOS and system tools", "name_ru": "macOS и системные утилиты"},
-    {"slug": "ai-bots", "name_en": "AI agents and bots", "name_ru": "ИИ-агенты и боты"},
+    {"slug": "muos", "icon": "game-controller", "name_en": "muOS handhelds", "name_ru": "Консоли на muOS", "nav_en": "muOS", "nav_ru": "muOS"},
+    {"slug": "macos-system", "icon": "laptop", "name_en": "macOS and system tools", "name_ru": "macOS и системные утилиты", "nav_en": "macOS & system", "nav_ru": "macOS"},
+    {"slug": "ai-bots", "icon": "robot", "name_en": "AI agents and bots", "name_ru": "ИИ-агенты и боты", "nav_en": "AI & bots", "nav_ru": "ИИ и боты"},
 ]
+
+ICON_DIR = Path(__file__).resolve().parent / "icons"
+
+
+def icon(name: str, cls: str = "icon") -> str:
+    """Inline SVG from scripts/icons (Phosphor bold weight, plus GitHub and Telegram brand marks)."""
+    svg = (ICON_DIR / f"{name}.svg").read_text().strip()
+    return svg.replace("<svg ", f'<svg class="{cls}" aria-hidden="true" ', 1)
 
 PROJECTS = [
     {
         "slug": "muos-neoretro",
+        "icon": "palette",
+        "span": 7,
         "group": "muos",
         "name_en": "NeoRetro for muOS",
         "name_ru": "NeoRetro для muOS",
@@ -86,6 +96,8 @@ PROJECTS = [
     },
     {
         "slug": "muos-observer",
+        "icon": "chart-bar",
+        "span": 5,
         "group": "muos",
         "name_en": "muos-observer",
         "name_ru": "muos-observer",
@@ -110,6 +122,8 @@ PROJECTS = [
     },
     {
         "slug": "muos-theme-lint",
+        "icon": "seal-check",
+        "span": 5,
         "group": "muos",
         "name_en": "muos-theme-lint",
         "name_ru": "muos-theme-lint",
@@ -131,6 +145,8 @@ PROJECTS = [
     },
     {
         "slug": "muos-device-lab",
+        "icon": "flask",
+        "span": 7,
         "group": "muos",
         "name_en": "muos-device-lab",
         "name_ru": "muos-device-lab",
@@ -153,6 +169,8 @@ PROJECTS = [
     },
     {
         "slug": "throne-sentinel",
+        "icon": "castle-turret",
+        "span": 8,
         "group": "macos-system",
         "name_en": "throne-sentinel",
         "name_ru": "throne-sentinel",
@@ -176,6 +194,8 @@ PROJECTS = [
     },
     {
         "slug": "homebrew-tap",
+        "icon": "beer-stein",
+        "span": 4,
         "group": "macos-system",
         "name_en": "homebrew-tap",
         "name_ru": "homebrew-tap",
@@ -197,6 +217,8 @@ PROJECTS = [
     },
     {
         "slug": "drawio-diagrams",
+        "icon": "flow-arrow",
+        "span": 4,
         "group": "ai-bots",
         "name_en": "drawio-diagrams",
         "name_ru": "drawio-diagrams",
@@ -223,6 +245,8 @@ PROJECTS = [
     },
     {
         "slug": "slovobot-pro",
+        "icon": "chat-centered-text",
+        "span": 4,
         "group": "ai-bots",
         "name_en": "slovobot-pro",
         "name_ru": "slovobot-pro",
@@ -247,6 +271,8 @@ PROJECTS = [
     },
     {
         "slug": "ironscribe",
+        "icon": "scroll",
+        "span": 4,
         "group": "ai-bots",
         "name_en": "Ironscribe",
         "name_ru": "Ironscribe",
@@ -282,15 +308,14 @@ COPY = {
         ),
         "og_alt": "websanya Open Source hub with muOS themes and telemetry, a Rust macOS PF guard, a Telegram bot, and Agent Skills",
         "skip": "Skip to main content",
-        "eyebrow": "Alexander Goncharov / websanya",
-        "h1": "Open-source projects by websanya",
+        "h1": ("Open-source projects", "by websanya"),
         "lead": (
-            "Small self-contained tools built for my own handhelds, homelab, and engineering workflows. "
-            "Everything below is open source on GitHub with no cloud accounts or tracking."
+            "Self-contained tools built for handhelds, macOS, and self-hosted chats. "
+            "Open source on GitHub, with no accounts or tracking."
         ),
         "cta_site": "websanya.ru",
         "cta_github": "GitHub profile",
-        "group_nav_label": "Project groups",
+        "group_nav_label": "Primary navigation",
         "aria_language": "Language",
         "aria_theme": "Theme",
         "aria_footer": "Links",
@@ -308,11 +333,6 @@ COPY = {
         "theme_system": "Auto",
         "theme_light": "Light",
         "theme_dark": "Dark",
-        "reel_caption": "8 projects in 16s",
-        "reel_pause": "Pause",
-        "reel_play": "Play",
-        "video_name": "websanya Open Source project reel",
-        "video_desc": "16-second overview of all eight active open-source projects by Alexander Goncharov across muOS handhelds, macOS tools, AI agents, and Telegram bots.",
         "footer_copy": "Alexander Goncharov (websanya). Static HTML, self-hosted fonts, zero trackers.",
     },
     "ru": {
@@ -323,16 +343,14 @@ COPY = {
         ),
         "og_alt": "Каталог открытых проектов websanya с темами и телеметрией для muOS, Rust-стражем PF, Telegram-ботом и навыками для ИИ-агентов",
         "skip": "Перейти к основному содержимому",
-        "eyebrow": "Александр Гончаров / websanya",
-        "h1": "Открытые проекты websanya",
+        "h1": ("Открытые проекты", "websanya"),
         "lead": (
-            "Небольшие самодостаточные инструменты, которые я делаю для своих портативных консолей, "
-            "домашнего сервера и рабочих задач. Все исходники открыты на GitHub, без облачных аккаунтов "
-            "и трекеров."
+            "Самодостаточные инструменты для портативных консолей, macOS и своих серверов. "
+            "Открытый код на GitHub, без аккаунтов и трекеров."
         ),
         "cta_site": "websanya.ru",
         "cta_github": "Профиль GitHub",
-        "group_nav_label": "Группы проектов",
+        "group_nav_label": "Основная навигация",
         "aria_language": "Язык",
         "aria_theme": "Тема",
         "aria_footer": "Ссылки",
@@ -350,11 +368,6 @@ COPY = {
         "theme_system": "Авто",
         "theme_light": "Светлая",
         "theme_dark": "Темная",
-        "reel_caption": "8 проектов за 16 с",
-        "reel_pause": "Пауза",
-        "reel_play": "Смотреть",
-        "video_name": "Обзор открытых проектов websanya",
-        "video_desc": "16-секундный обзор восьми активных открытых проектов Александра Гончарова для консолей на muOS, macOS, ИИ-агентов и Telegram.",
         "footer_copy": "Александр Гончаров (websanya). Статический HTML, локальные шрифты, без трекеров.",
     },
 }
@@ -440,18 +453,6 @@ def build_json_ld(lang: str) -> str:
                     "itemListElement": item_list,
                 },
             },
-            {
-                "@type": "VideoObject",
-                "@id": f"{page_url}#showcase-video",
-                "name": plain_ascii_spaces(c["video_name"]),
-                "description": plain_ascii_spaces(c["video_desc"]),
-                "thumbnailUrl": f"{ORIGIN}assets/hero-showcase.webp",
-                "contentUrl": f"{ORIGIN}assets/hero-showcase.mp4",
-                "uploadDate": LASTMOD,
-                "duration": "PT16S",
-                "inLanguage": "ru" if is_ru else "en",
-                "author": {"@id": PERSON_ID},
-            },
         ],
     }
     return json.dumps(graph, ensure_ascii=False, indent=2).replace("</", "<\\/")
@@ -473,90 +474,82 @@ def build_html(lang: str) -> str:
 
     rel_me_tags = "\n".join(f'  <link rel="me" href="{u}">' for u in REL_ME_PROFILES)
     lang_nav = (
-        '<a class="seg-btn" href="../" hreflang="en" lang="en">EN</a>\n'
-        '          <a class="seg-btn" href="./" aria-current="page">RU</a>'
+        '<a href="../" hreflang="en" lang="en">EN</a>\n          <a href="./" aria-current="page">RU</a>'
         if is_ru
-        else '<a class="seg-btn" href="./" aria-current="page">EN</a>\n'
-        '          <a class="seg-btn" href="ru/" hreflang="ru" lang="ru">RU</a>'
+        else '<a href="./" aria-current="page">EN</a>\n          <a href="ru/" hreflang="ru" lang="ru">RU</a>'
     )
+    nav_html = "\n".join(
+        f'      <a href="#group-{g["slug"]}">{icon(g["icon"])}<span>{e(g["nav_ru"] if is_ru else g["nav_en"])}</span></a>'
+        for g in GROUPS
+    ) + f'\n      <a href="https://websanya.ru/">{icon("globe")}<span>{e(c["cta_site"])}</span></a>'
+    theme_html = "\n".join(
+        f'        <button type="button" data-theme-btn="{key}" aria-pressed="{"true" if key == "dark" else "false"}" '
+        f'aria-label="{e(c["theme_" + key])}" title="{e(c["theme_" + key])}">{icon(name)}</button>'
+        for key, name in [("system", "circle-half"), ("light", "sun"), ("dark", "moon")]
+    )
+    h1_html = " ".join(f"<span>{e(line)}</span>" for line in c["h1"])
 
-    group_nav_html = "\n".join(
-        f'        <a class="group-pill" href="#group-{g["slug"]}">'
-        f'{e(g["name_ru"] if is_ru else g["name_en"])}</a>'
+    def render_slab(proj: dict) -> str:
+        p_name = proj["name_ru"] if is_ru else proj["name_en"]
+        p_desc = proj["desc_ru"] if is_ru else proj["desc_en"]
+        p_url = proj["url_ru"] if is_ru else proj["url_en"]
+        tags = proj.get("tags_ru") if is_ru and proj.get("tags_ru") else proj["tags"]
+        # Keep hyphenated names like "muos-theme-lint" on one line in the condensed display face.
+        name_html = " ".join(f'<span class="nowrap">{e(w)}</span>' if "-" in w else e(w) for w in p_name.split(" "))
+
+        # The primary link (the site, or the repo when there is no site) covers the whole slab.
+        repo_cls = "round" if p_url != proj["repo"] else "round round-primary"
+        actions = (
+            f'<a class="{repo_cls}" href="{e(proj["repo"])}" aria-label="{e(p_name)}: {e(c["link_repo"])}" '
+            f'title="{e(c["link_repo"])}">{icon("github")}</a>'
+        )
+        if p_url != proj["repo"]:
+            actions += (
+                f'<a class="round round-primary" href="{e(p_url)}" aria-label="{e(p_name)}: {e(c["link_landing"])}" '
+                f'title="{e(c["link_landing"])}">{icon("arrow-up-right")}</a>'
+            )
+
+        light_image, dark_image = CARD_IMAGES[proj["slug"]]
+        shot = '<img class="slab-shot"{theme} src="{prefix}assets/cards/{src}" alt="" width="960" height="540" loading="lazy" decoding="async">'
+        if light_image == dark_image:
+            shots = shot.format(theme="", prefix=prefix, src=e(light_image))
+        else:
+            shots = shot.format(theme=' data-card-theme="light"', prefix=prefix, src=e(light_image)) + shot.format(
+                theme=' data-card-theme="dark"', prefix=prefix, src=e(dark_image)
+            )
+
+        wide = " slab-wide" if proj["span"] >= 7 else ""
+        return f"""        <article class="slab slab-{proj["slug"]} span-{proj["span"]}{wide}">
+          {icon(proj["icon"], "slab-icon")}
+          <div class="slab-text">
+            <h3>{name_html}</h3>
+            <p class="slab-tags">{" · ".join(f'<span class="nowrap">{e(t)}</span>' for t in tags)}</p>
+            <p class="slab-desc">{e(p_desc)}</p>
+          </div>
+          <div class="slab-actions">{actions}</div>
+          <div class="slab-stage">{shots}</div>
+        </article>"""
+
+    groups_html = "\n".join(
+        f"""    <section class="group" id="group-{g["slug"]}" aria-labelledby="group-{g["slug"]}-title">
+      <div class="group-head">
+        {icon(g["icon"], "group-icon")}
+        <h2 id="group-{g["slug"]}-title">{e(g["name_ru"] if is_ru else g["name_en"])}</h2>
+        <span class="group-count">{len(projects_in_group(g["slug"]))} {e(c["group_projects"])}</span>
+      </div>
+      <div class="mosaic">
+{chr(10).join(render_slab(p) for p in projects_in_group(g["slug"]))}
+      </div>
+    </section>"""
         for g in GROUPS
     )
-
-    groups_html = []
-    for g in GROUPS:
-        gname = g["name_ru"] if is_ru else g["name_en"]
-        cards = []
-        for proj in projects_in_group(g["slug"]):
-            p_name = proj["name_ru"] if is_ru else proj["name_en"]
-            p_desc = proj["desc_ru"] if is_ru else proj["desc_en"]
-            p_url = proj["url_ru"] if is_ru else proj["url_en"]
-            tags = proj.get("tags_ru") if is_ru and proj.get("tags_ru") else proj["tags"]
-            pills = "\n".join(
-                f'            <li><span class="pill{" pill-jade" if i == 0 else ""}">{e(tag)}</span></li>'
-                for i, tag in enumerate(tags)
-            )
-            links = []
-            if p_url != proj["repo"]:
-                links.append(
-                    f'<li><a href="{e(p_url)}">{e(c["link_landing"])}'
-                    f'<span class="visually-hidden">: {e(p_name)}</span></a></li>'
-                )
-            links.append(
-                f'<li><a href="{e(proj["repo"])}">{e(c["link_repo"])}'
-                f'<span class="visually-hidden">: {e(p_name)}</span></a></li>'
-            )
-            if proj["llms_txt"]:
-                links.append(
-                    f'<li><a href="{e(proj["llms_txt"])}">{e(c["link_llms"])}'
-                    f'<span class="visually-hidden">: {e(p_name)}</span></a></li>'
-                )
-            links_html = "\n".join(f"            {ln}" for ln in links)
-
-            light_image, dark_image = CARD_IMAGES[proj["slug"]]
-            images = f'<img src="{prefix}assets/cards/{light_image}" alt="" width="960" height="540" loading="lazy" decoding="async"'
-            if light_image == dark_image:
-                images += ">"
-            else:
-                images += f' data-card-theme="light"><img src="{prefix}assets/cards/{dark_image}" alt="" width="960" height="540" loading="lazy" decoding="async" data-card-theme="dark">'
-
-            cards.append(
-                f"""        <article class="card">
-          <h3>{e(p_name)}</h3>
-          <a class="card-media" href="{e(p_url)}" tabindex="-1" aria-hidden="true">
-            {images}
-          </a>
-          <ul class="card-meta">
-{pills}
-          </ul>
-          <p>{e(p_desc)}</p>
-          <ul class="card-links">
-{links_html}
-          </ul>
-        </article>"""
-            )
-
-        count_label = f"{len(cards)} {c['group_projects']}"
-        groups_html.append(
-            f"""      <section class="project-group" id="group-{g["slug"]}" aria-labelledby="group-{g["slug"]}-title">
-        <h2 id="group-{g["slug"]}-title" class="group-title">{e(gname)} <span class="group-count" aria-hidden="true">{len(cards)}</span><span class="visually-hidden"> {count_label}</span></h2>
-        <div class="project-grid">
-{chr(10).join(cards)}
-        </div>
-      </section>"""
-        )
-
-    index_items_html = "\n".join(
-        f'          <li><a href="{e(href)}">{e(label)}</a> ({e(note)}).</li>'
-        for label, href, note in c["index_items"]
+    machine_links = " · ".join(
+        f'<a href="{e(href)}" title="{e(note)}">{e(label)}</a>' for label, href, note in c["index_items"]
     )
     json_ld = build_json_ld(lang)
 
     return f"""<!DOCTYPE html>
-<html lang="{lang}" data-asset-base="{prefix}">
+<html lang="{lang}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -569,7 +562,7 @@ def build_html(lang: str) -> str:
   <title>{e(title_clean)}</title>
   <meta name="description" content="{e(desc_clean)}">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f4ede0" id="meta-theme-color">
+  <meta name="theme-color" content="#0d0d0f" id="meta-theme-color">
 
   <link rel="canonical" href="{page_url}">
   <link rel="alternate" hreflang="en" href="{ORIGIN}">
@@ -596,7 +589,6 @@ def build_html(lang: str) -> str:
   <meta name="twitter:image" content="{og_img}">
   <meta name="twitter:image:alt" content="{e(og_alt_clean)}">
 
-  <link rel="preload" as="image" href="{prefix}assets/hero-showcase.webp" fetchpriority="high">
   <link rel="icon" href="{prefix}favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" sizes="48x48" href="{prefix}favicon-48x48.png">
   <link rel="icon" type="image/svg+xml" href="{prefix}favicon.svg" sizes="any">
@@ -614,74 +606,44 @@ def build_html(lang: str) -> str:
   <a class="skip-link" href="#main-content">{e(c["skip"])}</a>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="./">
-        <img src="{prefix}favicon.svg" alt="" width="24" height="24">
-        <span>websanya.github.io</span>
-      </a>
-      <div class="controls">
-        <nav class="segmented" aria-label="{e(c["aria_language"])}">
+    <a class="brand" href="./">websanya</a>
+    <nav class="site-nav" aria-label="{e(c["group_nav_label"])}">
+{nav_html}
+    </nav>
+    <div class="controls">
+      <nav class="segmented" aria-label="{e(c["aria_language"])}">
           {lang_nav}
-        </nav>
-        <div class="segmented" role="group" aria-label="{e(c["aria_theme"])}">
-          <button type="button" class="seg-btn" data-theme-btn="system" aria-pressed="true">{e(c["theme_system"])}</button>
-          <button type="button" class="seg-btn" data-theme-btn="light" aria-pressed="false">{e(c["theme_light"])}</button>
-          <button type="button" class="seg-btn" data-theme-btn="dark" aria-pressed="false">{e(c["theme_dark"])}</button>
-        </div>
+      </nav>
+      <div class="segmented" role="group" aria-label="{e(c["aria_theme"])}">
+{theme_html}
       </div>
+      <a class="btn" href="https://github.com/websanya">{icon("github")}<span>{e(c["cta_github"])}</span></a>
     </div>
   </header>
 
-  <main id="main-content">
-    <div class="container">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">{e(c["eyebrow"])}</p>
-          <h1 id="hero-title">{e(c["h1"])}</h1>
-          <p class="lead">{e(c["lead"])}</p>
-          <div class="hero-links">
-            <a class="btn btn-primary" href="https://websanya.ru/">{e(c["cta_site"])}</a>
-            <a class="btn" href="https://github.com/websanya">{e(c["cta_github"])}</a>
-          </div>
-        </div>
-        <figure class="hero-reel">
-          <img class="reel-poster" data-reel-poster="light" src="{prefix}assets/hero-showcase.webp" alt="" width="960" height="608">
-          <img class="reel-poster" data-reel-poster="dark" src="{prefix}assets/hero-showcase-dark.webp" alt="" width="960" height="608">
-          <video class="reel-video" muted loop playsinline preload="none" width="960" height="608" poster="{prefix}assets/hero-showcase.webp" data-poster-light="{prefix}assets/hero-showcase.webp" data-poster-dark="{prefix}assets/hero-showcase-dark.webp" data-video-light="{prefix}assets/hero-showcase.mp4" data-video-dark="{prefix}assets/hero-showcase-dark.mp4" data-hero-video>
-            <source src="{prefix}assets/hero-showcase.mp4" type="video/mp4">
-          </video>
-          <figcaption class="reel-bar">
-            <span class="reel-caption">{e(c["reel_caption"])}</span>
-            <button type="button" class="reel-toggle" hidden data-reel-toggle data-label-pause="{e(c["reel_pause"])}" data-label-play="{e(c["reel_play"])}">{e(c["reel_pause"])}</button>
-          </figcaption>
-        </figure>
-      </section>
+  <main id="main-content" class="page">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">{h1_html}</h1>
+      <div class="hero-aside">
+        <p>{e(c["lead"])}</p>
+        <a class="btn btn-big" href="https://github.com/websanya">{icon("github")}<span>{e(c["cta_github"])}</span>{icon("arrow-up-right")}</a>
+      </div>
+    </section>
 
-      <nav class="group-nav" aria-label="{e(c["group_nav_label"])}">
-{group_nav_html}
-      </nav>
-
-{chr(10).join(groups_html)}
-
-      <section class="meta-panel" aria-labelledby="index-heading">
-        <h2 id="index-heading" class="section-title">{e(c["section_index"])}</h2>
-        <ul class="meta-list">
-{index_items_html}
-        </ul>
-      </section>
-    </div>
+{groups_html}
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>{e(c["footer_copy"])}</span>
+    <div class="footer-slab">
+      <span class="brand">websanya</span>
       <nav class="footer-links" aria-label="{e(c["aria_footer"])}">
-        <a href="https://websanya.ru/">websanya.ru</a>
-        <a href="https://github.com/websanya">GitHub</a>
-        <a href="https://t.me/websanya">Telegram</a>
-        <a href="{prefix}llms.txt">llms.txt</a>
+        <a href="https://github.com/websanya">{icon("github")}<span>GitHub</span></a>
+        <a href="https://t.me/websanya">{icon("telegram")}<span>Telegram</span></a>
+        <a href="https://websanya.ru/">{icon("globe")}<span>websanya.ru</span></a>
       </nav>
+      <p>{e(c["footer_copy"])}</p>
     </div>
+    <p class="machine-links">{e(c["section_index"])}: {machine_links}</p>
   </footer>
 
   <script src="{prefix}app.js" defer></script>
@@ -692,7 +654,7 @@ def build_html(lang: str) -> str:
 
 def build_404_html() -> str:
     project_links = "\n".join(
-        f'          <li><a class="btn" href="{e(proj["url_en"])}">{e(proj["name_en"])}</a></li>'
+        f"""        <li><a class="slab-mini slab-{proj["slug"]}" href="{e(proj["url_en"])}">{icon(proj["icon"], "slab-icon")}<span>{e(proj["name_en"])}</span>{icon("arrow-up-right")}</a></li>"""
         for proj in PROJECTS
         if proj["url_en"] != proj["repo"]
     )
@@ -707,7 +669,7 @@ def build_404_html() -> str:
   <title>404 | websanya Open Source</title>
   <meta name="description" content="404 page of websanya.github.io. Try the open-source hub or one of the project pages.">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f4ede0" id="meta-theme-color">
+  <meta name="theme-color" content="#0d0d0f" id="meta-theme-color">
 
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
@@ -721,38 +683,36 @@ def build_404_html() -> str:
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="/">
-        <img src="/favicon.svg" alt="" width="24" height="24">
-        <span>websanya.github.io</span>
-      </a>
-    </div>
+    <a class="brand" href="/">websanya</a>
+    <nav class="site-nav" aria-label="Language">
+      <a href="/">{icon("globe")}<span>English hub</span></a>
+      <a href="/ru/" lang="ru">{icon("globe")}<span>Русский каталог</span></a>
+    </nav>
   </header>
 
-  <main id="main-content">
-    <div class="container">
-      <section class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">HTTP 404</p>
-        <h1 id="hero-title">Page not found</h1>
-        <p class="lead">The requested URL does not exist on websanya.github.io. Try one of these.</p>
-        <nav aria-label="Projects">
-          <ul class="hero-links">
-            <li><a class="btn btn-primary" href="/">Open-source hub (EN)</a></li>
-            <li><a class="btn" href="/ru/" lang="ru">Каталог проектов (RU)</a></li>
+  <main id="main-content" class="page">
+    <section class="hero hero-stacked" aria-labelledby="hero-title">
+      <h1 id="hero-title"><span>Page not found</span></h1>
+      <div class="hero-aside">
+        <p>This address does not exist on websanya.github.io. Return to the hub or pick a project below.</p>
+        <a class="btn btn-big" href="/"><span>Open-source hub</span>{icon("arrow-up-right")}</a>
+      </div>
+    </section>
+    <nav aria-label="Projects">
+      <ul class="mini-grid">
 {project_links}
-          </ul>
-        </nav>
-      </section>
-    </div>
+      </ul>
+    </nav>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>Alexander Goncharov (websanya)</span>
+    <div class="footer-slab">
+      <span class="brand">websanya</span>
       <nav class="footer-links" aria-label="Links">
-        <a href="https://websanya.ru/">websanya.ru</a>
-        <a href="https://github.com/websanya">GitHub</a>
+        <a href="https://github.com/websanya">{icon("github")}<span>GitHub</span></a>
+        <a href="https://websanya.ru/">{icon("globe")}<span>websanya.ru</span></a>
       </nav>
+      <p>Alexander Goncharov (websanya)</p>
     </div>
   </footer>
 </body>
@@ -889,7 +849,7 @@ def build_markdown_mirror(lang: str) -> str:
         author_line = "- Author Alexander Goncharov (`websanya`), site [websanya.ru](https://websanya.ru/)"
 
     lines = [
-        f"# {plain_ascii_spaces(c['h1'])}",
+        f"# {plain_ascii_spaces(' '.join(c['h1']))}",
         "",
         f"> {plain_ascii_spaces(c['lead'])}",
         "",
@@ -929,8 +889,8 @@ def build_manifest() -> str:
         "scope": "/",
         "start_url": "/",
         "display": "browser",
-        "background_color": "#f4ede0",
-        "theme_color": "#f4ede0",
+        "background_color": "#0d0d0f",
+        "theme_color": "#0d0d0f",
         "icons": [
             {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
             {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
