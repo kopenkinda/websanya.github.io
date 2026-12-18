@@ -308,10 +308,11 @@ COPY = {
         ),
         "og_alt": "websanya Open Source hub with muOS themes and telemetry, a Rust macOS PF guard, a Telegram bot, and Agent Skills",
         "skip": "Skip to main content",
+        "eyebrow": "Alexander Goncharov",
         "h1": ("Open-source projects", "by websanya"),
         "lead": (
-            "Self-contained tools built for handhelds, macOS, and self-hosted chats. "
-            "Open source on GitHub, with no accounts or tracking."
+            "Small self-contained tools built for my own handhelds, homelab, and engineering workflows. "
+            "Everything below is open source on GitHub with no cloud accounts or tracking."
         ),
         "cta_site": "websanya.ru",
         "cta_github": "GitHub profile",
@@ -343,10 +344,12 @@ COPY = {
         ),
         "og_alt": "Каталог открытых проектов websanya с темами и телеметрией для muOS, Rust-стражем PF, Telegram-ботом и навыками для ИИ-агентов",
         "skip": "Перейти к основному содержимому",
+        "eyebrow": "Александр Гончаров",
         "h1": ("Открытые проекты", "websanya"),
         "lead": (
-            "Самодостаточные инструменты для портативных консолей, macOS и своих серверов. "
-            "Открытый код на GitHub, без аккаунтов и трекеров."
+            "Небольшие самодостаточные инструменты, которые я делаю для своих портативных консолей, "
+            "домашнего сервера и рабочих задач. Все исходники открыты на GitHub, без облачных аккаунтов "
+            "и трекеров."
         ),
         "cta_site": "websanya.ru",
         "cta_github": "Профиль GitHub",
@@ -623,10 +626,12 @@ def build_html(lang: str) -> str:
 
   <main id="main-content" class="page">
     <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-name">{e(c["eyebrow"])}</p>
       <h1 id="hero-title">{h1_html}</h1>
-      <div class="hero-aside">
-        <p>{e(c["lead"])}</p>
-        <a class="btn btn-big" href="https://github.com/websanya">{icon("github")}<span>{e(c["cta_github"])}</span>{icon("arrow-up-right")}</a>
+      <p class="hero-lead">{e(c["lead"])}</p>
+      <div class="hero-actions">
+        <a class="btn btn-big" href="https://websanya.ru/">{icon("globe")}<span>{e(c["cta_site"])}</span>{icon("arrow-up-right")}</a>
+        <a class="btn btn-big btn-quiet" href="https://github.com/websanya">{icon("github")}<span>{e(c["cta_github"])}</span></a>
       </div>
     </section>
 
@@ -691,10 +696,11 @@ def build_404_html() -> str:
   </header>
 
   <main id="main-content" class="page">
-    <section class="hero hero-stacked" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-name">HTTP 404</p>
       <h1 id="hero-title"><span>Page not found</span></h1>
-      <div class="hero-aside">
-        <p>This address does not exist on websanya.github.io. Return to the hub or pick a project below.</p>
+      <p class="hero-lead">This address does not exist on websanya.github.io. Return to the hub or pick a project below.</p>
+      <div class="hero-actions">
         <a class="btn btn-big" href="/"><span>Open-source hub</span>{icon("arrow-up-right")}</a>
       </div>
     </section>
