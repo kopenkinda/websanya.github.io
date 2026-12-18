@@ -1,6 +1,6 @@
-# Open-source projects by websanya
+# I build tools for muOS handhelds, macOS & servers, and AI agents & bots. All open source on GitHub.
 
-> Small self-contained tools built for my own handhelds, homelab, and engineering workflows. Everything below is open source on GitHub with no cloud accounts or tracking.
+> Small self-contained tools built for my own handhelds, servers, and engineering workflows. Everything below is open source on GitHub with no cloud accounts or tracking.
 
 - [Canonical page](https://websanya.github.io/)
 - [Root llms.txt](https://websanya.github.io/llms.txt)
