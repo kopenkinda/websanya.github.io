@@ -309,13 +309,14 @@ COPY = {
         "og_alt": "websanya Open Source hub with muOS themes and telemetry, a Rust macOS PF guard, a Telegram bot, and Agent Skills",
         "skip": "Skip to main content",
         "eyebrow": "Alexander Goncharov",
-        "h1": ("Open-source projects", "by websanya"),
-        "lead": (
-            "Small self-contained tools built for my own handhelds, homelab, and engineering workflows. "
-            "Everything below is open source on GitHub with no cloud accounts or tracking."
+        # Plain strings are text; (chip, href, label) tuples become colored chip links.
+        "h1": (
+            "I build small self-contained tools for ", ("muos", "#group-muos", "muOS handhelds"), ", ",
+            ("macos-system", "#group-macos-system", "macOS"), ", and ", ("ai-bots", "#group-ai-bots", "AI agents & bots"),
+            ". Everything is ", ("github", "https://github.com/websanya", "open source on GitHub"),
+            ", with no cloud accounts or tracking.",
         ),
         "cta_site": "websanya.ru",
-        "cta_github": "GitHub profile",
         "group_nav_label": "Primary navigation",
         "aria_language": "Language",
         "aria_theme": "Theme",
@@ -345,14 +346,13 @@ COPY = {
         "og_alt": "Каталог открытых проектов websanya с темами и телеметрией для muOS, Rust-стражем PF, Telegram-ботом и навыками для ИИ-агентов",
         "skip": "Перейти к основному содержимому",
         "eyebrow": "Александр Гончаров",
-        "h1": ("Открытые проекты", "websanya"),
-        "lead": (
-            "Небольшие самодостаточные инструменты, которые я делаю для своих портативных консолей, "
-            "домашнего сервера и рабочих задач. Все исходники открыты на GitHub, без облачных аккаунтов "
-            "и трекеров."
+        "h1": (
+            "Я делаю небольшие самодостаточные инструменты для ", ("muos", "#group-muos", "консолей на muOS"), ", ",
+            ("macos-system", "#group-macos-system", "macOS"), " и ", ("ai-bots", "#group-ai-bots", "ИИ-агентов и ботов"),
+            ". Все исходники ", ("github", "https://github.com/websanya", "открыты на GitHub"),
+            ", без облачных аккаунтов и трекеров.",
         ),
         "cta_site": "websanya.ru",
-        "cta_github": "Профиль GitHub",
         "group_nav_label": "Основная навигация",
         "aria_language": "Язык",
         "aria_theme": "Тема",
@@ -490,7 +490,18 @@ def build_html(lang: str) -> str:
         f'aria-label="{e(c["theme_" + key])}" title="{e(c["theme_" + key])}">{icon(name)}</button>'
         for key, name in [("system", "monitor"), ("light", "sun"), ("dark", "moon")]
     )
-    h1_html = " ".join(f"<span>{e(line)}</span>" for line in c["h1"])
+    h1_bits: list[str] = []
+    for part in c["h1"]:
+        if isinstance(part, str):
+            # Glue punctuation that follows a chip to it, so a comma never starts a line.
+            if h1_bits and h1_bits[-1].startswith("<a") and part[:1] in ",.":
+                h1_bits[-1] = f'<span class="nowrap">{h1_bits[-1]}{part[0]}</span>'
+                part = part[1:]
+            h1_bits.append(e(part))
+        else:
+            arrow = icon("arrow-up-right", "chip-arrow") if part[1].startswith("http") else ""
+            h1_bits.append(f'<a class="chip chip-{part[0]}" href="{part[1]}">{e(part[2])}{arrow}</a>')
+    h1_html = "".join(h1_bits)
 
     def render_slab(proj: dict) -> str:
         p_name = proj["name_ru"] if is_ru else proj["name_en"]
@@ -620,18 +631,15 @@ def build_html(lang: str) -> str:
       <div class="segmented" role="group" aria-label="{e(c["aria_theme"])}">
 {theme_html}
       </div>
-      <a class="btn" href="https://github.com/websanya">{icon("github")}<span>{e(c["cta_github"])}</span></a>
     </div>
   </header>
 
   <main id="main-content" class="page">
     <section class="hero" aria-labelledby="hero-title">
       <p class="hero-name">{e(c["eyebrow"])}</p>
-      <h1 id="hero-title">{h1_html}</h1>
-      <p class="hero-lead">{e(c["lead"])}</p>
+      <h1 id="hero-title" class="hero-sentence">{h1_html}</h1>
       <div class="hero-actions">
         <a class="btn btn-big" href="https://websanya.ru/">{icon("globe")}<span>{e(c["cta_site"])}</span>{icon("arrow-up-right")}</a>
-        <a class="btn btn-big btn-quiet" href="https://github.com/websanya">{icon("github")}<span>{e(c["cta_github"])}</span></a>
       </div>
     </section>
 
@@ -698,7 +706,7 @@ def build_404_html() -> str:
   <main id="main-content" class="page">
     <section class="hero" aria-labelledby="hero-title">
       <p class="hero-name">HTTP 404</p>
-      <h1 id="hero-title"><span>Page not found</span></h1>
+      <h1 id="hero-title">Page not found</h1>
       <p class="hero-lead">This address does not exist on websanya.github.io. Return to the hub or pick a project below.</p>
       <div class="hero-actions">
         <a class="btn btn-big" href="/"><span>Open-source hub</span>{icon("arrow-up-right")}</a>
@@ -855,9 +863,7 @@ def build_markdown_mirror(lang: str) -> str:
         author_line = "- Author Alexander Goncharov (`websanya`), site [websanya.ru](https://websanya.ru/)"
 
     lines = [
-        f"# {plain_ascii_spaces(' '.join(c['h1']))}",
-        "",
-        f"> {plain_ascii_spaces(c['lead'])}",
+        f"# {plain_ascii_spaces(''.join(p if isinstance(p, str) else p[2] for p in c['h1']))}",
         "",
         f"- [{canonical_label}]({page_url})",
         f"- [{llms_label}]({ORIGIN}llms.txt)",
