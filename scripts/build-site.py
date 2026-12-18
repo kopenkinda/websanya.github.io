@@ -9,7 +9,6 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import base64
 import html
 import json
 import sys
@@ -39,9 +38,8 @@ CSP_POLICY = (
     "default-src 'self'; "
     "script-src 'self'; "
     "style-src 'self'; "
-    "font-src 'self' data:; "
+    "font-src 'self'; "
     "img-src 'self' data:; "
-    "media-src 'self'; "
     "object-src 'none'; "
     "base-uri 'self'; "
     "form-action 'none';"
@@ -56,7 +54,7 @@ LLMS_QUOTE = (
 
 GROUPS = [
     {"slug": "muos", "icon": "game-controller", "name_en": "muOS handhelds", "name_ru": "Консоли на muOS", "nav_en": "muOS", "nav_ru": "muOS"},
-    {"slug": "macos-system", "icon": "laptop", "name_en": "macOS and system tools", "name_ru": "macOS и системные утилиты", "nav_en": "macOS & system", "nav_ru": "macOS"},
+    {"slug": "macos-system", "icon": "laptop", "name_en": "macOS and system tools", "name_ru": "macOS и системные утилиты", "nav_en": "macOS & servers", "nav_ru": "macOS и серверы"},
     {"slug": "ai-bots", "icon": "robot", "name_en": "AI agents and bots", "name_ru": "ИИ-агенты и боты", "nav_en": "AI & bots", "nav_ru": "ИИ и боты"},
 ]
 
@@ -449,10 +447,14 @@ COPY = {
         "eyebrow": "Alexander Goncharov",
         # Plain strings are text; (chip, href, label) tuples become colored chip links.
         "h1": (
-            "I write code for ", ("muos", "#group-muos", "muOS handhelds"), ", ",
-            ("macos-system", "#group-macos-system", "macOS"), ", and ", ("ai-bots", "#group-ai-bots", "AI agents & bots"),
-            ". All of it is ", ("github", "https://github.com/websanya", "open source on GitHub"),
+            "I build tools for ", ("muos", "#group-muos", "muOS handhelds"), ", ",
+            ("macos-system", "#group-macos-system", "macOS & servers"), ", and ", ("ai-bots", "#group-ai-bots", "AI agents & bots"),
+            ". All ", ("github", "https://github.com/websanya", "open source on GitHub"),
             ".",
+        ),
+        "lead": (
+            "Small self-contained tools built for my own handhelds, servers, and engineering workflows. "
+            "Everything below is open source on GitHub with no cloud accounts or tracking."
         ),
         "cta_site": "websanya.ru",
         "group_nav_label": "Primary navigation",
@@ -485,10 +487,14 @@ COPY = {
         "skip": "Перейти к основному содержимому",
         "eyebrow": "Александр Гончаров",
         "h1": (
-            "Я пишу код для ", ("muos", "#group-muos", "консолей на muOS"), ", ",
-            ("macos-system", "#group-macos-system", "macOS"), " и ", ("ai-bots", "#group-ai-bots", "ИИ-агентов и ботов"),
+            "Делаю инструменты для ", ("muos", "#group-muos", "консолей на muOS"), ", ",
+            ("macos-system", "#group-macos-system", "macOS и серверов"), " и ", ("ai-bots", "#group-ai-bots", "ИИ-агентов и ботов"),
             ". Все исходники ", ("github", "https://github.com/websanya", "на GitHub"),
             ".",
+        ),
+        "lead": (
+            "Небольшие самодостаточные инструменты, которые я делаю для своих портативных консолей, "
+            "серверов и рабочих задач. Все исходники открыты на GitHub, без облачных аккаунтов и трекеров."
         ),
         "cta_site": "websanya.ru",
         "group_nav_label": "Основная навигация",
@@ -524,6 +530,18 @@ def plain_ascii_spaces(val: str) -> str:
 
 def projects_in_group(slug: str) -> list[dict]:
     return [proj for proj in PROJECTS if proj["group"] == slug]
+
+
+def format_project_count(n: int, is_ru: bool) -> str:
+    if not is_ru:
+        return f"{n} {'project' if n == 1 else 'projects'}"
+    if n % 10 == 1 and n % 100 != 11:
+        word = "проект"
+    elif 2 <= n % 10 <= 4 and not (12 <= n % 100 <= 14):
+        word = "проекта"
+    else:
+        word = "проектов"
+    return f"{n} {word}"
 
 
 def build_json_ld(lang: str) -> str:
@@ -693,7 +711,7 @@ def build_html(lang: str) -> str:
       <div class="group-head">
         {icon(g["icon"], "group-icon")}
         <h2 id="group-{g["slug"]}-title">{e(g["name_ru"] if is_ru else g["name_en"])}</h2>
-        <span class="group-count">{len(projects_in_group(g["slug"]))} {e(c["group_projects"])}</span>
+        <span class="group-count">{e(format_project_count(len(projects_in_group(g["slug"])), is_ru))}</span>
       </div>
       <div class="mosaic">
 {chr(10).join(render_slab(p) for p in projects_in_group(g["slug"]))}
@@ -757,6 +775,8 @@ def build_html(lang: str) -> str:
 {json_ld}
   </script>
 
+  <link rel="preload" as="font" type="font/woff2" href="{prefix}assets/fonts/sofia-sans-extra-condensed-{'cyrillic' if is_ru else 'latin'}.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="{prefix}assets/fonts/sofia-sans-{'cyrillic' if is_ru else 'latin'}.woff2" crossorigin>
   <link rel="stylesheet" href="{prefix}fonts.css">
   <link rel="stylesheet" href="{prefix}styles.css">
   <script src="{prefix}theme-init.js"></script>
@@ -1011,6 +1031,8 @@ def build_markdown_mirror(lang: str) -> str:
     lines = [
         f"# {plain_ascii_spaces(''.join(p if isinstance(p, str) else p[2] for p in c['h1']))}",
         "",
+        f"> {plain_ascii_spaces(c['lead'])}",
+        "",
         f"- [{canonical_label}]({page_url})",
         f"- [{llms_label}]({ORIGIN}llms.txt)",
         author_line,
@@ -1065,9 +1087,8 @@ def assert_head_hygiene(html_text: str, label: str) -> None:
 
 
 def build_fonts_css() -> str:
-    """Latin and Cyrillic are inlined as data URIs, so text paints in the final font on the first frame
-    instead of swapping from a fallback and shifting the layout. The rare -ext subsets stay as files
-    and only download when a page uses one of their characters."""
+    """Declare self-hosted Sofia Sans WOFF2 subsets with font-display: swap so fonts stay
+    cacheable and never bloat the render-blocking CSS with base64 payloads."""
     rules = [
         "/* Sofia Sans and Sofia Sans Extra Condensed, Copyright 2019 The Sofia Sans Project Authors.\n"
         "   SIL Open Font License 1.1, see assets/fonts/OFL.txt. Generated by scripts/build-site.py. */"
@@ -1075,15 +1096,9 @@ def build_fonts_css() -> str:
     for family in FONT_FAMILIES:
         for subset, unicode_range in FONT_SUBSETS.items():
             name = f"{family.lower().replace(' ', '-')}-{subset}.woff2"
-            bundled = not subset.endswith("-ext")
-            src = (
-                "data:font/woff2;base64," + base64.b64encode((FONT_DIR / name).read_bytes()).decode("ascii")
-                if bundled
-                else f"assets/fonts/{name}"
-            )
             rules.append(
                 f"@font-face {{ font-family: '{family}'; font-style: normal; font-weight: 100 1000; "
-                f"font-display: {'block' if bundled else 'swap'}; src: url('{src}') format('woff2'); "
+                f"font-display: swap; src: url('assets/fonts/{name}') format('woff2'); "
                 f"unicode-range: {unicode_range}; }}"
             )
     return "\n".join(rules) + "\n"
