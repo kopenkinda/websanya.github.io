@@ -43,6 +43,11 @@
     }
 
     applyTheme(themePref, false);
+    document.querySelectorAll("a[hreflang]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        try { sessionStorage.setItem("websanya-hub-lang-switch", "1"); } catch (e) {}
+      });
+    });
     document.querySelectorAll("[data-theme-btn]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var pref = btn.getAttribute("data-theme-btn");

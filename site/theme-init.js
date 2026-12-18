@@ -24,4 +24,11 @@
     document.documentElement.setAttribute("data-theme", "light");
     document.documentElement.style.colorScheme = "light";
   }
+  // app.js sets this flag when an EN/RU link is clicked; the switched page skips its entrance animation.
+  try {
+    if (sessionStorage.getItem("websanya-hub-lang-switch")) {
+      sessionStorage.removeItem("websanya-hub-lang-switch");
+      document.documentElement.classList.add("no-entrance");
+    }
+  } catch (e) {}
 })();
