@@ -12,6 +12,7 @@
   --gutter: 32px;
   --max: 1440px;
   --h1: clamp(64px, 10.4vw, 160px);
+  --ease: cubic-bezier(0.2, 0, 0, 1);
   color-scheme: dark;
 }
 [data-theme="light"] {
@@ -159,7 +160,7 @@ svg { display: block; flex: none; }
   height: calc(100% - 28px + var(--shot-h) * 0.22); width: auto; min-width: var(--shot-w); max-width: none;
   object-fit: cover; object-position: left top;
   border-radius: 14px;
-  transition: transform 320ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition: transform 150ms var(--ease);
 }
 .slab:hover .slab-shot,
 .slab:focus-within .slab-shot { transform: translateY(-8px); }
@@ -177,7 +178,6 @@ svg { display: block; flex: none; }
   display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%;
   background: color-mix(in srgb, var(--ink) 14%, transparent); color: var(--ink);
   position: relative; z-index: 2;
-  transition: background-color 160ms;
 }
 .round .icon { width: 26px; height: 26px; }
 .round:hover { background: color-mix(in srgb, var(--ink) 24%, transparent); }
@@ -254,9 +254,27 @@ svg { display: block; flex: none; }
   .footer-links { margin-left: -14px; }
 }
 
+/* Motion: quick feedback on hover and press, never longer than 150ms, so the page reacts without
+   feeling animated. Transforms only on things that do not hold the slab-wide link (see .round-primary). */
+.btn, .chip, .round, .site-nav a, .segmented a, .segmented button, .footer-links a, .machine-links a, .slab-mini, .slab {
+  transition: background-color 120ms var(--ease), color 120ms var(--ease), transform 120ms var(--ease);
+}
+.btn:active, .chip:active, .round:not(.round-primary):active, .site-nav a:active,
+.segmented a:active, .segmented button:active, .footer-links a:active, .slab-mini:active { transform: scale(0.96); }
+.slab:has(.round-primary:active) { transform: scale(0.985); }
+/* Arrows lean the way they point. */
+.btn .icon:last-child, .chip-arrow, .round + .round-primary .icon, .slab-mini .icon { transition: transform 120ms var(--ease); }
+.btn:hover .icon:last-child, .chip:hover .chip-arrow, .slab:hover .round + .round-primary .icon, .slab-mini:hover .icon {
+  transform: translate(2px, -2px);
+}
+/* Theme switches and EN/RU page changes cross-fade instead of cutting. */
+@view-transition { navigation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 150ms; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .slab-shot, .round { transition: none; }
+  *, *::before, *::after { transition: none !important; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
   .slab:hover .slab-shot,
   .slab:focus-within .slab-shot { transform: none; }
 }

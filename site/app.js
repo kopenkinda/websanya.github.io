@@ -45,7 +45,10 @@
     applyTheme(themePref, false);
     document.querySelectorAll("[data-theme-btn]").forEach(function (btn) {
       btn.addEventListener("click", function () {
-        applyTheme(btn.getAttribute("data-theme-btn"), true);
+        var pref = btn.getAttribute("data-theme-btn");
+        // Cross-fade the theme change where supported (duration lives in styles.css).
+        if (document.startViewTransition) document.startViewTransition(function () { applyTheme(pref, true); });
+        else applyTheme(pref, true);
       });
     });
     window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
