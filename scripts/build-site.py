@@ -483,7 +483,7 @@ def build_html(lang: str) -> str:
         for g in GROUPS
     ) + f'\n      <a href="https://websanya.ru/">{icon("globe")}<span>{e(c["cta_site"])}</span></a>'
     theme_html = "\n".join(
-        f'        <button type="button" data-theme-btn="{key}" aria-pressed="{"true" if key == "dark" else "false"}" '
+        f'        <button type="button" data-theme-btn="{key}" aria-pressed="{"true" if key == "system" else "false"}" '
         f'aria-label="{e(c["theme_" + key])}" title="{e(c["theme_" + key])}">{icon(name)}</button>'
         for key, name in [("system", "monitor"), ("light", "sun"), ("dark", "moon")]
     )

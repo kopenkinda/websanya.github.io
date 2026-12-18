@@ -4,10 +4,10 @@
   // theme-init.js already resolved the starting theme before first paint; this file wires the
   // Auto / Light / Dark buttons and follows the OS setting while Auto is selected.
   var root = document.documentElement;
-  var themePref = root.getAttribute("data-theme-pref") || "dark";
+  var themePref = root.getAttribute("data-theme-pref") || "system";
 
   function applyTheme(pref, persist) {
-    themePref = (pref === "light" || pref === "dark" || pref === "system") ? pref : "dark";
+    themePref = (pref === "light" || pref === "dark" || pref === "system") ? pref : "system";
     var dark = themePref === "dark" || (themePref === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
     var resolved = dark ? "dark" : "light";
     root.setAttribute("data-theme", resolved);

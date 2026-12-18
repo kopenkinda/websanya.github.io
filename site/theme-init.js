@@ -6,7 +6,7 @@
     var storedTheme = localStorage.getItem("websanya-hub-theme");
     var pref = (urlTheme === "light" || urlTheme === "dark" || urlTheme === "system")
       ? urlTheme
-      : (storedTheme === "light" || storedTheme === "dark" || storedTheme === "system" ? storedTheme : "dark");
+      : (storedTheme === "light" || storedTheme === "dark" || storedTheme === "system" ? storedTheme : "system");
     var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
     var resolved = dark ? "dark" : "light";
     document.documentElement.setAttribute("data-theme", resolved);
@@ -15,7 +15,7 @@
     var meta = document.getElementById("meta-theme-color");
     if (meta) meta.setAttribute("content", dark ? "#0d0d0f" : "#f2f1ee");
   } catch (e) {
-    document.documentElement.setAttribute("data-theme", "dark");
-    document.documentElement.style.colorScheme = "dark";
+    document.documentElement.setAttribute("data-theme", "light");
+    document.documentElement.style.colorScheme = "light";
   }
 })();
