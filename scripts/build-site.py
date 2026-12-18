@@ -349,7 +349,7 @@ COPY = {
         "h1": (
             "Я делаю небольшие самодостаточные инструменты для ", ("muos", "#group-muos", "консолей на muOS"), ", ",
             ("macos-system", "#group-macos-system", "macOS"), " и ", ("ai-bots", "#group-ai-bots", "ИИ-агентов и ботов"),
-            ". Все исходники ", ("github", "https://github.com/websanya", "открыты на GitHub"),
+            ". Все исходники ", ("github", "https://github.com/websanya", "на GitHub"),
             ".",
         ),
         "cta_site": "websanya.ru",
