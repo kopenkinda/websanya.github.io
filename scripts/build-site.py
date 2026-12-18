@@ -476,6 +476,8 @@ COPY = {
         "theme_light": "Light",
         "theme_dark": "Dark",
         "footer_copy": "Alexander Goncharov (websanya).",
+        "footer_design_prefix": "Design by ",
+        "footer_design_name": "Dmitrii Kopenkin",
     },
     "ru": {
         "title": "Открытые проекты websanya | muOS, Rust, Go и Python",
@@ -516,6 +518,8 @@ COPY = {
         "theme_light": "Светлая",
         "theme_dark": "Темная",
         "footer_copy": "Александр Гончаров (websanya).",
+        "footer_design_prefix": "Дизайн ",
+        "footer_design_name": "Дмитрия Копенкина",
     },
 }
 
@@ -819,7 +823,7 @@ def build_html(lang: str) -> str:
         <a href="https://t.me/websanya">{icon("telegram")}<span>Telegram</span></a>
         <a href="https://websanya.ru/">{icon("globe")}<span>websanya.ru</span></a>
       </nav>
-      <p>{e(c["footer_copy"])}</p>
+      <p>{e(c["footer_copy"])} {e(c["footer_design_prefix"])}<a href="https://github.com/kopenkinda">{e(c["footer_design_name"])}</a>.</p>
     </div>
     <p class="machine-links">{e(c["section_index"])}: {machine_links}</p>
   </footer>
@@ -892,7 +896,7 @@ def build_404_html() -> str:
         <a href="https://github.com/websanya">{icon("github")}<span>GitHub</span></a>
         <a href="https://websanya.ru/">{icon("globe")}<span>websanya.ru</span></a>
       </nav>
-      <p>Alexander Goncharov (websanya)</p>
+      <p>Alexander Goncharov (websanya). Design by <a href="https://github.com/kopenkinda">Dmitrii Kopenkin</a>.</p>
     </div>
   </footer>
 </body>

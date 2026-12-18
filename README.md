@@ -23,6 +23,10 @@ Live hub is at [websanya.github.io](https://websanya.github.io/) (EN) and [websa
    ```
 3. Commit and push to `main`. GitHub Actions verifies JS syntax, HTML5 validity (`vnu`), and deterministic generator output before publishing.
 
+## Credits
+
+Color-slab hub redesign by [Dmitrii Kopenkin](https://github.com/kopenkinda) ([#1](https://github.com/websanya/websanya.github.io/pull/1)).
+
 ## License
 
 [MIT](LICENSE)
