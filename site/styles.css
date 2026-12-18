@@ -270,11 +270,27 @@ svg { display: block; flex: none; }
 /* Theme switches and EN/RU page changes cross-fade instead of cutting. */
 @view-transition { navigation: auto; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 150ms; }
+/* Page load: the content arrives in one quick top-to-bottom wave, each piece 150ms and starting a beat
+   after the one above. Chips pop in last. Fill is backwards only, so once a piece has landed its hover
+   and press transforms work normally. Transforms and opacity only, so nothing shifts the layout. */
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+@keyframes pop { from { opacity: 0; transform: scale(0.85); } }
+.hero > *, .group, .mini-grid { animation: rise 150ms var(--ease) backwards; }
+.hero h1 { animation-delay: 40ms; }
+.hero-lead { animation-delay: 80ms; }
+.hero-actions { animation-delay: 120ms; }
+.group, .mini-grid { animation-delay: 160ms; }
+.chip { animation: pop 150ms var(--ease) backwards; }
+.chip-muos { animation-delay: 100ms; }
+.chip-macos-system { animation-delay: 130ms; }
+.chip-ai-bots { animation-delay: 160ms; }
+.chip-github { animation-delay: 190ms; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+  .hero > *, .group, .mini-grid, .chip { animation: none; }
   .slab:hover .slab-shot,
   .slab:focus-within .slab-shot { transform: none; }
 }
