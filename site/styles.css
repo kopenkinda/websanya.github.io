@@ -69,8 +69,12 @@ svg { display: block; flex: none; }
 /* Hover only lightens unselected items; on the selected one it would match the highlight. */
 .segmented a:not([aria-current="page"]):hover,
 .segmented button:not([aria-pressed="true"]):hover { color: var(--text); }
+/* The theme highlight follows data-theme-pref, which theme-init.js sets before first paint, so the right
+   button is lit even before app.js syncs aria-pressed. */
 .segmented [aria-current="page"],
-.segmented [aria-pressed="true"] { background: var(--text); color: var(--page); }
+[data-theme-pref="system"] [data-theme-btn="system"],
+[data-theme-pref="light"] [data-theme-btn="light"],
+[data-theme-pref="dark"] [data-theme-btn="dark"] { background: var(--text); color: var(--page); }
 .segmented :focus-visible { outline-offset: 2px; }
 
 .btn {
