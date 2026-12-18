@@ -50,6 +50,30 @@ Homebrew-tap с моими утилитами. Пока в нем только t
 
 - [Репозиторий GitHub](https://github.com/websanya/homebrew-tap)
 
+### backup-proof
+
+Python 3.12+ CLI без сторонних зависимостей для проверки свежести снимков Restic, наличия обязательных файлов внутри снимка и дрейфа локальных конфигов. Отдает JSON, метрики Prometheus textfile и пинги Healthchecks без редиректов.
+
+- [Сайт и описание](https://websanya.github.io/backup-proof/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/backup-proof)
+- [llms.txt](https://websanya.github.io/backup-proof/llms.txt)
+
+### fleet-vpn-telemetry
+
+Python 3.12+ сборщик без сторонних зависимостей для единой поклиентской телеметрии WireGuard, AmneziaWG, Xray/VLESS и TrustTunnel с разделением direct/relay, JSON, Zabbix LLD и Prometheus textfile.
+
+- [Сайт и описание](https://websanya.github.io/fleet-vpn-telemetry/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/fleet-vpn-telemetry)
+- [llms.txt](https://websanya.github.io/fleet-vpn-telemetry/llms.txt)
+
+### grafana-dashboard-linter
+
+Статический линтер JSON-дашбордов Grafana на Python 3.12+ без зависимостей: CLI, GitHub Action и pre-commit хук. Проверяет битые ссылки /d/<uid>, перекрытия gridPos, датасорсы, контраст Light/Dark и опциональные мобильные правила 390px с выводом в SARIF 2.1.0.
+
+- [Сайт и описание](https://websanya.github.io/grafana-dashboard-linter/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/grafana-dashboard-linter)
+- [llms.txt](https://websanya.github.io/grafana-dashboard-linter/llms.txt)
+
 ## ИИ-агенты и боты
 
 ### drawio-diagrams
@@ -75,3 +99,19 @@ Homebrew-tap с моими утилитами. Пока в нем только t
 - [Сайт и описание](https://websanya.github.io/ironscribe/ru/)
 - [Репозиторий GitHub](https://github.com/websanya/ironscribe)
 - [llms.txt](https://websanya.github.io/ironscribe/llms.txt)
+
+### station-suite
+
+Набор Rust-сервисов для кастомных умных колонок: аппаратный демон LED-панели и телеметрии для Яндекс Станции Миди и Лайт 2 с циклом погоды и индекса AQI, плюс MCP-сервер на 10 инструментов с дайджестами RSS, прогнозом Open-Meteo и опциональным Telegram-пейджером.
+
+- [Сайт и описание](https://websanya.github.io/station-suite/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/station-suite)
+- [llms.txt](https://websanya.github.io/station-suite/llms.txt)
+
+### tg-mtproto-rss
+
+Read-only мост из Telegram MTProto в RSS 2.0 на Rust и grammers. Отдает публичные и приватные каналы по локальному HTTP с зашифрованным файлом сессии, кэшем с TTL на канал и метриками Prometheus.
+
+- [Сайт и описание](https://websanya.github.io/tg-mtproto-rss/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/tg-mtproto-rss)
+- [llms.txt](https://websanya.github.io/tg-mtproto-rss/llms.txt)

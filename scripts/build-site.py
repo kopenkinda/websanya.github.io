@@ -24,7 +24,7 @@ SITE_DIR = REPO_ROOT / "site"
 
 ORIGIN = "https://websanya.github.io/"
 RU_URL = "https://websanya.github.io/ru/"
-LASTMOD = "2026-12-17"
+LASTMOD = "2026-12-18"
 
 PERSON_ID = "https://websanya.ru/#/schema/person/d2396e7429f1981ab0b746873ae3a117"
 EXTERNAL_PROFILES = [
@@ -50,8 +50,8 @@ CSP_POLICY = (
 LLMS_QUOTE = (
     "Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and "
     "telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io "
-    "diagrams, and a Rust Telegram group bot on PostgreSQL 19. Everything ships as static GitHub Pages "
-    "sites or open GitHub repositories with no tracking."
+    "diagrams, Rust Telegram bots, a smart-speaker MCP and LED suite, and an MTProto RSS bridge. "
+    "Everything ships as static GitHub Pages or open GitHub repos with no tracking."
 )
 
 GROUPS = [
@@ -226,6 +226,81 @@ PROJECTS = [
         "llms_summary": "Homebrew tap for websanya tools, for now shipping only throne-sentinel via brew install websanya/tap/throne-sentinel",
     },
     {
+        "slug": "backup-proof",
+        "icon": "hard-drives",
+        "span": 4,
+        "group": "macos-system",
+        "name_en": "backup-proof",
+        "name_ru": "backup-proof",
+        "tags": ["Python 3.12+", "Restic", "Prometheus", "MIT"],
+        "url_en": "https://websanya.github.io/backup-proof/",
+        "url_ru": "https://websanya.github.io/backup-proof/ru/",
+        "repo": "https://github.com/websanya/backup-proof",
+        "llms_txt": "https://websanya.github.io/backup-proof/llms.txt",
+        "sitemap": "https://websanya.github.io/backup-proof/sitemap.xml",
+        "desc_en": (
+            "Zero-dependency Python 3.12+ CLI that verifies Restic snapshot freshness, checks required "
+            "files inside the latest snapshot, and flags local config drift. Outputs JSON, Prometheus "
+            "textfile metrics, and no-redirect Healthchecks pings."
+        ),
+        "desc_ru": (
+            "Python 3.12+ CLI без сторонних зависимостей для проверки свежести снимков Restic, "
+            "наличия обязательных файлов внутри снимка и дрейфа локальных конфигов. Отдает JSON, "
+            "метрики Prometheus textfile и пинги Healthchecks без редиректов."
+        ),
+        "llms_summary": "Zero-dependency Python 3.12+ CLI verifying Restic snapshot freshness, required files inside the snapshot, and local config drift with JSON, Prometheus textfile, and Healthchecks outputs",
+    },
+    {
+        "slug": "fleet-vpn-telemetry",
+        "icon": "pulse",
+        "span": 4,
+        "group": "macos-system",
+        "name_en": "fleet-vpn-telemetry",
+        "name_ru": "fleet-vpn-telemetry",
+        "tags": ["Python 3.12+", "WireGuard / AWG", "VLESS / TrustTunnel", "MIT"],
+        "url_en": "https://websanya.github.io/fleet-vpn-telemetry/",
+        "url_ru": "https://websanya.github.io/fleet-vpn-telemetry/ru/",
+        "repo": "https://github.com/websanya/fleet-vpn-telemetry",
+        "llms_txt": "https://websanya.github.io/fleet-vpn-telemetry/llms.txt",
+        "sitemap": "https://websanya.github.io/fleet-vpn-telemetry/sitemap.xml",
+        "desc_en": (
+            "Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry across "
+            "WireGuard, AmneziaWG, Xray/VLESS, and TrustTunnel with direct/relay path separation, "
+            "JSON, Zabbix LLD, and Prometheus textfile outputs."
+        ),
+        "desc_ru": (
+            "Python 3.12+ сборщик без сторонних зависимостей для единой поклиентской телеметрии "
+            "WireGuard, AmneziaWG, Xray/VLESS и TrustTunnel с разделением direct/relay, JSON, "
+            "Zabbix LLD и Prometheus textfile."
+        ),
+        "llms_summary": "Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry across WireGuard, AmneziaWG, Xray/VLESS, and TrustTunnel with JSON, Zabbix LLD, and Prometheus textfile outputs",
+    },
+    {
+        "slug": "grafana-dashboard-linter",
+        "icon": "gauge",
+        "span": 4,
+        "group": "macos-system",
+        "name_en": "grafana-dashboard-linter",
+        "name_ru": "grafana-dashboard-linter",
+        "tags": ["Python 3.12+", "Grafana", "GitHub Action", "SARIF", "MIT"],
+        "url_en": "https://websanya.github.io/grafana-dashboard-linter/",
+        "url_ru": "https://websanya.github.io/grafana-dashboard-linter/ru/",
+        "repo": "https://github.com/websanya/grafana-dashboard-linter",
+        "llms_txt": "https://websanya.github.io/grafana-dashboard-linter/llms.txt",
+        "sitemap": "https://websanya.github.io/grafana-dashboard-linter/sitemap.xml",
+        "desc_en": (
+            "Zero-dependency Python 3.12+ static linter, GitHub Action, and pre-commit hook for Grafana "
+            "dashboard JSON files. Catches broken /d/<uid> links, gridPos overlaps, datasource issues, "
+            "Light/Dark contrast hazards, and opt-in 390px mobile rules with SARIF 2.1.0 output."
+        ),
+        "desc_ru": (
+            "Статический линтер JSON-дашбордов Grafana на Python 3.12+ без зависимостей: CLI, GitHub "
+            "Action и pre-commit хук. Проверяет битые ссылки /d/<uid>, перекрытия gridPos, датасорсы, "
+            "контраст Light/Dark и опциональные мобильные правила 390px с выводом в SARIF 2.1.0."
+        ),
+        "llms_summary": "Zero-dependency Python 3.12+ static linter, GitHub Action, and pre-commit hook for Grafana dashboard JSON with broken link, gridPos, Light/Dark contrast, mobile 390px rules, and SARIF 2.1.0 output",
+    },
+    {
         "slug": "drawio-diagrams",
         "icon": "flow-arrow",
         "span": 4,
@@ -304,6 +379,59 @@ PROJECTS = [
             "импорт листов из Foundry и D&D Beyond и 2D-карты боя в PNG."
         ),
         "llms_summary": "Self-hosted Rust AI Dungeon Master Telegram bot for async D&D 5e with deterministic CSPRNG dice, turn windows, SQLite or PostgreSQL 19, Foundry/D&D Beyond JSON import, and PNG battlemaps",
+    },
+    {
+        "slug": "station-suite",
+        "icon": "speaker-hifi",
+        "span": 6,
+        "group": "ai-bots",
+        "name_en": "station-suite",
+        "name_ru": "station-suite",
+        "tags": ["Rust", "MCP", "Smart Speaker", "MIT"],
+        "tags_ru": ["Rust", "MCP", "Умные колонки", "MIT"],
+        "url_en": "https://websanya.github.io/station-suite/",
+        "url_ru": "https://websanya.github.io/station-suite/ru/",
+        "repo": "https://github.com/websanya/station-suite",
+        "llms_txt": "https://websanya.github.io/station-suite/llms.txt",
+        "sitemap": "https://websanya.github.io/station-suite/sitemap.xml",
+        "desc_en": (
+            "Rust workspace for custom smart speakers: a hardware LED and telemetry daemon for Yandex "
+            "Station Midi and Lite 2 with ambient weather and European AQI cycling, plus a 10-tool "
+            "companion MCP server with RSS digests, Open-Meteo forecasts, and an optional two-way "
+            "Telegram pager."
+        ),
+        "desc_ru": (
+            "Набор Rust-сервисов для кастомных умных колонок: аппаратный демон LED-панели и телеметрии "
+            "для Яндекс Станции Миди и Лайт 2 с циклом погоды и индекса AQI, плюс MCP-сервер на 10 "
+            "инструментов с дайджестами RSS, прогнозом Open-Meteo и опциональным Telegram-пейджером."
+        ),
+        "llms_summary": "Rust workspace for Yandex Station Midi and Lite 2 with LED ambient weather/AQI daemon and a 10-tool MCP companion server with RSS digests and optional two-way Telegram pager",
+    },
+    {
+        "slug": "tg-mtproto-rss",
+        "icon": "rss",
+        "span": 6,
+        "group": "ai-bots",
+        "name_en": "tg-mtproto-rss",
+        "name_ru": "tg-mtproto-rss",
+        "tags": ["Rust", "MTProto", "RSS", "MIT"],
+        "tags_ru": ["Rust", "MTProto", "RSS", "MIT"],
+        "url_en": "https://websanya.github.io/tg-mtproto-rss/",
+        "url_ru": "https://websanya.github.io/tg-mtproto-rss/ru/",
+        "repo": "https://github.com/websanya/tg-mtproto-rss",
+        "llms_txt": "https://websanya.github.io/tg-mtproto-rss/llms.txt",
+        "sitemap": "https://websanya.github.io/tg-mtproto-rss/sitemap.xml",
+        "desc_en": (
+            "Read-only Telegram MTProto-to-RSS 2.0 bridge written in Rust on grammers. Serves public "
+            "and private channels over loopback HTTP with an encrypted session file, per-channel TTL "
+            "cache, and Prometheus metrics."
+        ),
+        "desc_ru": (
+            "Read-only мост из Telegram MTProto в RSS 2.0 на Rust и grammers. Отдает публичные и "
+            "приватные каналы по локальному HTTP с зашифрованным файлом сессии, кэшем с TTL на канал "
+            "и метриками Prometheus."
+        ),
+        "llms_summary": "Read-only Rust Telegram MTProto-to-RSS 2.0 bridge on grammers for public and private channels over loopback HTTP with encrypted session and Prometheus metrics",
     },
 ]
 
@@ -521,8 +649,11 @@ def build_html(lang: str) -> str:
         p_desc = proj["desc_ru"] if is_ru else proj["desc_en"]
         p_url = proj["url_ru"] if is_ru else proj["url_en"]
         tags = proj.get("tags_ru") if is_ru and proj.get("tags_ru") else proj["tags"]
-        # Keep hyphenated names like "muos-theme-lint" on one line in the condensed display face.
-        name_html = " ".join(f'<span class="nowrap">{e(w)}</span>' if "-" in w else e(w) for w in p_name.split(" "))
+        # Keep hyphenated names like "muos-theme-lint" on one line in the condensed display face. Longer
+        # ones like "grafana-dashboard-linter" cannot fit a third-width slab, so they may break at hyphens.
+        name_html = " ".join(
+            f'<span class="nowrap">{e(w)}</span>' if "-" in w and len(w) <= 20 else e(w) for w in p_name.split(" ")
+        )
 
         # The primary link (the site, or the repo when there is no site) covers the whole slab.
         repo_cls = "round" if p_url != proj["repo"] else "round round-primary"

@@ -1,12 +1,12 @@
 # websanya Open Source
 
-> Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io diagrams, and a Rust Telegram group bot on PostgreSQL 19. Everything ships as static GitHub Pages sites or open GitHub repositories with no tracking.
+> Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io diagrams, Rust Telegram bots, a smart-speaker MCP and LED suite, and an MTProto RSS bridge. Everything ships as static GitHub Pages or open GitHub repos with no tracking.
 
 ### Identity and disambiguation
 - Canonical author entity Alexander Goncharov (`websanya`), main site `https://websanya.ru/`.
 - The `muos-neoretro`, `muos-observer`, `muos-theme-lint`, and `muos-device-lab` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
 
-Last updated `2026-12-17`.
+Last updated `2026-12-18`.
 
 ## muOS handhelds
 - [NeoRetro for muOS](https://websanya.github.io/muos-neoretro/): Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack installed without SSH
@@ -17,11 +17,16 @@ Last updated `2026-12-17`.
 ## macOS and system tools
 - [throne-sentinel](https://websanya.github.io/throne-sentinel/): Rust fail-closed macOS PF guard, menu-bar controller, localhost Battle-Card UI, CLI, and SHA-256 verified updater for Throne headless
 - [homebrew-tap](https://github.com/websanya/homebrew-tap): Homebrew tap for websanya tools, for now shipping only throne-sentinel via brew install websanya/tap/throne-sentinel
+- [backup-proof](https://websanya.github.io/backup-proof/): Zero-dependency Python 3.12+ CLI verifying Restic snapshot freshness, required files inside the snapshot, and local config drift with JSON, Prometheus textfile, and Healthchecks outputs
+- [fleet-vpn-telemetry](https://websanya.github.io/fleet-vpn-telemetry/): Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry across WireGuard, AmneziaWG, Xray/VLESS, and TrustTunnel with JSON, Zabbix LLD, and Prometheus textfile outputs
+- [grafana-dashboard-linter](https://websanya.github.io/grafana-dashboard-linter/): Zero-dependency Python 3.12+ static linter, GitHub Action, and pre-commit hook for Grafana dashboard JSON with broken link, gridPos, Light/Dark contrast, mobile 390px rules, and SARIF 2.1.0 output
 
 ## AI agents and bots
 - [drawio-diagrams](https://websanya.github.io/drawio-diagrams/): Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and a fix for the macOS Launch Services crash (included in Agentic Awesome Skills)
 - [slovobot-pro](https://websanya.github.io/slovobot-pro/): Rust Telegram group bot on PostgreSQL 19 with 45 commands across seven modules, analytics, reputation, quote stickers rendered on CPU, daily awards, challenges, and privacy controls
 - [Ironscribe](https://websanya.github.io/ironscribe/): Self-hosted Rust AI Dungeon Master Telegram bot for async D&D 5e with deterministic CSPRNG dice, turn windows, SQLite or PostgreSQL 19, Foundry/D&D Beyond JSON import, and PNG battlemaps
+- [station-suite](https://websanya.github.io/station-suite/): Rust workspace for Yandex Station Midi and Lite 2 with LED ambient weather/AQI daemon and a 10-tool MCP companion server with RSS digests and optional two-way Telegram pager
+- [tg-mtproto-rss](https://websanya.github.io/tg-mtproto-rss/): Read-only Rust Telegram MTProto-to-RSS 2.0 bridge on grammers for public and private channels over loopback HTTP with encrypted session and Prometheus metrics
 
 ## Hub and author links
 - [websanya Open Source Hub (EN)](https://websanya.github.io/): Root catalog of active projects on GitHub Pages
@@ -42,6 +47,15 @@ Last updated `2026-12-17`.
 - [throne-sentinel (RU)](https://websanya.github.io/throne-sentinel/ru/): Russian landing page for throne-sentinel
 - [throne-sentinel llms.txt](https://websanya.github.io/throne-sentinel/llms.txt): Project-level facts and citation guide
 - [throne-sentinel GitHub](https://github.com/websanya/throne-sentinel): Source repository and releases
+- [backup-proof (RU)](https://websanya.github.io/backup-proof/ru/): Russian landing page for backup-proof
+- [backup-proof llms.txt](https://websanya.github.io/backup-proof/llms.txt): Project-level facts and citation guide
+- [backup-proof GitHub](https://github.com/websanya/backup-proof): Source repository and releases
+- [fleet-vpn-telemetry (RU)](https://websanya.github.io/fleet-vpn-telemetry/ru/): Russian landing page for fleet-vpn-telemetry
+- [fleet-vpn-telemetry llms.txt](https://websanya.github.io/fleet-vpn-telemetry/llms.txt): Project-level facts and citation guide
+- [fleet-vpn-telemetry GitHub](https://github.com/websanya/fleet-vpn-telemetry): Source repository and releases
+- [grafana-dashboard-linter (RU)](https://websanya.github.io/grafana-dashboard-linter/ru/): Russian landing page for grafana-dashboard-linter
+- [grafana-dashboard-linter llms.txt](https://websanya.github.io/grafana-dashboard-linter/llms.txt): Project-level facts and citation guide
+- [grafana-dashboard-linter GitHub](https://github.com/websanya/grafana-dashboard-linter): Source repository and releases
 - [drawio-diagrams (RU)](https://websanya.github.io/drawio-diagrams/ru/): Russian landing page for drawio-diagrams
 - [drawio-diagrams llms.txt](https://websanya.github.io/drawio-diagrams/llms.txt): Project-level facts and citation guide
 - [drawio-diagrams GitHub](https://github.com/websanya/drawio-diagrams): Source repository and releases
@@ -51,3 +65,9 @@ Last updated `2026-12-17`.
 - [Ironscribe (RU)](https://websanya.github.io/ironscribe/ru/): Russian landing page for Ironscribe
 - [Ironscribe llms.txt](https://websanya.github.io/ironscribe/llms.txt): Project-level facts and citation guide
 - [Ironscribe GitHub](https://github.com/websanya/ironscribe): Source repository and releases
+- [station-suite (RU)](https://websanya.github.io/station-suite/ru/): Russian landing page for station-suite
+- [station-suite llms.txt](https://websanya.github.io/station-suite/llms.txt): Project-level facts and citation guide
+- [station-suite GitHub](https://github.com/websanya/station-suite): Source repository and releases
+- [tg-mtproto-rss (RU)](https://websanya.github.io/tg-mtproto-rss/ru/): Russian landing page for tg-mtproto-rss
+- [tg-mtproto-rss llms.txt](https://websanya.github.io/tg-mtproto-rss/llms.txt): Project-level facts and citation guide
+- [tg-mtproto-rss GitHub](https://github.com/websanya/tg-mtproto-rss): Source repository and releases

@@ -50,6 +50,30 @@ Homebrew tap for my tools. For now it ships only throne-sentinel (brew install w
 
 - [GitHub repo](https://github.com/websanya/homebrew-tap)
 
+### backup-proof
+
+Zero-dependency Python 3.12+ CLI that verifies Restic snapshot freshness, checks required files inside the latest snapshot, and flags local config drift. Outputs JSON, Prometheus textfile metrics, and no-redirect Healthchecks pings.
+
+- [Landing & docs](https://websanya.github.io/backup-proof/)
+- [GitHub repo](https://github.com/websanya/backup-proof)
+- [llms.txt](https://websanya.github.io/backup-proof/llms.txt)
+
+### fleet-vpn-telemetry
+
+Zero-dependency Python 3.12+ collector normalizing per-client VPN telemetry across WireGuard, AmneziaWG, Xray/VLESS, and TrustTunnel with direct/relay path separation, JSON, Zabbix LLD, and Prometheus textfile outputs.
+
+- [Landing & docs](https://websanya.github.io/fleet-vpn-telemetry/)
+- [GitHub repo](https://github.com/websanya/fleet-vpn-telemetry)
+- [llms.txt](https://websanya.github.io/fleet-vpn-telemetry/llms.txt)
+
+### grafana-dashboard-linter
+
+Zero-dependency Python 3.12+ static linter, GitHub Action, and pre-commit hook for Grafana dashboard JSON files. Catches broken /d/<uid> links, gridPos overlaps, datasource issues, Light/Dark contrast hazards, and opt-in 390px mobile rules with SARIF 2.1.0 output.
+
+- [Landing & docs](https://websanya.github.io/grafana-dashboard-linter/)
+- [GitHub repo](https://github.com/websanya/grafana-dashboard-linter)
+- [llms.txt](https://websanya.github.io/grafana-dashboard-linter/llms.txt)
+
 ## AI agents and bots
 
 ### drawio-diagrams
@@ -75,3 +99,19 @@ Self-hosted AI Dungeon Master bot in Rust for async D&D 5e games in Telegram cha
 - [Landing & docs](https://websanya.github.io/ironscribe/)
 - [GitHub repo](https://github.com/websanya/ironscribe)
 - [llms.txt](https://websanya.github.io/ironscribe/llms.txt)
+
+### station-suite
+
+Rust workspace for custom smart speakers: a hardware LED and telemetry daemon for Yandex Station Midi and Lite 2 with ambient weather and European AQI cycling, plus a 10-tool companion MCP server with RSS digests, Open-Meteo forecasts, and an optional two-way Telegram pager.
+
+- [Landing & docs](https://websanya.github.io/station-suite/)
+- [GitHub repo](https://github.com/websanya/station-suite)
+- [llms.txt](https://websanya.github.io/station-suite/llms.txt)
+
+### tg-mtproto-rss
+
+Read-only Telegram MTProto-to-RSS 2.0 bridge written in Rust on grammers. Serves public and private channels over loopback HTTP with an encrypted session file, per-channel TTL cache, and Prometheus metrics.
+
+- [Landing & docs](https://websanya.github.io/tg-mtproto-rss/)
+- [GitHub repo](https://github.com/websanya/tg-mtproto-rss)
+- [llms.txt](https://websanya.github.io/tg-mtproto-rss/llms.txt)

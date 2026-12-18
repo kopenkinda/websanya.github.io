@@ -92,7 +92,7 @@
       "name": "Открытые проекты websanya | muOS, Rust, Go и Python",
       "description": "Открытые проекты Александра Гончарова. Темы и телеметрия для muOS, Rust-страж PF на macOS, Telegram-бот, Homebrew-tap и навыки ИИ-агентов для draw.io.",
       "inLanguage": "ru",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-18",
       "isPartOf": {
         "@id": "https://websanya.github.io/#website"
       },
@@ -183,6 +183,39 @@
             "position": 7,
             "item": {
               "@type": "SoftwareSourceCode",
+              "name": "backup-proof",
+              "description": "Python 3.12+ CLI без сторонних зависимостей для проверки свежести снимков Restic, наличия обязательных файлов внутри снимка и дрейфа локальных конфигов. Отдает JSON, метрики Prometheus textfile и пинги Healthchecks без редиректов.",
+              "url": "https://websanya.github.io/backup-proof/ru/",
+              "codeRepository": "https://github.com/websanya/backup-proof"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "fleet-vpn-telemetry",
+              "description": "Python 3.12+ сборщик без сторонних зависимостей для единой поклиентской телеметрии WireGuard, AmneziaWG, Xray/VLESS и TrustTunnel с разделением direct/relay, JSON, Zabbix LLD и Prometheus textfile.",
+              "url": "https://websanya.github.io/fleet-vpn-telemetry/ru/",
+              "codeRepository": "https://github.com/websanya/fleet-vpn-telemetry"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "grafana-dashboard-linter",
+              "description": "Статический линтер JSON-дашбордов Grafana на Python 3.12+ без зависимостей: CLI, GitHub Action и pre-commit хук. Проверяет битые ссылки /d/<uid>, перекрытия gridPos, датасорсы, контраст Light/Dark и опциональные мобильные правила 390px с выводом в SARIF 2.1.0.",
+              "url": "https://websanya.github.io/grafana-dashboard-linter/ru/",
+              "codeRepository": "https://github.com/websanya/grafana-dashboard-linter"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "SoftwareSourceCode",
               "name": "drawio-diagrams",
               "description": "Навык для ИИ-агентов по сборке редактируемых схем архитектуры, DFD, UML sequence, workflow и слайдов в формате .drawio с непересекающейся трассировкой, нативным Electron XML, режимом --export-only и обходом падения Launch Services на macOS. Включен в каталог Agentic Awesome Skills.",
               "url": "https://websanya.github.io/drawio-diagrams/ru/",
@@ -191,7 +224,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 11,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "slovobot-pro",
@@ -202,13 +235,35 @@
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 12,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "Ironscribe",
               "description": "Открытый ИИ-мастер на Rust для асинхронных партий D&D 5e в группах Telegram. Честные кубы CSPRNG, окна хода с паузой и догонялкой, SQLite или PostgreSQL 19, импорт листов из Foundry и D&D Beyond и 2D-карты боя в PNG.",
               "url": "https://websanya.github.io/ironscribe/ru/",
               "codeRepository": "https://github.com/websanya/ironscribe"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "station-suite",
+              "description": "Набор Rust-сервисов для кастомных умных колонок: аппаратный демон LED-панели и телеметрии для Яндекс Станции Миди и Лайт 2 с циклом погоды и индекса AQI, плюс MCP-сервер на 10 инструментов с дайджестами RSS, прогнозом Open-Meteo и опциональным Telegram-пейджером.",
+              "url": "https://websanya.github.io/station-suite/ru/",
+              "codeRepository": "https://github.com/websanya/station-suite"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "tg-mtproto-rss",
+              "description": "Read-only мост из Telegram MTProto в RSS 2.0 на Rust и grammers. Отдает публичные и приватные каналы по локальному HTTP с зашифрованным файлом сессии, кэшем с TTL на канал и метриками Prometheus.",
+              "url": "https://websanya.github.io/tg-mtproto-rss/ru/",
+              "codeRepository": "https://github.com/websanya/tg-mtproto-rss"
             }
           }
         ]
@@ -308,7 +363,7 @@
       <div class="group-head">
         <svg class="group-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232,156h-4V72a28,28,0,0,0-28-28H56A28,28,0,0,0,28,72v84H24a12,12,0,0,0-12,12v24a28,28,0,0,0,28,28H216a28,28,0,0,0,28-28V168A12,12,0,0,0,232,156ZM52,72a4,4,0,0,1,4-4H200a4,4,0,0,1,4,4v84H52ZM220,192a4,4,0,0,1-4,4H40a4,4,0,0,1-4-4V180H220ZM156,96a12,12,0,0,1-12,12H112a12,12,0,0,1,0-24h32A12,12,0,0,1,156,96Z"/></svg>
         <h2 id="group-macos-system-title">macOS и системные утилиты</h2>
-        <span class="group-count">2 проекта</span>
+        <span class="group-count">5 проекта</span>
       </div>
       <div class="mosaic">
         <article class="slab slab-throne-sentinel span-8 slab-wide">
@@ -331,13 +386,43 @@
           <div class="slab-actions"><a class="round round-primary" href="https://github.com/websanya/homebrew-tap" aria-label="homebrew-tap: Репозиторий GitHub" title="Репозиторий GitHub"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
           <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="../assets/cards/homebrew-tap.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="../assets/cards/homebrew-tap-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
+        <article class="slab slab-backup-proof span-4">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,36H48A20,20,0,0,0,28,56V200a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V56A20,20,0,0,0,208,36Zm-4,24v56H52V60ZM52,196V140H204v56ZM160,88a16,16,0,1,1,16,16A16,16,0,0,1,160,88Zm32,80a16,16,0,1,1-16-16A16,16,0,0,1,192,168Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">backup-proof</span></h3>
+            <p class="slab-tags"><span class="nowrap">Python 3.12+</span> · <span class="nowrap">Restic</span> · <span class="nowrap">Prometheus</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Python 3.12+ CLI без сторонних зависимостей для проверки свежести снимков Restic, наличия обязательных файлов внутри снимка и дрейфа локальных конфигов. Отдает JSON, метрики Prometheus textfile и пинги Healthchecks без редиректов.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/backup-proof" aria-label="backup-proof: Репозиторий GitHub" title="Репозиторий GitHub"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/backup-proof/ru/" aria-label="backup-proof: Сайт и описание" title="Сайт и описание"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="../assets/cards/backup-proof-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="../assets/cards/backup-proof-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="slab slab-fleet-vpn-telemetry span-4">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M244,128a12,12,0,0,1-12,12H207.42l-36.69,73.37A12,12,0,0,1,160,220h-.6a12,12,0,0,1-10.61-7.72L95,71.15,66.92,133A12,12,0,0,1,56,140H24a12,12,0,0,1,0-24H48.27L85.08,35a12,12,0,0,1,22.13.7l54.28,142.46,27.78-55.56A12,12,0,0,1,200,116h32A12,12,0,0,1,244,128Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">fleet-vpn-telemetry</span></h3>
+            <p class="slab-tags"><span class="nowrap">Python 3.12+</span> · <span class="nowrap">WireGuard / AWG</span> · <span class="nowrap">VLESS / TrustTunnel</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Python 3.12+ сборщик без сторонних зависимостей для единой поклиентской телеметрии WireGuard, AmneziaWG, Xray/VLESS и TrustTunnel с разделением direct/relay, JSON, Zabbix LLD и Prometheus textfile.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/fleet-vpn-telemetry" aria-label="fleet-vpn-telemetry: Репозиторий GitHub" title="Репозиторий GitHub"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/fleet-vpn-telemetry/ru/" aria-label="fleet-vpn-telemetry: Сайт и описание" title="Сайт и описание"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="../assets/cards/fleet-vpn-telemetry-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="../assets/cards/fleet-vpn-telemetry-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="slab slab-grafana-dashboard-linter span-4">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M209.88,69.83A115.19,115.19,0,0,0,128,36h-.41C63.85,36.22,12,88.76,12,153.13V176a20,20,0,0,0,20,20H224a20,20,0,0,0,20-20V152A115.25,115.25,0,0,0,209.88,69.83ZM220,172H127.32l46.44-65A12,12,0,1,0,154.24,93L97.82,172H36V153.13c0-1.72,0-3.43.14-5.13H56a12,12,0,0,0,0-24H40.62c10.91-33.39,40-58.52,75.38-63.21V80a12,12,0,0,0,24,0V60.8A92,92,0,0,1,215.66,124H200a12,12,0,0,0,0,24h19.9c.06,1.33.1,2.66.1,4Z"/></svg>
+          <div class="slab-text">
+            <h3>grafana-dashboard-linter</h3>
+            <p class="slab-tags"><span class="nowrap">Python 3.12+</span> · <span class="nowrap">Grafana</span> · <span class="nowrap">GitHub Action</span> · <span class="nowrap">SARIF</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Статический линтер JSON-дашбордов Grafana на Python 3.12+ без зависимостей: CLI, GitHub Action и pre-commit хук. Проверяет битые ссылки /d/&lt;uid&gt;, перекрытия gridPos, датасорсы, контраст Light/Dark и опциональные мобильные правила 390px с выводом в SARIF 2.1.0.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/grafana-dashboard-linter" aria-label="grafana-dashboard-linter: Репозиторий GitHub" title="Репозиторий GitHub"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/grafana-dashboard-linter/ru/" aria-label="grafana-dashboard-linter: Сайт и описание" title="Сайт и описание"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" data-card-theme="light" src="../assets/cards/grafana-dashboard-linter-light.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><img class="slab-shot" data-card-theme="dark" src="../assets/cards/grafana-dashboard-linter-dark.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+        </article>
       </div>
     </section>
     <section class="group" id="group-ai-bots" aria-labelledby="group-ai-bots-title">
       <div class="group-head">
         <svg class="group-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M72,104a16,16,0,1,1,16,16A16,16,0,0,1,72,104Zm96,16a16,16,0,1,0-16-16A16,16,0,0,0,168,120Zm68-40V192a36,36,0,0,1-36,36H56a36,36,0,0,1-36-36V80A36,36,0,0,1,56,44h60V16a12,12,0,0,1,24,0V44h60A36,36,0,0,1,236,80Zm-24,0a12,12,0,0,0-12-12H56A12,12,0,0,0,44,80V192a12,12,0,0,0,12,12H200a12,12,0,0,0,12-12Zm-12,82a30,30,0,0,1-30,30H86a30,30,0,0,1,0-60h84A30,30,0,0,1,200,162Zm-80-6v12h16V156ZM86,168H96V156H86a6,6,0,0,0,0,12Zm90-6a6,6,0,0,0-6-6H160v12h10A6,6,0,0,0,176,162Z"/></svg>
         <h2 id="group-ai-bots-title">ИИ-агенты и боты</h2>
-        <span class="group-count">3 проекта</span>
+        <span class="group-count">5 проекта</span>
       </div>
       <div class="mosaic">
         <article class="slab slab-drawio-diagrams span-4">
@@ -370,6 +455,26 @@
           <div class="slab-actions"><a class="round" href="https://github.com/websanya/ironscribe" aria-label="Ironscribe: Репозиторий GitHub" title="Репозиторий GitHub"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/ironscribe/ru/" aria-label="Ironscribe: Сайт и описание" title="Сайт и описание"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
           <div class="slab-stage"><img class="slab-shot" src="../assets/cards/ironscribe.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
         </article>
+        <article class="slab slab-station-suite span-6">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M192,20H64A20,20,0,0,0,44,40V216a20,20,0,0,0,20,20H192a20,20,0,0,0,20-20V40A20,20,0,0,0,192,20Zm-4,192H68V44H188ZM112,76a16,16,0,1,1,16,16A16,16,0,0,1,112,76Zm16,120a44,44,0,1,0-44-44A44.05,44.05,0,0,0,128,196Zm0-64a20,20,0,1,1-20,20A20,20,0,0,1,128,132Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">station-suite</span></h3>
+            <p class="slab-tags"><span class="nowrap">Rust</span> · <span class="nowrap">MCP</span> · <span class="nowrap">Умные колонки</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Набор Rust-сервисов для кастомных умных колонок: аппаратный демон LED-панели и телеметрии для Яндекс Станции Миди и Лайт 2 с циклом погоды и индекса AQI, плюс MCP-сервер на 10 инструментов с дайджестами RSS, прогнозом Open-Meteo и опциональным Telegram-пейджером.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/station-suite" aria-label="station-suite: Репозиторий GitHub" title="Репозиторий GitHub"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/station-suite/ru/" aria-label="station-suite: Сайт и описание" title="Сайт и описание"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" src="../assets/cards/station-suite.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+        </article>
+        <article class="slab slab-tg-mtproto-rss span-6">
+          <svg class="slab-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M109.74,146.26A75.53,75.53,0,0,1,132,200a12,12,0,0,1-24,0,52,52,0,0,0-52-52,12,12,0,0,1,0-24A75.51,75.51,0,0,1,109.74,146.26ZM56,76a12,12,0,0,0,0,24A100,100,0,0,1,156,200a12,12,0,0,0,24,0A124,124,0,0,0,56,76Zm121.62,2.38A170.85,170.85,0,0,0,56,28a12,12,0,0,0,0,24A147,147,0,0,1,160.65,95.35,147,147,0,0,1,204,200a12,12,0,0,0,24,0A170.85,170.85,0,0,0,177.62,78.38ZM60,180a16,16,0,1,0,16,16A16,16,0,0,0,60,180Z"/></svg>
+          <div class="slab-text">
+            <h3><span class="nowrap">tg-mtproto-rss</span></h3>
+            <p class="slab-tags"><span class="nowrap">Rust</span> · <span class="nowrap">MTProto</span> · <span class="nowrap">RSS</span> · <span class="nowrap">MIT</span></p>
+            <p class="slab-desc">Read-only мост из Telegram MTProto в RSS 2.0 на Rust и grammers. Отдает публичные и приватные каналы по локальному HTTP с зашифрованным файлом сессии, кэшем с TTL на канал и метриками Prometheus.</p>
+          </div>
+          <div class="slab-actions"><a class="round" href="https://github.com/websanya/tg-mtproto-rss" aria-label="tg-mtproto-rss: Репозиторий GitHub" title="Репозиторий GitHub"><svg class="icon" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="round round-primary" href="https://websanya.github.io/tg-mtproto-rss/ru/" aria-label="tg-mtproto-rss: Сайт и описание" title="Сайт и описание"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a></div>
+          <div class="slab-stage"><img class="slab-shot" src="../assets/cards/tg-mtproto-rss.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+        </article>
       </div>
     </section>
   </main>
@@ -384,7 +489,7 @@
       </nav>
       <p>Александр Гончаров (websanya).</p>
     </div>
-    <p class="machine-links">Машиночитаемые индексы: <a href="../llms.txt" title="структурированный каталог проектов и канонических ссылок для ИИ">Корневой llms.txt</a> · <a href="../sitemap.xml" title="карты сайта для каталога и всех 6 сайтов проектов">Индекс карт сайта</a> · <a href="index.md" title="чистая текстовая версия этой страницы">Markdown-зеркало (RU)</a> · <a href="https://websanya.ru/llms.txt" title="основной профиль, статьи и консультации на websanya.ru">llms.txt автора</a></p>
+    <p class="machine-links">Машиночитаемые индексы: <a href="../llms.txt" title="структурированный каталог проектов и канонических ссылок для ИИ">Корневой llms.txt</a> · <a href="../sitemap.xml" title="карты сайта для каталога и всех 11 сайтов проектов">Индекс карт сайта</a> · <a href="index.md" title="чистая текстовая версия этой страницы">Markdown-зеркало (RU)</a> · <a href="https://websanya.ru/llms.txt" title="основной профиль, статьи и консультации на websanya.ru">llms.txt автора</a></p>
   </footer>
 
   <script src="../app.js" defer></script>
