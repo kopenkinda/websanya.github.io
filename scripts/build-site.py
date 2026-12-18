@@ -485,7 +485,7 @@ def build_html(lang: str) -> str:
     theme_html = "\n".join(
         f'        <button type="button" data-theme-btn="{key}" aria-pressed="{"true" if key == "dark" else "false"}" '
         f'aria-label="{e(c["theme_" + key])}" title="{e(c["theme_" + key])}">{icon(name)}</button>'
-        for key, name in [("system", "circle-half"), ("light", "sun"), ("dark", "moon")]
+        for key, name in [("system", "monitor"), ("light", "sun"), ("dark", "moon")]
     )
     h1_html = " ".join(f"<span>{e(line)}</span>" for line in c["h1"])
 
