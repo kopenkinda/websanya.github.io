@@ -129,8 +129,9 @@ svg { display: block; flex: none; }
   border: 0; border-radius: 10px; background: none; cursor: pointer;
   color: var(--muted); font: 700 16px/1 var(--body); letter-spacing: 0.02em;
 }
-.segmented a:hover,
-.segmented button:hover { color: var(--text); }
+/* Hover only lightens unselected items; on the selected one it would match the highlight. */
+.segmented a:not([aria-current="page"]):hover,
+.segmented button:not([aria-pressed="true"]):hover { color: var(--text); }
 .segmented [aria-current="page"],
 .segmented [aria-pressed="true"] { background: var(--text); color: var(--page); }
 .segmented :focus-visible { outline-offset: 2px; }
