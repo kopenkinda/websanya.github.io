@@ -101,7 +101,7 @@ svg { display: block; flex: none; }
 .chip-ai-bots { --chip: #229ed9; }
 .chip-github { --chip: var(--text); color: var(--page); }
 .chip-github:hover { background: color-mix(in srgb, var(--text) 86%, var(--page)); }
-.chip-arrow { display: inline-block; width: 0.62em; height: 0.62em; margin-left: 0.08em; vertical-align: 0.04em; }
+.chip-icon { display: inline-block; width: 0.74em; height: 0.74em; margin-right: 0.12em; vertical-align: -0.06em; }
 .hero-lead { margin: 32px 0 0; max-width: 38ch; font-size: 22px; line-height: 1.45; text-wrap: pretty; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
 
@@ -266,8 +266,8 @@ svg { display: block; flex: none; }
 .segmented a:active, .segmented button:active, .footer-links a:active, .slab-mini:active { transform: scale(0.96); }
 .slab:has(.round-primary:active) { transform: scale(0.985); }
 /* Arrows lean the way they point. */
-.btn .icon:last-child, .chip-arrow, .round + .round-primary .icon, .slab-mini .icon { transition: transform 120ms var(--ease); }
-.btn:hover .icon:last-child, .chip:hover .chip-arrow, .slab:hover .round + .round-primary .icon, .slab-mini:hover .icon {
+.btn .icon:last-child, .round + .round-primary .icon, .slab-mini .icon { transition: transform 120ms var(--ease); }
+.btn:hover .icon:last-child, .slab:hover .round + .round-primary .icon, .slab-mini:hover .icon {
   transform: translate(2px, -2px);
 }
 /* Theme switches and EN/RU page changes cross-fade instead of cutting. */

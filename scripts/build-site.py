@@ -500,6 +500,9 @@ def build_html(lang: str) -> str:
         f'aria-label="{e(c["theme_" + key])}" title="{e(c["theme_" + key])}">{icon(name)}</button>'
         for key, name in [("system", "monitor"), ("light", "sun"), ("dark", "moon")]
     )
+    # Group chips lead with the same icon as their nav link; the GitHub chip with the GitHub mark,
+    # which also says the link leaves the page, so no arrow.
+    chip_icons = {g["slug"]: g["icon"] for g in GROUPS} | {"github": "github"}
     h1_bits: list[str] = []
     for part in c["h1"]:
         if isinstance(part, str):
@@ -509,8 +512,8 @@ def build_html(lang: str) -> str:
                 part = part[1:]
             h1_bits.append(e(part))
         else:
-            arrow = icon("arrow-up-right", "chip-arrow") if part[1].startswith("http") else ""
-            h1_bits.append(f'<a class="chip chip-{part[0]}" href="{part[1]}">{e(part[2])}{arrow}</a>')
+            lead = icon(chip_icons[part[0]], "chip-icon")
+            h1_bits.append(f'<a class="chip chip-{part[0]}" href="{part[1]}">{lead}{e(part[2])}</a>')
     h1_html = "".join(h1_bits)
 
     def render_slab(proj: dict) -> str:
