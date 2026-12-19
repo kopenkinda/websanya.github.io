@@ -80,7 +80,7 @@ Python 3.12+ сборщик без сторонних зависимостей �
 
 ### drawio-diagrams
 
-Навык для ИИ-агентов по сборке редактируемых схем архитектуры, DFD, UML sequence, workflow и слайдов в формате .drawio с непересекающейся трассировкой, нативным Electron XML, режимом --export-only и обходом падения Launch Services на macOS. Включен в каталог Agentic Awesome Skills.
+Навык для ИИ-агентов по сборке редактируемых .drawio-диаграмм: C4-архитектура, UML sequence, ER из SQL DDL, DFD, workflow и слайды. Непересекающаяся трассировка, проверка контраста WCAG 1.4.11, нативный Electron XML, --export-only и обход падения Launch Services на macOS. Включен в каталог Agentic Awesome Skills.
 
 - [Сайт и описание](https://websanya.github.io/drawio-diagrams/ru/)
 - [Репозиторий GitHub](https://github.com/websanya/drawio-diagrams)

@@ -80,7 +80,7 @@ Zero-dependency Python 3.12+ static linter, GitHub Action, and pre-commit hook f
 
 ### drawio-diagrams
 
-Agent skill for building editable .drawio diagrams: architecture, DFD, UML sequence, workflow, and slide decks. Non-crossing orthogonal routing, native Electron XML, --export-only edit preservation, and a fix for the macOS Launch Services crash. Included in Agentic Awesome Skills.
+Agent skill for editable .drawio diagrams: C4 architecture, UML sequence, ER from SQL DDL, DFD, workflows, and slides. Non-crossing orthogonal routing, WCAG 1.4.11 contrast checks, native Electron XML, --export-only edit preservation, and a macOS Launch Services crash fix. Included in Agentic Awesome Skills.
 
 - [Landing & docs](https://websanya.github.io/drawio-diagrams/)
 - [GitHub repo](https://github.com/websanya/drawio-diagrams)

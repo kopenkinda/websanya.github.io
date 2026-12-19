@@ -314,18 +314,18 @@ PROJECTS = [
         "llms_txt": "https://websanya.github.io/drawio-diagrams/llms.txt",
         "sitemap": "https://websanya.github.io/drawio-diagrams/sitemap.xml",
         "desc_en": (
-            "Agent skill for building editable .drawio diagrams: architecture, DFD, UML sequence, "
-            "workflow, and slide decks. Non-crossing orthogonal routing, native Electron XML, "
-            "--export-only edit preservation, and a fix for the macOS Launch Services crash. Included in "
-            "Agentic Awesome Skills."
+            "Agent skill for editable .drawio diagrams: C4 architecture, UML sequence, ER from SQL "
+            "DDL, DFD, workflows, and slides. Non-crossing orthogonal routing, WCAG 1.4.11 contrast "
+            "checks, native Electron XML, --export-only edit preservation, and a macOS Launch "
+            "Services crash fix. Included in Agentic Awesome Skills."
         ),
         "desc_ru": (
-            "Навык для ИИ-агентов по сборке редактируемых схем архитектуры, DFD, UML sequence, workflow и "
-            "слайдов в формате .drawio с непересекающейся трассировкой, нативным Electron XML, режимом "
-            "--export-only и обходом падения Launch Services на macOS. Включен в каталог Agentic Awesome "
-            "Skills."
+            "Навык для ИИ-агентов по сборке редактируемых .drawio-диаграмм: C4-архитектура, UML "
+            "sequence, ER из SQL DDL, DFD, workflow и слайды. Непересекающаяся трассировка, проверка "
+            "контраста WCAG 1.4.11, нативный Electron XML, --export-only и обход падения Launch "
+            "Services на macOS. Включен в каталог Agentic Awesome Skills."
         ),
-        "llms_summary": "Agent skill for editable .drawio diagrams with non-crossing routing, native Electron XML, --export-only, and a fix for the macOS Launch Services crash (included in Agentic Awesome Skills)",
+        "llms_summary": "Agent skill for editable .drawio diagrams (C4, UML sequence, ER from SQL DDL, DFD, workflows, slides) with non-crossing routing, WCAG 1.4.11 contrast checks, native Electron XML, --export-only, and a macOS Launch Services crash fix (included in Agentic Awesome Skills)",
     },
     {
         "slug": "slovobot-pro",
