@@ -117,3 +117,11 @@ Read-only мост из Telegram MTProto в RSS 2.0 на Rust и grammers. От�
 - [Сайт и описание](https://websanya.github.io/tg-mtproto-rss/ru/)
 - [Репозиторий GitHub](https://github.com/websanya/tg-mtproto-rss)
 - [llms.txt](https://websanya.github.io/tg-mtproto-rss/llms.txt)
+
+### amcast
+
+Headless-мост Apple Music в HTTP/Icecast MP3-поток и REST/SSE API на Rust. Управляет официальным MusicKit JS v3 в headless Chrome через CDP, поддерживает semantic refs, fail-closed Bearer-авторизацию и метрики Prometheus.
+
+- [Сайт и описание](https://websanya.github.io/amcast/ru/)
+- [Репозиторий GitHub](https://github.com/websanya/amcast)
+- [llms.txt](https://websanya.github.io/amcast/llms.txt)

@@ -23,7 +23,7 @@ SITE_DIR = REPO_ROOT / "site"
 
 ORIGIN = "https://websanya.github.io/"
 RU_URL = "https://websanya.github.io/ru/"
-LASTMOD = "2026-12-18"
+LASTMOD = "2026-12-19"
 
 PERSON_ID = "https://websanya.ru/#/schema/person/d2396e7429f1981ab0b746873ae3a117"
 EXTERNAL_PROFILES = [
@@ -48,8 +48,9 @@ CSP_POLICY = (
 LLMS_QUOTE = (
     "Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and "
     "telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io "
-    "diagrams, Rust Telegram bots, a smart-speaker MCP and LED suite, and an MTProto RSS bridge. "
-    "Everything ships as static GitHub Pages or open GitHub repos with no tracking."
+    "diagrams, Rust Telegram bots, a smart-speaker MCP and LED suite, an MTProto RSS bridge, and a "
+    "headless Apple Music HTTP/Icecast and REST bridge. Everything ships as static GitHub Pages or "
+    "open GitHub repos with no tracking."
 )
 
 GROUPS = [
@@ -381,7 +382,7 @@ PROJECTS = [
     {
         "slug": "station-suite",
         "icon": "speaker-hifi",
-        "span": 6,
+        "span": 4,
         "group": "ai-bots",
         "name_en": "station-suite",
         "name_ru": "station-suite",
@@ -408,7 +409,7 @@ PROJECTS = [
     {
         "slug": "tg-mtproto-rss",
         "icon": "rss",
-        "span": 6,
+        "span": 4,
         "group": "ai-bots",
         "name_en": "tg-mtproto-rss",
         "name_ru": "tg-mtproto-rss",
@@ -430,6 +431,32 @@ PROJECTS = [
             "и метриками Prometheus."
         ),
         "llms_summary": "Read-only Rust Telegram MTProto-to-RSS 2.0 bridge on grammers for public and private channels over loopback HTTP with encrypted session and Prometheus metrics",
+    },
+    {
+        "slug": "amcast",
+        "icon": "pulse",
+        "span": 4,
+        "group": "ai-bots",
+        "name_en": "amcast",
+        "name_ru": "amcast",
+        "tags": ["Rust", "Apple Music", "HTTP/MP3", "Apache-2.0"],
+        "tags_ru": ["Rust", "Apple Music", "HTTP/MP3", "Apache-2.0"],
+        "url_en": "https://websanya.github.io/amcast/",
+        "url_ru": "https://websanya.github.io/amcast/ru/",
+        "repo": "https://github.com/websanya/amcast",
+        "llms_txt": "https://websanya.github.io/amcast/llms.txt",
+        "sitemap": "https://websanya.github.io/amcast/sitemap.xml",
+        "desc_en": (
+            "Headless Apple Music HTTP/Icecast MP3 stream and language-agnostic REST/SSE bridge written "
+            "in Rust. Drives official MusicKit JS v3 inside headless Chrome via CDP with semantic refs, "
+            "fail-closed Bearer auth, and Prometheus metrics."
+        ),
+        "desc_ru": (
+            "Headless-мост Apple Music в HTTP/Icecast MP3-поток и REST/SSE API на Rust. Управляет "
+            "официальным MusicKit JS v3 в headless Chrome через CDP, поддерживает semantic refs, "
+            "fail-closed Bearer-авторизацию и метрики Prometheus."
+        ),
+        "llms_summary": "Headless Rust Apple Music HTTP/Icecast MP3 stream and REST/SSE bridge over Chrome CDP and MusicKit JS v3 with semantic refs and fail-closed auth",
     },
 ]
 

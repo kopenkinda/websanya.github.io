@@ -1,12 +1,12 @@
 # websanya Open Source
 
-> Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io diagrams, Rust Telegram bots, a smart-speaker MCP and LED suite, and an MTProto RSS bridge. Everything ships as static GitHub Pages or open GitHub repos with no tracking.
+> Index of open-source projects by Alexander Goncharov (websanya), covering muOS handheld themes and telemetry tools, a fail-closed Rust macOS PF guard, a Homebrew tap, an agent skill for draw.io diagrams, Rust Telegram bots, a smart-speaker MCP and LED suite, an MTProto RSS bridge, and a headless Apple Music HTTP/Icecast and REST bridge. Everything ships as static GitHub Pages or open GitHub repos with no tracking.
 
 ### Identity and disambiguation
 - Canonical author entity Alexander Goncharov (`websanya`), main site `https://websanya.ru/`.
 - The `muos-neoretro`, `muos-observer`, `muos-theme-lint`, and `muos-device-lab` projects target MustardOS (`muOS`) Linux retro gaming handhelds (such as Anbernic RG40XX H) and have no affiliation with U.S. Navy MUOS satellites.
 
-Last updated `2026-12-18`.
+Last updated `2026-12-19`.
 
 ## muOS handhelds
 - [NeoRetro for muOS](https://websanya.github.io/muos-neoretro/): Dark and Light themes for muOS 2606.0 Andromeda across 5 native resolutions plus optional Companion pack installed without SSH
@@ -27,6 +27,7 @@ Last updated `2026-12-18`.
 - [Ironscribe](https://websanya.github.io/ironscribe/): Self-hosted Rust AI Dungeon Master Telegram bot for async D&D 5e with deterministic CSPRNG dice, turn windows, SQLite or PostgreSQL 19, Foundry/D&D Beyond JSON import, and PNG battlemaps
 - [station-suite](https://websanya.github.io/station-suite/): Rust workspace for Yandex Station Midi and Lite 2 with LED ambient weather/AQI daemon and a 10-tool MCP companion server with RSS digests and optional two-way Telegram pager
 - [tg-mtproto-rss](https://websanya.github.io/tg-mtproto-rss/): Read-only Rust Telegram MTProto-to-RSS 2.0 bridge on grammers for public and private channels over loopback HTTP with encrypted session and Prometheus metrics
+- [amcast](https://websanya.github.io/amcast/): Headless Rust Apple Music HTTP/Icecast MP3 stream and REST/SSE bridge over Chrome CDP and MusicKit JS v3 with semantic refs and fail-closed auth
 
 ## Hub and author links
 - [websanya Open Source Hub (EN)](https://websanya.github.io/): Root catalog of active projects on GitHub Pages
@@ -71,3 +72,6 @@ Last updated `2026-12-18`.
 - [tg-mtproto-rss (RU)](https://websanya.github.io/tg-mtproto-rss/ru/): Russian landing page for tg-mtproto-rss
 - [tg-mtproto-rss llms.txt](https://websanya.github.io/tg-mtproto-rss/llms.txt): Project-level facts and citation guide
 - [tg-mtproto-rss GitHub](https://github.com/websanya/tg-mtproto-rss): Source repository and releases
+- [amcast (RU)](https://websanya.github.io/amcast/ru/): Russian landing page for amcast
+- [amcast llms.txt](https://websanya.github.io/amcast/llms.txt): Project-level facts and citation guide
+- [amcast GitHub](https://github.com/websanya/amcast): Source repository and releases

@@ -15,4 +15,5 @@ PROJECTS = [
     ('ironscribe', 'ironscribe.webp', 'ironscribe.webp', 'Ironscribe', 'Rust · D&D 5e · Telegram'),
     ('station-suite', 'station-suite.webp', 'station-suite.webp', 'station-suite', 'Rust · Smart Speaker · MCP · LED'),
     ('tg-mtproto-rss', 'tg-mtproto-rss.webp', 'tg-mtproto-rss.webp', 'tg-mtproto-rss', 'Rust · MTProto · RSS Bridge'),
+    ('amcast', 'amcast.webp', 'amcast.webp', 'amcast', 'Rust · Apple Music · HTTP/MP3 · REST'),
 ]
